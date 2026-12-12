@@ -1,0 +1,33 @@
+/* AIS-U0: huruf dibundel lokal (tanpa jaringan, tanpa paket npm baru).
+   Teks & angka: Inter (sudah lewat @fontsource/inter di src/layout & src/intro).
+   Judul: Montserrat 600/700/800 (subset Latin, WOFF). Kanji: Noto Serif CJK JP Bold (subset 本懐).
+   Lisensi: src/ui/fonts/LICENSE-OFL.txt */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('./fonts/montserrat-600.woff') format('woff');
+}
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('./fonts/montserrat-700.woff') format('woff');
+}
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('./fonts/montserrat-800.woff') format('woff');
+}
+@font-face {
+  font-family: 'Noto Serif JP';
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url('./fonts/noto-serif-jp-700-subset.woff') format('woff');
+  unicode-range: U+3044, U+304B, U+307B, U+3093, U+672C, U+61D0;
+}

@@ -1,0 +1,45 @@
+[
+  {
+    "versi": "v6.0.3 · AIS-A0c",
+    "tanggal": "2026-11-30",
+    "poin": [
+      "Nama baru: 本懐 Phantasy: The Financial Pathways.",
+      "Kemunculan logo pembuka baru dengan percikan garis cahaya, efek mekar tinta, partikel bara, dan gelombang kejut."
+    ]
+  },
+  {
+    "versi": "v6.0.3 · AIS-A0b",
+    "tanggal": "2026-11-27",
+    "poin": [
+      "Judul baru: 本懐: Financial Pathway — logo judul dan animasi baru."
+    ]
+  },
+  {
+    "versi": "v6.0.3 · AIS-A0",
+    "tanggal": "2026-11-27",
+    "poin": [
+      "Urutan pembuka baru: logo studio BYONDS, layar peringatan, logo animasi 本懐: Financial Pathway, dan layar mulai cakrawala fajar Jakarta.",
+      "Jalur cahaya 'Jalan Para Ahli' menampilkan perjalanan karier dari Magang hingga Holding.",
+      "Menu cepat layar mulai: Pengumuman, Pengaturan intro, Kredit, Bantuan, Layar penuh, serta pemilih data simpanan.",
+      "Efek suara pembuka prosedural (tanpa berkas tambahan) dan dukungan penuh mode kurangi animasi."
+    ]
+  },
+  {
+    "versi": "v6.0.3 · AIS-L0",
+    "tanggal": "2026-11-26",
+    "poin": [
+      "Migrasi proyek ke lingkungan Google AI Studio (npm & Vite port 3000).",
+      "Seluruh mesin game dan 12 paket konten tetap utuh dengan verifikasi parity 100%."
+    ]
+  },
+  {
+    "versi": "v6.0.3",
+    "tanggal": "2026-11-25",
+    "poin": [
+      "Integrasi OECD Model Tax Convention, OECD Transfer Pricing Guidelines, dan dokumen UN di Kitab Aturan.",
+      "Mesin soal dinamis dengan varian acak, kecuali, pasangan, isi pasal, dan dasar hukum.",
+      "Penghargaan International Tax Review (ITR) & peringkat World Tax di evaluasi tahunan.",
+      "Toko Buku Profesi dengan penerbit nyata (IBFD, Wolters Kluwer, BPP, Kaplan, CFA Institute, DDTC, IAI, IAPI)."
+    ]
+  }
+]

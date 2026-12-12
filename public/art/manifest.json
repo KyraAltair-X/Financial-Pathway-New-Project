@@ -1,0 +1,39 @@
+{
+  "v": 1,
+  "portraits": {
+    "arky": {
+      "face": "art/portraits/arky/face.png?v=d52f4b3e7d",
+      "neutral": "art/portraits/arky/neutral.png?v=c7acb8b335",
+      "shock": "art/portraits/arky/shock.png?v=eae1be1767",
+      "smile": "art/portraits/arky/smile.png?v=5a50c5f705",
+      "talk": "art/portraits/arky/talk.png?v=3871fa6675"
+    },
+    "aruna": {
+      "angry": "art/portraits/aruna/angry.png?v=95a01259e1",
+      "neutral": "art/portraits/aruna/neutral.png?v=577a977749",
+      "sad": "art/portraits/aruna/sad.png?v=891fcfdc6b",
+      "shock": "art/portraits/aruna/shock.png?v=e417562a6d",
+      "smile": "art/portraits/aruna/smile.png?v=7232ba3aa7",
+      "smirk": "art/portraits/aruna/smirk.png?v=ca16d45d08",
+      "talk": "art/portraits/aruna/talk.png?v=4f2ba9f6db",
+      "think": "art/portraits/aruna/think.png?v=1561ef9346"
+    }
+  },
+  "bg": {},
+  "cards": {},
+  "hero": {
+    "aruna": {
+      "face": "art/hero/aruna/face.png?v=01743f411b",
+      "key": "art/hero/aruna/key.png?v=83cc3c0a3c",
+      "scene": "art/hero/aruna/scene.png?v=c7ab0483be",
+      "sheet": "art/hero/aruna/sheet.png?v=099031e0be"
+    },
+    "satya": {
+      "face": "art/hero/satya/face.png?v=1a74423e73",
+      "key": "art/hero/satya/key.png?v=913a761d2d",
+      "scene": "art/hero/satya/scene.png?v=7ba7e4d033",
+      "sheet": "art/hero/satya/sheet.png?v=f69f3481eb"
+    }
+  },
+  "issues": []
+}

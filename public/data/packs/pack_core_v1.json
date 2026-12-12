@@ -1,0 +1,2974 @@
+{
+ "manifest": {
+  "packId": "core",
+  "version": "1.0.1",
+  "title": "TaxPro Story — Starter Pack (UKP A/B/C + Global)",
+  "author": "Disusun bersama Claude",
+  "createdAt": "2026-11-21",
+  "minEngineVersion": "1.0.0",
+  "language": "id",
+  "notes": "Kasus disusun berdasarkan aturan yang berlaku per 21 November 2026. Wajib diverifikasi praktisi sebelum rilis publik. Ringkasan kodeks ditulis ulang dengan kata sendiri."
+ },
+ "regulations": [
+  {
+   "id": "UU-KUP",
+   "title": "UU 6/1983 tentang KUP s.t.d.t.d. UU 7/2021 (HPP) dan UU 6/2023",
+   "status": "berlaku"
+  },
+  {
+   "id": "UU-PPH",
+   "title": "UU 7/1983 tentang PPh s.t.d.t.d. UU 7/2021 (HPP) dan UU 6/2023",
+   "status": "berlaku"
+  },
+  {
+   "id": "UU-PPN",
+   "title": "UU 8/1983 tentang PPN & PPnBM s.t.d.t.d. UU 7/2021 (HPP) dan UU 6/2023",
+   "status": "berlaku"
+  },
+  {
+   "id": "UU-BM-10-2020",
+   "title": "UU 10/2020 tentang Bea Meterai",
+   "status": "berlaku"
+  },
+  {
+   "id": "UU-PP-14-2002",
+   "title": "UU 14/2002 tentang Pengadilan Pajak",
+   "status": "berlaku"
+  },
+  {
+   "id": "UU-PPSP",
+   "title": "UU 19/1997 tentang Penagihan Pajak dengan Surat Paksa s.t.d.d. UU 19/2000",
+   "status": "berlaku"
+  },
+  {
+   "id": "UU-PBB",
+   "title": "UU 12/1985 tentang PBB s.t.d.d. UU 12/1994",
+   "status": "berlaku"
+  },
+  {
+   "id": "UU-HKPD-1-2022",
+   "title": "UU 1/2022 tentang Hubungan Keuangan Pusat dan Daerah",
+   "status": "berlaku"
+  },
+  {
+   "id": "PP-58-2023",
+   "title": "PP 58/2023 tentang Tarif Pemotongan PPh Pasal 21",
+   "status": "berlaku"
+  },
+  {
+   "id": "PP-34-2017",
+   "title": "PP 34/2017 tentang PPh atas Penghasilan dari Persewaan Tanah dan/atau Bangunan",
+   "status": "berlaku"
+  },
+  {
+   "id": "PP-55-2022",
+   "title": "PP 55/2022 tentang Penyesuaian Pengaturan di Bidang PPh s.t.d.d. PP 20/2026",
+   "status": "berlaku"
+  },
+  {
+   "id": "PMK-101-2016",
+   "title": "PMK 101/PMK.010/2016 tentang Penyesuaian Besarnya PTKP",
+   "status": "berlaku"
+  },
+  {
+   "id": "PMK-168-2023",
+   "title": "PMK 168/2023 tentang Petunjuk Pelaksanaan Pemotongan PPh Pasal 21/26",
+   "status": "berlaku"
+  },
+  {
+   "id": "PMK-141-2015",
+   "title": "PMK 141/PMK.03/2015 tentang Jenis Jasa Lain (PPh Pasal 23)",
+   "status": "berlaku"
+  },
+  {
+   "id": "PMK-131-2024",
+   "title": "PMK 131/2024 tentang Perlakuan PPN atas Impor dan Penyerahan BKP/JKP",
+   "status": "berlaku"
+  },
+  {
+   "id": "PMK-66-2023",
+   "title": "PMK 66/2023 tentang Perlakuan PPh atas Natura dan/atau Kenikmatan",
+   "status": "berlaku"
+  },
+  {
+   "id": "PMK-111-2025",
+   "title": "PMK 111/2025 tentang Pengawasan Kepatuhan Wajib Pajak",
+   "status": "berlaku"
+  },
+  {
+   "id": "PMK-169-2015",
+   "title": "PMK 169/PMK.010/2015 tentang Perbandingan Utang dan Modal (DER)",
+   "status": "berlaku"
+  },
+  {
+   "id": "PMK-172-2023",
+   "title": "PMK 172/2023 tentang Penerapan Prinsip Kewajaran dan Kelaziman Usaha (TP, APA, MAP)",
+   "status": "berlaku"
+  },
+  {
+   "id": "PMK-107-2017",
+   "title": "PMK 107/PMK.03/2017 tentang Penetapan Saat Diperolehnya Dividen oleh WPDN atas Penyertaan Modal pada Badan Usaha di Luar Negeri (CFC)",
+   "status": "berlaku"
+  },
+  {
+   "id": "PMK-112-2025",
+   "title": "PMK 112/2025 tentang Tata Cara Penerapan P3B",
+   "status": "berlaku"
+  },
+  {
+   "id": "PMK-136-2024",
+   "title": "PMK 136/2024 tentang Pengenaan Pajak Minimum Global",
+   "status": "berlaku"
+  },
+  {
+   "id": "PSAK-212",
+   "title": "PSAK 212 Pajak Penghasilan (d/h PSAK 46)",
+   "status": "berlaku"
+  },
+  {
+   "id": "OECD-MTC",
+   "title": "OECD Model Tax Convention on Income and on Capital",
+   "status": "berlaku"
+  },
+  {
+   "id": "OECD-GLOBE",
+   "title": "OECD Global Anti-Base Erosion (GloBE) Model Rules",
+   "status": "berlaku"
+  },
+  {
+   "id": "KODE-ETIK",
+   "title": "Kode Etik Asosiasi Konsultan Pajak",
+   "status": "berlaku"
+  }
+ ],
+ "cases": [
+  {
+   "id": "bm-001",
+   "version": 1,
+   "topic": "bea_meterai",
+   "ukpLevel": "A",
+   "tier": 0,
+   "difficulty": 1,
+   "type": "mcq",
+   "client": {
+    "name": "Bu Sari",
+    "kind": "OP",
+    "sector": "Toko kelontong"
+   },
+   "scenario": "Bu Sari menerbitkan kuitansi tanda terima pelunasan utang dari pelanggan sebesar Rp7.500.000.",
+   "question": "Bagaimana perlakuan Bea Meterai atas kuitansi tersebut?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Terutang Bea Meterai Rp10.000",
+     "quality": "best",
+     "feedback": "Tepat. Dokumen yang menyatakan penerimaan uang di atas Rp5 juta terutang tarif tetap Rp10.000."
+    },
+    {
+     "id": "b",
+     "text": "Terutang Rp6.000",
+     "quality": "wrong",
+     "feedback": "Itu tarif rezim UU lama sebelum 2021."
+    },
+    {
+     "id": "c",
+     "text": "Tidak terutang karena di bawah Rp10 juta",
+     "quality": "wrong",
+     "feedback": "Batasnya nominal lebih dari Rp5 juta, bukan Rp10 juta."
+    },
+    {
+     "id": "d",
+     "text": "Tidak terutang karena kuitansi bukan perjanjian",
+     "quality": "wrong",
+     "feedback": "Dokumen yang menyatakan jumlah uang adalah objek tersendiri."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Dokumen yang menyatakan jumlah uang dengan nominal lebih dari Rp5.000.000 yang menyebut penerimaan uang atau pelunasan utang adalah objek Bea Meterai dengan tarif tetap Rp10.000.",
+   "legalBasis": [
+    "UU 10/2020 Pasal 3 ayat (2) huruf g",
+    "UU 10/2020 Pasal 5"
+   ],
+   "regs": [
+    "UU-BM-10-2020"
+   ],
+   "tags": [
+    "objek",
+    "tarif"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "bm-002",
+   "version": 1,
+   "topic": "bea_meterai",
+   "ukpLevel": "A",
+   "tier": 0,
+   "difficulty": 2,
+   "type": "mcq",
+   "client": {
+    "name": "Pak Dodi",
+    "kind": "OP",
+    "sector": "Pemilik ruko"
+   },
+   "scenario": "Pak Dodi dan penyewa menandatangani surat perjanjian sewa ruko di kantor notaris pada 3 Februari, lalu salinannya dikirim ke penyewa pada 10 Februari.",
+   "question": "Kapan Bea Meterai atas surat perjanjian tersebut terutang?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Saat dokumen dibubuhi tanda tangan, 3 Februari",
+     "quality": "best",
+     "feedback": "Tepat. Untuk surat perjanjian, saat terutang adalah saat penandatanganan."
+    },
+    {
+     "id": "b",
+     "text": "Saat dokumen selesai dibuat oleh notaris",
+     "quality": "wrong",
+     "feedback": "Saat 'selesai dibuat' berlaku untuk surat berharga dan dokumen transaksi surat berharga."
+    },
+    {
+     "id": "c",
+     "text": "Saat salinan diserahkan ke penyewa, 10 Februari",
+     "quality": "wrong",
+     "feedback": "Saat 'diserahkan' berlaku untuk dokumen seperti kuitansi dan surat keterangan."
+    },
+    {
+     "id": "d",
+     "text": "Saat dokumen dipakai sebagai alat bukti di pengadilan",
+     "quality": "wrong",
+     "feedback": "Itu untuk pemeteraian kemudian, bukan surat perjanjian biasa."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Saat terutang Bea Meterai dibedakan menurut jenis dokumen. Surat perjanjian beserta rangkapnya terutang saat dibubuhi tanda tangan.",
+   "legalBasis": [
+    "UU 10/2020 Pasal 8 ayat (1) huruf a"
+   ],
+   "regs": [
+    "UU-BM-10-2020"
+   ],
+   "tags": [
+    "saat terutang"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "pphop-001",
+   "version": 1,
+   "topic": "pph_op",
+   "ukpLevel": "A",
+   "tier": 0,
+   "difficulty": 1,
+   "type": "calc",
+   "client": {
+    "name": "Rina",
+    "kind": "OP Karyawan",
+    "sector": "Perbankan"
+   },
+   "scenario": "Rina menikah, suaminya tidak bekerja, dan mereka menanggung dua anak kandung. Penghasilan suami tidak digabung karena tidak ada.",
+   "question": "Berapa PTKP setahun untuk Rina dengan status K/2?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp58.500.000",
+     "quality": "wrong",
+     "feedback": "Itu PTKP K/0."
+    },
+    {
+     "id": "b",
+     "text": "Rp63.000.000",
+     "quality": "wrong",
+     "feedback": "Itu PTKP K/1."
+    },
+    {
+     "id": "c",
+     "text": "Rp67.500.000",
+     "quality": "best",
+     "feedback": "Tepat: Rp54 juta + Rp4,5 juta (kawin) + 2 × Rp4,5 juta."
+    },
+    {
+     "id": "d",
+     "text": "Rp72.000.000",
+     "quality": "wrong",
+     "feedback": "Itu PTKP K/3."
+    }
+   ],
+   "correct": "c",
+   "explanation": "PTKP diri Rp54.000.000, tambahan kawin Rp4.500.000, dan tambahan Rp4.500.000 per tanggungan (maksimal 3). K/2 = 54 + 4,5 + 9 = Rp67.500.000. Catatan: untuk karyawati, tambahan kawin dan tanggungan berlaku bila suami tidak menerima penghasilan.",
+   "legalBasis": [
+    "UU PPh Pasal 7 ayat (1)",
+    "PMK 101/PMK.010/2016"
+   ],
+   "regs": [
+    "UU-PPH",
+    "PMK-101-2016"
+   ],
+   "tags": [
+    "PTKP"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "pphop-002",
+   "version": 1,
+   "topic": "pph_op",
+   "ukpLevel": "A",
+   "tier": 0,
+   "difficulty": 2,
+   "type": "calc",
+   "client": {
+    "name": "dr. Bayu",
+    "kind": "OP",
+    "sector": "Dokter"
+   },
+   "scenario": "Penghasilan Kena Pajak dr. Bayu setahun dihitung sebesar Rp300.000.000.",
+   "question": "Berapa PPh terutang menurut tarif Pasal 17 setelah UU HPP?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp44.000.000",
+     "quality": "best",
+     "feedback": "Tepat: 5%×60 jt + 15%×190 jt + 25%×50 jt."
+    },
+    {
+     "id": "b",
+     "text": "Rp45.000.000",
+     "quality": "wrong",
+     "feedback": "Ini hasil lapisan lama (0–50 jt pada 5%) sebelum UU HPP."
+    },
+    {
+     "id": "c",
+     "text": "Rp39.000.000",
+     "quality": "wrong",
+     "feedback": "Lapisan 25% untuk PKP di atas Rp250 juta terlewat."
+    },
+    {
+     "id": "d",
+     "text": "Rp75.000.000",
+     "quality": "wrong",
+     "feedback": "Tarif progresif bukan tarif tunggal 25%."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Lapisan tarif OP: 5% s.d. Rp60 juta, 15% di atas Rp60–250 juta, 25% di atas Rp250–500 juta, 30% di atas Rp500 juta–5 miliar, 35% di atas Rp5 miliar. 3 jt + 28,5 jt + 12,5 jt = Rp44 juta.",
+   "legalBasis": [
+    "UU PPh Pasal 17 ayat (1) huruf a s.t.d.t.d. UU HPP"
+   ],
+   "regs": [
+    "UU-PPH"
+   ],
+   "tags": [
+    "tarif progresif"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "pphop-003",
+   "version": 1,
+   "topic": "pph_op",
+   "ukpLevel": "A",
+   "tier": 1,
+   "difficulty": 2,
+   "type": "calc",
+   "client": {
+    "name": "Mas Joko",
+    "kind": "OP UMKM",
+    "sector": "Warung bakso"
+   },
+   "scenario": "Mas Joko memakai PPh final UMKM 0,5%. Sepanjang tahun ini peredaran bruto warungnya Rp480.000.000.",
+   "question": "Berapa PPh final terutang setahun?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp0",
+     "quality": "best",
+     "feedback": "Tepat. Bagian peredaran bruto s.d. Rp500 juta setahun tidak dikenai PPh bagi WP OP."
+    },
+    {
+     "id": "b",
+     "text": "Rp2.400.000",
+     "quality": "wrong",
+     "feedback": "Lupa batas peredaran bruto tidak kena pajak Rp500 juta untuk OP."
+    },
+    {
+     "id": "c",
+     "text": "Rp4.800.000",
+     "quality": "wrong",
+     "feedback": "Tarif 1% adalah rezim lama PP 46/2013."
+    },
+    {
+     "id": "d",
+     "text": "Rp2.400.000 tetapi bisa dikreditkan",
+     "quality": "wrong",
+     "feedback": "PPh final tidak dapat dikreditkan, dan memang tidak terutang di sini."
+    }
+   ],
+   "correct": "a",
+   "explanation": "WP OP dengan peredaran bruto tertentu tidak dikenai PPh atas bagian peredaran bruto sampai Rp500 juta dalam satu tahun pajak. Pajak 0,5% baru dihitung atas omzet yang melewati batas kumulatif itu.",
+   "legalBasis": [
+    "UU PPh Pasal 7 ayat (2a) s.t.d.t.d. UU HPP",
+    "PP 55/2022 s.t.d.d. PP 20/2026"
+   ],
+   "regs": [
+    "UU-PPH",
+    "PP-55-2022"
+   ],
+   "tags": [
+    "UMKM",
+    "PPh final"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "pot-001",
+   "version": 1,
+   "topic": "pph_potput",
+   "ukpLevel": "A",
+   "tier": 1,
+   "difficulty": 2,
+   "type": "calc",
+   "client": {
+    "name": "PT Lancar Jaya",
+    "kind": "Badan",
+    "sector": "Manufaktur"
+   },
+   "scenario": "PT Lancar Jaya membayar jasa konsultan teknik kepada PT Rekacipta sebesar Rp20.000.000, belum termasuk PPN.",
+   "question": "Berapa PPh Pasal 23 yang wajib dipotong PT Lancar Jaya?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp400.000",
+     "quality": "best",
+     "feedback": "Tepat: 2% × Rp20 juta."
+    },
+    {
+     "id": "b",
+     "text": "Rp800.000",
+     "quality": "wrong",
+     "feedback": "Tidak ada tarif ganda: badan wajib ber-NPWP sejak didirikan (PMK 81/2024 Pasal 40), jadi tarifnya 2%."
+    },
+    {
+     "id": "c",
+     "text": "Rp3.000.000",
+     "quality": "wrong",
+     "feedback": "15% untuk dividen, bunga, royalti, dan hadiah, bukan jasa."
+    },
+    {
+     "id": "d",
+     "text": "Rp440.000",
+     "quality": "wrong",
+     "feedback": "Dasar pemotongan adalah jumlah bruto tanpa PPN."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Imbalan jasa teknik, manajemen, konsultan, dan jasa lain dipotong PPh Pasal 23 sebesar 2% dari jumlah bruto, tidak termasuk PPN.",
+   "legalBasis": [
+    "UU PPh Pasal 23 ayat (1) huruf c",
+    "PMK 141/PMK.03/2015"
+   ],
+   "regs": [
+    "UU-PPH",
+    "PMK-141-2015"
+   ],
+   "tags": [
+    "PPh 23",
+    "jasa"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "pot-002",
+   "version": 1,
+   "topic": "pph_potput",
+   "ukpLevel": "A",
+   "tier": 1,
+   "difficulty": 2,
+   "type": "mcq",
+   "client": {
+    "name": "HRD PT Sentosa",
+    "kind": "Badan",
+    "sector": "Ritel"
+   },
+   "scenario": "Staf HRD bertanya cara memotong PPh Pasal 21 pegawai tetap sejak berlakunya skema Tarif Efektif Rata-rata (TER).",
+   "question": "Pada masa pajak mana PPh 21 pegawai tetap dihitung dengan tarif Pasal 17 (bukan TER)?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Masa pajak terakhir (Desember, atau bulan terakhir bekerja)",
+     "quality": "best",
+     "feedback": "Tepat. Januari–November memakai TER, masa terakhir memakai Pasal 17 setahun."
+    },
+    {
+     "id": "b",
+     "text": "Januari, sebagai dasar setahun",
+     "quality": "wrong",
+     "feedback": "Januari memakai TER."
+    },
+    {
+     "id": "c",
+     "text": "Setiap bulan memakai Pasal 17",
+     "quality": "wrong",
+     "feedback": "Itu skema sebelum 2024."
+    },
+    {
+     "id": "d",
+     "text": "Juni dan Desember",
+     "quality": "wrong",
+     "feedback": "Tidak ada perhitungan ulang tengah tahun."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Untuk pegawai tetap, PPh 21 masa Januari–November dihitung dengan TER bulanan atas penghasilan bruto. Pada masa pajak terakhir dihitung PPh setahun dengan tarif Pasal 17, dikurangi PPh yang sudah dipotong.",
+   "legalBasis": [
+    "PP 58/2023",
+    "PMK 168/2023"
+   ],
+   "regs": [
+    "PP-58-2023",
+    "PMK-168-2023"
+   ],
+   "tags": [
+    "PPh 21",
+    "TER"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "pot-003",
+   "version": 1,
+   "topic": "pph_potput",
+   "ukpLevel": "A",
+   "tier": 1,
+   "difficulty": 2,
+   "type": "calc",
+   "client": {
+    "name": "PT Kopi Senja",
+    "kind": "Badan",
+    "sector": "F&B"
+   },
+   "scenario": "PT Kopi Senja menyewa ruko dari Pak Hendra (orang pribadi) dengan nilai sewa Rp120.000.000 setahun.",
+   "question": "Bagaimana perlakuan PPh atas pembayaran sewa tersebut?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dipotong PPh Pasal 4 ayat (2) final 10% = Rp12.000.000 oleh PT Kopi Senja",
+     "quality": "best",
+     "feedback": "Tepat. Penyewa badan wajib memotong."
+    },
+    {
+     "id": "b",
+     "text": "Dipotong PPh Pasal 23 sebesar 2% = Rp2.400.000",
+     "quality": "wrong",
+     "feedback": "Sewa tanah/bangunan bukan objek PPh 23."
+    },
+    {
+     "id": "c",
+     "text": "Tidak dipotong karena pemiliknya orang pribadi",
+     "quality": "wrong",
+     "feedback": "Status pemilik tidak menghapus kewajiban potong oleh penyewa badan."
+    },
+    {
+     "id": "d",
+     "text": "Pak Hendra menyetor sendiri 10%, PT tidak perlu memotong",
+     "quality": "risky",
+     "feedback": "Setor sendiri hanya bila penyewa bukan pemotong pajak. PT tetap wajib potong; ada risiko sanksi."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Penghasilan dari persewaan tanah dan/atau bangunan dikenai PPh final 10% dari jumlah bruto. Bila penyewa adalah badan atau pihak yang ditunjuk sebagai pemotong, PPh wajib dipotong oleh penyewa.",
+   "legalBasis": [
+    "UU PPh Pasal 4 ayat (2)",
+    "PP 34/2017"
+   ],
+   "regs": [
+    "UU-PPH",
+    "PP-34-2017"
+   ],
+   "tags": [
+    "PPh 4(2)",
+    "sewa"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "ppn-001",
+   "version": 1,
+   "topic": "ppn",
+   "ukpLevel": "A",
+   "tier": 1,
+   "difficulty": 2,
+   "type": "calc",
+   "client": {
+    "name": "CV Sinar Rejeki",
+    "kind": "PKP",
+    "sector": "Distribusi"
+   },
+   "scenario": "Pada 2026, CV Sinar Rejeki menyerahkan BKP yang bukan barang mewah senilai harga jual Rp100.000.000.",
+   "question": "Berapa PPN terutang?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp11.000.000",
+     "quality": "best",
+     "feedback": "Tepat: 12% × (11/12 × Rp100 juta)."
+    },
+    {
+     "id": "b",
+     "text": "Rp12.000.000",
+     "quality": "wrong",
+     "feedback": "Untuk BKP non-mewah, DPP memakai nilai lain 11/12 dari harga jual."
+    },
+    {
+     "id": "c",
+     "text": "Rp10.000.000",
+     "quality": "wrong",
+     "feedback": "Tarif 10% sudah tidak berlaku sejak April 2022."
+    },
+    {
+     "id": "d",
+     "text": "Rp13.200.000",
+     "quality": "wrong",
+     "feedback": "DPP tidak dinaikkan."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Tarif PPN 12% berlaku sejak 1 Januari 2025, tetapi untuk barang/jasa yang bukan tergolong mewah DPP-nya adalah nilai lain sebesar 11/12 dari harga jual, sehingga beban efektifnya 11%.",
+   "legalBasis": [
+    "UU PPN Pasal 7 ayat (1) s.t.d.t.d. UU HPP",
+    "PMK 131/2024"
+   ],
+   "regs": [
+    "UU-PPN",
+    "PMK-131-2024"
+   ],
+   "tags": [
+    "tarif",
+    "DPP nilai lain"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "kup-001",
+   "version": 1,
+   "topic": "kup_pp",
+   "ukpLevel": "A",
+   "tier": 1,
+   "difficulty": 1,
+   "type": "mcq",
+   "client": {
+    "name": "Pak Ahmad",
+    "kind": "OP Karyawan",
+    "sector": "Guru"
+   },
+   "scenario": "Pak Ahmad memakai tahun kalender sebagai tahun pajak dan ingin tahu tenggat SPT Tahunan PPh Orang Pribadi.",
+   "question": "Kapan batas akhir penyampaian SPT Tahunan PPh OP-nya?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Paling lama 3 bulan setelah akhir tahun pajak (31 Maret)",
+     "quality": "best",
+     "feedback": "Tepat."
+    },
+    {
+     "id": "b",
+     "text": "Paling lama 4 bulan setelah akhir tahun pajak (30 April)",
+     "quality": "wrong",
+     "feedback": "Itu untuk WP Badan."
+    },
+    {
+     "id": "c",
+     "text": "31 Januari",
+     "quality": "wrong",
+     "feedback": "Tidak ada tenggat Januari untuk SPT Tahunan."
+    },
+    {
+     "id": "d",
+     "text": "Paling lama 20 hari setelah akhir tahun pajak",
+     "quality": "wrong",
+     "feedback": "Itu pola tenggat SPT Masa."
+    }
+   ],
+   "correct": "a",
+   "explanation": "SPT Tahunan PPh OP disampaikan paling lama 3 bulan setelah akhir tahun pajak, sedangkan WP Badan paling lama 4 bulan.",
+   "legalBasis": [
+    "UU KUP Pasal 3 ayat (3) huruf b"
+   ],
+   "regs": [
+    "UU-KUP"
+   ],
+   "tags": [
+    "tenggat",
+    "SPT"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "kup-002",
+   "version": 1,
+   "topic": "kup_pp",
+   "ukpLevel": "A",
+   "tier": 1,
+   "difficulty": 1,
+   "type": "mcq",
+   "client": {
+    "name": "Bu Lestari",
+    "kind": "OP",
+    "sector": "Desainer lepas"
+   },
+   "scenario": "Bu Lestari baru melaporkan SPT Tahunan PPh OP pada bulan Mei, terlambat dari tenggat.",
+   "question": "Berapa sanksi denda keterlambatan penyampaian SPT Tahunan PPh OP?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp100.000",
+     "quality": "best",
+     "feedback": "Tepat."
+    },
+    {
+     "id": "b",
+     "text": "Rp1.000.000",
+     "quality": "wrong",
+     "feedback": "Itu untuk SPT Tahunan PPh Badan."
+    },
+    {
+     "id": "c",
+     "text": "Rp500.000",
+     "quality": "wrong",
+     "feedback": "Itu untuk SPT Masa PPN."
+    },
+    {
+     "id": "d",
+     "text": "2% per bulan dari pajak terutang",
+     "quality": "wrong",
+     "feedback": "Telat lapor dikenai denda tetap, bukan bunga."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Denda keterlambatan SPT: Rp500.000 untuk SPT Masa PPN, Rp100.000 untuk SPT Masa lainnya, Rp1.000.000 untuk SPT Tahunan Badan, dan Rp100.000 untuk SPT Tahunan OP.",
+   "legalBasis": [
+    "UU KUP Pasal 7 ayat (1)"
+   ],
+   "regs": [
+    "UU-KUP"
+   ],
+   "tags": [
+    "sanksi",
+    "denda"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "eti-001",
+   "version": 1,
+   "topic": "etika",
+   "ukpLevel": "ETIKA",
+   "tier": 1,
+   "difficulty": 2,
+   "type": "ethics",
+   "client": {
+    "name": "Pak Benny",
+    "kind": "PKP",
+    "sector": "Perdagangan besi"
+   },
+   "scenario": "Pak Benny meminta Anda 'mengatur' faktur pajak masukan dari pemasok yang tidak pernah mengirim barang agar PPN kurang bayarnya turun. Ia menawarkan fee tiga kali lipat.",
+   "question": "Apa respons paling tepat?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tolak, jelaskan risiko pidana faktur fiktif, dan tawarkan pembetulan SPT yang benar",
+     "quality": "best",
+     "feedback": "Profesional dan melindungi klien.",
+     "effects": {
+      "integrity": 5
+     }
+    },
+    {
+     "id": "b",
+     "text": "Terima, tetapi minta fee dibayar tunai di muka",
+     "quality": "wrong",
+     "feedback": "Anda ikut serta dalam tindak pidana.",
+     "effects": {
+      "integrity": -15,
+      "risk": 40,
+      "feeMultiplier": 3
+     }
+    },
+    {
+     "id": "c",
+     "text": "Terima dengan nilai kecil supaya tidak terdeteksi",
+     "quality": "wrong",
+     "feedback": "Nilai kecil tetap pidana.",
+     "effects": {
+      "integrity": -10,
+      "risk": 25,
+      "feeMultiplier": 2
+     }
+    },
+    {
+     "id": "d",
+     "text": "Tolak dan langsung putus hubungan tanpa penjelasan",
+     "quality": "ok",
+     "feedback": "Etis, tetapi klien kehilangan nasihat yang ia butuhkan.",
+     "effects": {
+      "integrity": 2
+     }
+    }
+   ],
+   "correct": "a",
+   "explanation": "Menerbitkan atau menggunakan faktur pajak yang tidak berdasarkan transaksi sebenarnya diancam pidana penjara 2–6 tahun dan denda 2–6 kali jumlah pajak dalam faktur. Konsultan wajib menolak dan mengarahkan ke kepatuhan.",
+   "legalBasis": [
+    "UU KUP Pasal 39A",
+    "Kode etik asosiasi konsultan pajak"
+   ],
+   "regs": [
+    "UU-KUP",
+    "KODE-ETIK"
+   ],
+   "tags": [
+    "faktur fiktif",
+    "pidana"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "kup-003",
+   "version": 1,
+   "topic": "kup_pp",
+   "ukpLevel": "A",
+   "tier": 2,
+   "difficulty": 2,
+   "type": "mcq",
+   "client": {
+    "name": "PT Mitra Usaha",
+    "kind": "Badan",
+    "sector": "Logistik"
+   },
+   "scenario": "Pada Februari 2026, pemeriksa ingin menerbitkan SKPKB untuk tahun pajak 2020 (tahun kalender). Klien tidak pernah dipidana di bidang perpajakan.",
+   "question": "Bagaimana posisi hukumnya?",
+   "options": [
+    {
+     "id": "a",
+     "text": "SKPKB tidak dapat diterbitkan karena hak penetapan sudah daluwarsa 5 tahun",
+     "quality": "best",
+     "feedback": "Tepat. Daluwarsa penetapan TP 2020 berakhir 31 Desember 2025."
+    },
+    {
+     "id": "b",
+     "text": "Masih bisa, daluwarsa penetapan 10 tahun",
+     "quality": "wrong",
+     "feedback": "10 tahun adalah batas lama sebelum reformasi; kini 5 tahun."
+    },
+    {
+     "id": "c",
+     "text": "Masih bisa, karena dihitung 5 tahun sejak SPT dilaporkan",
+     "quality": "wrong",
+     "feedback": "Dihitung sejak berakhirnya tahun/bagian tahun/masa pajak."
+    },
+    {
+     "id": "d",
+     "text": "Bisa, asalkan klien setuju",
+     "quality": "wrong",
+     "feedback": "Daluwarsa tidak bergantung persetujuan WP."
+    }
+   ],
+   "correct": "a",
+   "explanation": "SKPKB hanya dapat diterbitkan dalam jangka waktu 5 tahun setelah saat terutangnya pajak atau berakhirnya masa, bagian tahun, atau tahun pajak. Pengecualian berlaku bila WP dipidana karena tindak pidana perpajakan.",
+   "legalBasis": [
+    "UU KUP Pasal 13 ayat (1)",
+    "UU KUP Pasal 13 ayat (5)"
+   ],
+   "regs": [
+    "UU-KUP"
+   ],
+   "tags": [
+    "daluwarsa",
+    "SKPKB"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "kup-004",
+   "version": 1,
+   "topic": "kup_pp",
+   "ukpLevel": "A",
+   "tier": 2,
+   "difficulty": 3,
+   "type": "mcq",
+   "client": {
+    "name": "PT Cahaya Timur",
+    "kind": "Badan",
+    "sector": "Konstruksi"
+   },
+   "scenario": "Klien menemukan biaya yang belum dibebankan sehingga pembetulan SPT Tahunan akan mengubah posisi menjadi lebih bayar.",
+   "question": "Sampai kapan pembetulan SPT yang menyatakan lebih bayar dapat disampaikan?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Paling lambat 2 tahun sebelum daluwarsa penetapan",
+     "quality": "best",
+     "feedback": "Tepat."
+    },
+    {
+     "id": "b",
+     "text": "Kapan saja selama belum dilakukan pemeriksaan",
+     "quality": "wrong",
+     "feedback": "Itu syarat umum pembetulan, tetapi SPT lebih bayar/rugi punya batas waktu khusus."
+    },
+    {
+     "id": "c",
+     "text": "Paling lambat 3 bulan setelah SPT awal dilaporkan",
+     "quality": "wrong",
+     "feedback": "Tidak ada batas 3 bulan."
+    },
+    {
+     "id": "d",
+     "text": "Tidak boleh; lebih bayar hanya lewat keberatan",
+     "quality": "wrong",
+     "feedback": "Pembetulan lebih bayar diperbolehkan dengan batas waktu."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Pembetulan SPT yang menyatakan rugi atau lebih bayar harus disampaikan paling lama 2 tahun sebelum daluwarsa penetapan, selain syarat umum bahwa Dirjen Pajak belum melakukan pemeriksaan.",
+   "legalBasis": [
+    "UU KUP Pasal 8 ayat (1) dan (1a)"
+   ],
+   "regs": [
+    "UU-KUP"
+   ],
+   "tags": [
+    "pembetulan",
+    "lebih bayar"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "kup-005",
+   "version": 1,
+   "topic": "kup_pp",
+   "ukpLevel": "A",
+   "tier": 2,
+   "difficulty": 2,
+   "type": "mcq",
+   "client": {
+    "name": "CV Tirta Mandiri",
+    "kind": "Badan",
+    "sector": "Air minum"
+   },
+   "scenario": "SKPKB PPN dikirim DJP pada 5 Maret dan diterima klien pada 9 Maret. Klien tidak setuju dengan koreksinya.",
+   "question": "Dalam berapa lama keberatan harus diajukan?",
+   "options": [
+    {
+     "id": "a",
+     "text": "3 bulan sejak tanggal dikirim surat ketetapan (5 Maret)",
+     "quality": "best",
+     "feedback": "Tepat. Acuannya tanggal dikirim."
+    },
+    {
+     "id": "b",
+     "text": "3 bulan sejak surat ketetapan diterima (9 Maret)",
+     "quality": "risky",
+     "feedback": "Acuan 'diterima' dipakai untuk banding, bukan keberatan. Hari-hari terakhir bisa terlewat.",
+     "effects": {
+      "risk": 10
+     }
+    },
+    {
+     "id": "c",
+     "text": "1 bulan sejak tanggal dikirim",
+     "quality": "wrong",
+     "feedback": "Terlalu pendek."
+    },
+    {
+     "id": "d",
+     "text": "6 bulan sejak tanggal dikirim",
+     "quality": "wrong",
+     "feedback": "Terlalu panjang."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Keberatan diajukan dalam 3 bulan sejak tanggal dikirim surat ketetapan pajak atau sejak tanggal pemotongan/pemungutan, kecuali WP dapat menunjukkan keadaan di luar kekuasaannya.",
+   "legalBasis": [
+    "UU KUP Pasal 25 ayat (3)"
+   ],
+   "regs": [
+    "UU-KUP"
+   ],
+   "tags": [
+    "keberatan",
+    "jangka waktu"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "kup-006",
+   "version": 1,
+   "topic": "kup_pp",
+   "ukpLevel": "A",
+   "tier": 2,
+   "difficulty": 3,
+   "type": "mcq",
+   "client": {
+    "name": "PT Anugerah Plastik",
+    "kind": "Badan",
+    "sector": "Manufaktur"
+   },
+   "scenario": "Keberatan klien ditolak seluruhnya, dan klien memutuskan tidak mengajukan banding.",
+   "question": "Sanksi apa yang dikenakan?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Denda 30% dari pajak berdasarkan keputusan keberatan, dikurangi pajak yang telah dibayar sebelum keberatan",
+     "quality": "best",
+     "feedback": "Tepat, sesuai UU HPP."
+    },
+    {
+     "id": "b",
+     "text": "Denda 50%",
+     "quality": "wrong",
+     "feedback": "50% adalah tarif sebelum UU HPP."
+    },
+    {
+     "id": "c",
+     "text": "Denda 60%",
+     "quality": "wrong",
+     "feedback": "60% untuk banding yang ditolak."
+    },
+    {
+     "id": "d",
+     "text": "Tidak ada sanksi",
+     "quality": "wrong",
+     "feedback": "Keberatan yang ditolak dikenai denda."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Jika keberatan ditolak atau dikabulkan sebagian dan WP tidak banding, WP dikenai denda 30% dari jumlah pajak berdasarkan keputusan keberatan dikurangi pajak yang telah dibayar sebelum mengajukan keberatan.",
+   "legalBasis": [
+    "UU KUP Pasal 25 ayat (9) s.t.d.t.d. UU HPP"
+   ],
+   "regs": [
+    "UU-KUP"
+   ],
+   "tags": [
+    "keberatan",
+    "sanksi"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "sp2dk-001",
+   "version": 1,
+   "topic": "kup_pp",
+   "ukpLevel": "A",
+   "tier": 2,
+   "difficulty": 3,
+   "type": "negotiation",
+   "client": {
+    "name": "PT Berkah Niaga",
+    "kind": "Badan",
+    "sector": "Grosir"
+   },
+   "scenario": "Klien menerima SP2DK karena omzet di SPT Tahunan PPh lebih kecil Rp2 miliar daripada total DPP di SPT Masa PPN. Anda diminta mendampingi pertemuan klarifikasi.",
+   "question": "Strategi apa yang paling tepat?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Susun ekualisasi omzet PPh vs DPP PPN, jelaskan beda waktu dengan bukti, dan sarankan pembetulan bila memang ada kekurangan",
+     "quality": "best",
+     "feedback": "Klarifikasi berbasis data adalah cara paling efektif."
+    },
+    {
+     "id": "b",
+     "text": "Datang tanpa data, janjikan dokumen menyusul",
+     "quality": "ok",
+     "feedback": "Bisa diterima, tetapi kredibilitas turun dan risiko pemeriksaan naik.",
+     "effects": {
+      "risk": 5
+     }
+    },
+    {
+     "id": "c",
+     "text": "Abaikan SP2DK karena bukan surat ketetapan",
+     "quality": "risky",
+     "feedback": "Mengabaikan SP2DK dapat berujung pemeriksaan.",
+     "effects": {
+      "risk": 20
+     }
+    },
+    {
+     "id": "d",
+     "text": "Bantah bahwa data DJP pasti salah tanpa menunjukkan bukti",
+     "quality": "wrong",
+     "feedback": "Tanpa bukti, argumen tidak bernilai."
+    }
+   ],
+   "correct": "a",
+   "explanation": "SP2DK adalah sarana pengawasan untuk meminta penjelasan atas data. Respons terbaik adalah ekualisasi yang menjelaskan selisih (misalnya uang muka, retur, beda periode) dan pembetulan SPT bila ternyata ada kekurangan.",
+   "legalBasis": [
+    "UU KUP Pasal 8",
+    "PMK 111/2025"
+   ],
+   "regs": [
+    "UU-KUP",
+    "PMK-111-2025"
+   ],
+   "statCheck": {
+    "stat": "KOM",
+    "threshold": 20,
+    "bonusRep": 3
+   },
+   "tags": [
+    "SP2DK",
+    "ekualisasi"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "ppn-002",
+   "version": 1,
+   "topic": "ppn",
+   "ukpLevel": "A",
+   "tier": 2,
+   "difficulty": 2,
+   "type": "mcq",
+   "client": {
+    "name": "PT Daya Elektrik",
+    "kind": "PKP",
+    "sector": "Elektronik"
+   },
+   "scenario": "Faktur pajak masukan tertanggal Januari 2026 baru ditemukan tim akuntansi pada Mei 2026. Faktur belum dibebankan sebagai biaya.",
+   "question": "Masa pajak paling akhir untuk mengkreditkan PM tersebut tanpa pembetulan masa Januari adalah?",
+   "options": [
+    {
+     "id": "a",
+     "text": "April 2026",
+     "quality": "best",
+     "feedback": "Tepat: paling lama 3 masa setelah berakhirnya masa saat faktur dibuat."
+    },
+    {
+     "id": "b",
+     "text": "Maret 2026",
+     "quality": "wrong",
+     "feedback": "Kurang satu masa."
+    },
+    {
+     "id": "c",
+     "text": "Desember 2026",
+     "quality": "wrong",
+     "feedback": "Tidak sampai akhir tahun."
+    },
+    {
+     "id": "d",
+     "text": "Juli 2026",
+     "quality": "wrong",
+     "feedback": "Terlalu jauh."
+    }
+   ],
+   "correct": "a",
+   "explanation": "PM yang belum dikreditkan pada masa yang sama dapat dikreditkan paling lama 3 masa pajak setelah berakhirnya masa pajak saat faktur dibuat: Februari, Maret, April. Lewat dari itu, klien perlu pembetulan SPT Masa Januari.",
+   "legalBasis": [
+    "UU PPN Pasal 9 ayat (9)"
+   ],
+   "regs": [
+    "UU-PPN"
+   ],
+   "tags": [
+    "pajak masukan",
+    "pengkreditan"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "ppn-003",
+   "version": 1,
+   "topic": "ppn",
+   "ukpLevel": "A",
+   "tier": 2,
+   "difficulty": 1,
+   "type": "mcq",
+   "client": {
+    "name": "PT Sumber Pangan",
+    "kind": "PKP",
+    "sector": "Makanan"
+   },
+   "scenario": "Klien terlambat menyampaikan SPT Masa PPN masa Agustus.",
+   "question": "Berapa denda keterlambatannya?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp500.000",
+     "quality": "best",
+     "feedback": "Tepat."
+    },
+    {
+     "id": "b",
+     "text": "Rp100.000",
+     "quality": "wrong",
+     "feedback": "Itu untuk SPT Masa selain PPN."
+    },
+    {
+     "id": "c",
+     "text": "Rp1.000.000",
+     "quality": "wrong",
+     "feedback": "Itu untuk SPT Tahunan Badan."
+    },
+    {
+     "id": "d",
+     "text": "2% dari PPN terutang",
+     "quality": "wrong",
+     "feedback": "Bukan persentase."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Keterlambatan SPT Masa PPN dikenai denda Rp500.000 per SPT.",
+   "legalBasis": [
+    "UU KUP Pasal 7 ayat (1)"
+   ],
+   "regs": [
+    "UU-KUP"
+   ],
+   "tags": [
+    "sanksi",
+    "SPT Masa"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "pot-004",
+   "version": 2,
+   "topic": "pph_potput",
+   "ukpLevel": "A",
+   "tier": 2,
+   "difficulty": 3,
+   "type": "calc",
+   "client": {
+    "name": "PT Gemilang Event",
+    "kind": "Badan",
+    "sector": "Event organizer"
+   },
+   "scenario": "Staf keuangan PT Gemilang Event hendak memotong PPh 23 sebesar 4% atas tagihan jasa sound system Rp10.000.000 (belum PPN) dari CV Suara Prima, karena NPWP vendor tidak ada di arsip lama. Identitas vendor ternyata valid di Coretax.",
+   "question": "Berapa PPh Pasal 23 yang seharusnya dipotong?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp200.000",
+     "quality": "best",
+     "feedback": "Tepat: 2% × Rp10 juta. Cukup validasi identitas vendor; badan wajib ber-NPWP."
+    },
+    {
+     "id": "b",
+     "text": "Rp400.000",
+     "quality": "wrong",
+     "feedback": "Kebiasaan lama \"tanpa NPWP = 4%\" tidak relevan: vendor badan wajib terdaftar dan identitasnya valid."
+    },
+    {
+     "id": "c",
+     "text": "Rp240.000",
+     "quality": "wrong",
+     "feedback": "Tidak ada tambahan 20% dalam PPh 23."
+    },
+    {
+     "id": "d",
+     "text": "Rp220.000",
+     "quality": "wrong",
+     "feedback": "Dasar pemotongan adalah jumlah bruto tanpa PPN."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Badan wajib mendaftar dan memperoleh NPWP paling lama 1 bulan setelah didirikan (PMK 81/2024 Pasal 40), sedangkan NPWP orang pribadi penduduk adalah NIK yang diaktivasi (Pasal 16 ayat (2)). Yang dibutuhkan adalah validasi identitas vendor, lalu potong tarif normal 2% dari bruto tanpa PPN.",
+   "legalBasis": [
+    "UU PPh Pasal 23 ayat (1) huruf c angka 2",
+    "PMK 81/2024 Pasal 40",
+    "PMK 81/2024 Pasal 16 ayat (2)"
+   ],
+   "regs": [
+    "UU-PPH",
+    "PMK-81-2024"
+   ],
+   "tags": [
+    "PPh 23",
+    "NPWP/NIK"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "bdn-001",
+   "version": 1,
+   "topic": "pph_badan",
+   "ukpLevel": "B",
+   "tier": 3,
+   "difficulty": 2,
+   "type": "calc",
+   "client": {
+    "name": "PT Baja Perkasa",
+    "kind": "Badan",
+    "sector": "Industri baja"
+   },
+   "scenario": "PT Baja Perkasa (peredaran bruto Rp180 miliar, bukan perusahaan terbuka) mempunyai PKP Rp2.000.000.000.",
+   "question": "Berapa PPh Badan terutang?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp440.000.000",
+     "quality": "best",
+     "feedback": "Tepat: 22% × Rp2 miliar."
+    },
+    {
+     "id": "b",
+     "text": "Rp500.000.000",
+     "quality": "wrong",
+     "feedback": "25% adalah tarif lama."
+    },
+    {
+     "id": "c",
+     "text": "Rp220.000.000",
+     "quality": "wrong",
+     "feedback": "Fasilitas Pasal 31E hanya untuk peredaran bruto s.d. Rp50 miliar."
+    },
+    {
+     "id": "d",
+     "text": "Rp380.000.000",
+     "quality": "wrong",
+     "feedback": "Tarif 19% (22% − 3%) hanya untuk perseroan terbuka yang memenuhi syarat Pasal 17 ayat (2b)."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Tarif PPh WP Badan dalam negeri dan BUT adalah 22% sejak tahun pajak 2022 (UU HPP).",
+   "legalBasis": [
+    "UU PPh Pasal 17 ayat (1) huruf b s.t.d.t.d. UU HPP"
+   ],
+   "regs": [
+    "UU-PPH"
+   ],
+   "tags": [
+    "tarif badan"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "bdn-002",
+   "version": 1,
+   "topic": "pph_badan",
+   "ukpLevel": "B",
+   "tier": 3,
+   "difficulty": 4,
+   "type": "calc",
+   "client": {
+    "name": "PT Rasa Nusantara",
+    "kind": "Badan",
+    "sector": "Katering"
+   },
+   "scenario": "PT Rasa Nusantara memiliki peredaran bruto Rp9,6 miliar dan PKP Rp1 miliar. Perusahaan tidak memakai PPh final UMKM.",
+   "question": "Berapa PPh Badan terutang dengan fasilitas Pasal 31E?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp165.000.000",
+     "quality": "best",
+     "feedback": "Tepat: (50%×22%×Rp500 juta) + (22%×Rp500 juta)."
+    },
+    {
+     "id": "b",
+     "text": "Rp110.000.000",
+     "quality": "wrong",
+     "feedback": "Fasilitas hanya untuk porsi peredaran bruto s.d. Rp4,8 miliar."
+    },
+    {
+     "id": "c",
+     "text": "Rp220.000.000",
+     "quality": "wrong",
+     "feedback": "Fasilitas Pasal 31E terlewat."
+    },
+    {
+     "id": "d",
+     "text": "Rp209.440.000",
+     "quality": "wrong",
+     "feedback": "Porsi fasilitas = 4,8/9,6 dari PKP, bukan 4,8/50."
+    }
+   ],
+   "correct": "a",
+   "explanation": "PKP yang mendapat fasilitas = (Rp4,8 M ÷ Rp9,6 M) × Rp1 M = Rp500 juta, dikenai 11%. Sisanya Rp500 juta dikenai 22%. Total Rp55 juta + Rp110 juta = Rp165 juta.",
+   "legalBasis": [
+    "UU PPh Pasal 31E ayat (1)"
+   ],
+   "regs": [
+    "UU-PPH"
+   ],
+   "tags": [
+    "Pasal 31E",
+    "fasilitas"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "bdn-003",
+   "version": 1,
+   "topic": "pph_badan",
+   "ukpLevel": "B",
+   "tier": 3,
+   "difficulty": 2,
+   "type": "mcq",
+   "client": {
+    "name": "PT Garmen Prima",
+    "kind": "Badan",
+    "sector": "Garmen"
+   },
+   "scenario": "Pabrik menyediakan makan siang di kantin untuk seluruh pegawai setiap hari kerja.",
+   "question": "Bagaimana perlakuan PPh-nya setelah UU HPP?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bukan objek PPh bagi pegawai dan dapat dibebankan sebagai biaya oleh pemberi kerja",
+     "quality": "best",
+     "feedback": "Tepat."
+    },
+    {
+     "id": "b",
+     "text": "Objek PPh 21 pegawai dan dapat dibebankan",
+     "quality": "wrong",
+     "feedback": "Makanan untuk seluruh pegawai dikecualikan dari objek."
+    },
+    {
+     "id": "c",
+     "text": "Bukan objek bagi pegawai dan tidak dapat dibebankan",
+     "quality": "wrong",
+     "feedback": "Itu perlakuan rezim lama sebelum UU HPP."
+    },
+    {
+     "id": "d",
+     "text": "Objek PPh 21 dan tidak dapat dibebankan",
+     "quality": "wrong",
+     "feedback": "Keliru di kedua sisi."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Sejak UU HPP, natura pada dasarnya objek PPh bagi penerima dan dapat dibiayakan pemberi kerja. Makanan dan minuman bagi seluruh pegawai termasuk natura yang dikecualikan dari objek PPh, dan tetap dapat dibebankan.",
+   "legalBasis": [
+    "UU PPh Pasal 4 ayat (3) huruf d s.t.d.t.d. UU HPP",
+    "PMK 66/2023"
+   ],
+   "regs": [
+    "UU-PPH",
+    "PMK-66-2023"
+   ],
+   "tags": [
+    "natura"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "bdn-004",
+   "version": 1,
+   "topic": "pph_badan",
+   "ukpLevel": "B",
+   "tier": 3,
+   "difficulty": 2,
+   "type": "calc",
+   "client": {
+    "name": "PT Data Kreatif",
+    "kind": "Badan",
+    "sector": "Teknologi"
+   },
+   "scenario": "Perusahaan membeli laptop kantor Rp24.000.000 pada awal tahun dan memilih metode garis lurus untuk fiskal.",
+   "question": "Berapa penyusutan fiskal setahun penuh?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp6.000.000",
+     "quality": "best",
+     "feedback": "Tepat: kelompok 1, masa manfaat 4 tahun, 25%."
+    },
+    {
+     "id": "b",
+     "text": "Rp12.000.000",
+     "quality": "wrong",
+     "feedback": "50% adalah tarif saldo menurun, bukan garis lurus."
+    },
+    {
+     "id": "c",
+     "text": "Rp3.000.000",
+     "quality": "wrong",
+     "feedback": "12,5% adalah tarif kelompok 2."
+    },
+    {
+     "id": "d",
+     "text": "Rp24.000.000",
+     "quality": "wrong",
+     "feedback": "Laptop tidak langsung dibiayakan sekaligus."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Harta berwujud bukan bangunan kelompok 1 bermasa manfaat 4 tahun: tarif garis lurus 25% atau saldo menurun 50%.",
+   "legalBasis": [
+    "UU PPh Pasal 11 ayat (6)"
+   ],
+   "regs": [
+    "UU-PPH"
+   ],
+   "tags": [
+    "penyusutan"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "ak-001",
+   "version": 1,
+   "topic": "akuntansi",
+   "ukpLevel": "B",
+   "tier": 3,
+   "difficulty": 2,
+   "type": "mcq",
+   "client": {
+    "name": "PT Kertas Abadi",
+    "kind": "Badan",
+    "sector": "Kertas"
+   },
+   "scenario": "Dalam laba rugi komersial terdapat akun 'Beban PPh Badan' Rp350 juta yang mengurangi laba sebelum pajak versi manajemen.",
+   "question": "Bagaimana perlakuannya dalam rekonsiliasi fiskal?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Penyesuaian fiskal positif",
+     "quality": "best",
+     "feedback": "Tepat: PPh bukan biaya yang dapat dikurangkan."
+    },
+    {
+     "id": "b",
+     "text": "Penyesuaian fiskal negatif",
+     "quality": "wrong",
+     "feedback": "Arah koreksi terbalik."
+    },
+    {
+     "id": "c",
+     "text": "Tidak perlu dikoreksi",
+     "quality": "wrong",
+     "feedback": "PPh tidak boleh mengurangi penghasilan bruto."
+    },
+    {
+     "id": "d",
+     "text": "Dikapitalisasi ke aset",
+     "quality": "wrong",
+     "feedback": "Tidak relevan."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Pajak Penghasilan tidak dapat dikurangkan dalam menghitung PKP, sehingga beban PPh dalam laporan komersial menjadi penyesuaian fiskal positif.",
+   "legalBasis": [
+    "UU PPh Pasal 9 ayat (1) huruf h"
+   ],
+   "regs": [
+    "UU-PPH"
+   ],
+   "tags": [
+    "rekonsiliasi fiskal"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "ak-002",
+   "version": 1,
+   "topic": "akuntansi",
+   "ukpLevel": "B",
+   "tier": 4,
+   "difficulty": 3,
+   "type": "mcq",
+   "client": {
+    "name": "PT Mesin Andalan",
+    "kind": "Badan",
+    "sector": "Alat berat"
+   },
+   "scenario": "Penyusutan fiskal mesin lebih besar daripada penyusutan komersial, sehingga nilai buku fiskal mesin lebih kecil daripada nilai tercatat.",
+   "question": "Apa dampaknya dalam akuntansi pajak tangguhan?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Beda temporer kena pajak, diakui liabilitas pajak tangguhan",
+     "quality": "best",
+     "feedback": "Tepat."
+    },
+    {
+     "id": "b",
+     "text": "Beda temporer dapat dikurangkan, diakui aset pajak tangguhan",
+     "quality": "wrong",
+     "feedback": "Arahnya terbalik."
+    },
+    {
+     "id": "c",
+     "text": "Beda tetap, tidak ada pajak tangguhan",
+     "quality": "wrong",
+     "feedback": "Beda penyusutan akan berbalik di masa depan."
+    },
+    {
+     "id": "d",
+     "text": "Cukup diungkapkan di catatan tanpa pengakuan",
+     "quality": "wrong",
+     "feedback": "Liabilitas pajak tangguhan wajib diakui."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Dasar pengenaan pajak aset lebih kecil daripada jumlah tercatatnya, sehingga di masa depan laba fiskal lebih besar. Ini beda temporer kena pajak yang menimbulkan liabilitas pajak tangguhan.",
+   "legalBasis": [
+    "PSAK 212 Pajak Penghasilan (d/h PSAK 46)"
+   ],
+   "regs": [
+    "PSAK-212"
+   ],
+   "tags": [
+    "pajak tangguhan"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "pbb-001",
+   "version": 1,
+   "topic": "pbb_p5l",
+   "ukpLevel": "B",
+   "tier": 3,
+   "difficulty": 2,
+   "type": "mcq",
+   "client": {
+    "name": "PT Sawit Lestari",
+    "kind": "Badan",
+    "sector": "Perkebunan"
+   },
+   "scenario": "Klien memiliki kebun sawit di Kalimantan dan rumah dinas karyawan di kota kabupaten yang terpisah dari areal kebun.",
+   "question": "Siapa yang mengadministrasikan PBB atas areal kebun sawitnya?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Direktorat Jenderal Pajak sebagai PBB-P5L sektor perkebunan",
+     "quality": "best",
+     "feedback": "Tepat."
+    },
+    {
+     "id": "b",
+     "text": "Pemerintah kabupaten sebagai PBB-P2",
+     "quality": "wrong",
+     "feedback": "PBB-P2 mengecualikan kawasan usaha perkebunan, perhutanan, dan pertambangan."
+    },
+    {
+     "id": "c",
+     "text": "Badan Pertanahan Nasional",
+     "quality": "wrong",
+     "feedback": "BPN tidak memungut PBB."
+    },
+    {
+     "id": "d",
+     "text": "Tidak terutang PBB karena lahan HGU",
+     "quality": "wrong",
+     "feedback": "HGU perkebunan tetap objek PBB."
+    }
+   ],
+   "correct": "a",
+   "explanation": "PBB sektor perkebunan, perhutanan, pertambangan, dan sektor lainnya (P5L) tetap pajak pusat yang dikelola DJP. PBB perdesaan dan perkotaan (PBB-P2) adalah pajak daerah dan tidak mencakup kawasan usaha tersebut.",
+   "legalBasis": [
+    "UU PBB s.t.d.d. UU 12/1994",
+    "UU 1/2022 (HKPD)"
+   ],
+   "regs": [
+    "UU-PBB",
+    "UU-HKPD-1-2022"
+   ],
+   "tags": [
+    "PBB-P5L",
+    "kewenangan"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "kup-007",
+   "version": 1,
+   "topic": "kup_pp",
+   "ukpLevel": "A",
+   "tier": 3,
+   "difficulty": 3,
+   "type": "mcq",
+   "client": {
+    "name": "PT Fortuna Trading",
+    "kind": "Badan",
+    "sector": "Impor"
+   },
+   "scenario": "Klien sedang menjalani pemeriksaan bukti permulaan dan ingin mengungkapkan ketidakbenaran perbuatannya sendiri sebelum penyidikan dimulai.",
+   "question": "Selain pokok pajak yang kurang dibayar, sanksi apa yang wajib dilunasi?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Denda 100% dari pajak kurang dibayar",
+     "quality": "best",
+     "feedback": "Tepat, sesuai UU HPP."
+    },
+    {
+     "id": "b",
+     "text": "Denda 150%",
+     "quality": "wrong",
+     "feedback": "150% adalah ketentuan sebelum UU HPP."
+    },
+    {
+     "id": "c",
+     "text": "Bunga 2% per bulan, maksimal 24 bulan",
+     "quality": "wrong",
+     "feedback": "Itu pola sanksi bunga rezim lama."
+    },
+    {
+     "id": "d",
+     "text": "Tidak ada sanksi karena mengungkapkan sendiri",
+     "quality": "wrong",
+     "feedback": "Pengungkapan tetap disertai denda."
+    }
+   ],
+   "correct": "a",
+   "explanation": "WP yang mengungkapkan ketidakbenaran perbuatan saat pemeriksaan bukti permulaan, sebelum penyidikan diberitahukan, harus melunasi pajak kurang dibayar beserta denda 100%.",
+   "legalBasis": [
+    "UU KUP Pasal 8 ayat (3) dan (3a) s.t.d.t.d. UU HPP"
+   ],
+   "regs": [
+    "UU-KUP"
+   ],
+   "tags": [
+    "bukti permulaan",
+    "sanksi"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "sgk-001",
+   "version": 1,
+   "topic": "kup_pp",
+   "ukpLevel": "A",
+   "tier": 4,
+   "difficulty": 3,
+   "type": "mcq",
+   "client": {
+    "name": "PT Samudra Kargo",
+    "kind": "Badan",
+    "sector": "Pelayaran"
+   },
+   "scenario": "Keputusan keberatan (ditolak) dikirim DJP pada 2 Juni dan diterima klien pada 6 Juni. Klien ingin banding.",
+   "question": "Kapan batas waktu pengajuan banding?",
+   "options": [
+    {
+     "id": "a",
+     "text": "3 bulan sejak keputusan keberatan diterima (6 Juni)",
+     "quality": "best",
+     "feedback": "Tepat. Acuan banding adalah tanggal diterima."
+    },
+    {
+     "id": "b",
+     "text": "3 bulan sejak tanggal keputusan dikirim (2 Juni)",
+     "quality": "ok",
+     "feedback": "Aman karena lebih awal, tetapi dasar hukumnya keliru."
+    },
+    {
+     "id": "c",
+     "text": "14 hari sejak keputusan diterima",
+     "quality": "wrong",
+     "feedback": "14 hari untuk gugatan atas pelaksanaan penagihan."
+    },
+    {
+     "id": "d",
+     "text": "30 hari sejak keputusan diterima",
+     "quality": "wrong",
+     "feedback": "30 hari untuk gugatan atas keputusan tertentu lainnya."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Banding ke Pengadilan Pajak diajukan dalam 3 bulan sejak keputusan keberatan diterima, dilampiri salinan keputusan tersebut.",
+   "legalBasis": [
+    "UU KUP Pasal 27 ayat (3)",
+    "UU 14/2002 Pasal 35 ayat (2)"
+   ],
+   "regs": [
+    "UU-KUP",
+    "UU-PP-14-2002"
+   ],
+   "tags": [
+    "banding"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "sgk-002",
+   "version": 1,
+   "topic": "kup_pp",
+   "ukpLevel": "A",
+   "tier": 4,
+   "difficulty": 3,
+   "type": "mcq",
+   "client": {
+    "name": "PT Wira Bangun",
+    "kind": "Badan",
+    "sector": "Properti"
+   },
+   "scenario": "Jurusita memberitahukan Surat Paksa kepada klien, padahal utang pajaknya sudah lunas. Klien ingin melawan pelaksanaan Surat Paksa itu.",
+   "question": "Upaya hukum dan tenggatnya?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Gugatan ke Pengadilan Pajak, paling lama 14 hari sejak tanggal pelaksanaan penagihan",
+     "quality": "best",
+     "feedback": "Tepat."
+    },
+    {
+     "id": "b",
+     "text": "Keberatan ke DJP dalam 3 bulan",
+     "quality": "wrong",
+     "feedback": "Pelaksanaan penagihan tidak dapat diajukan keberatan."
+    },
+    {
+     "id": "c",
+     "text": "Banding dalam 3 bulan",
+     "quality": "wrong",
+     "feedback": "Banding untuk keputusan keberatan."
+    },
+    {
+     "id": "d",
+     "text": "Gugatan ke PTUN dalam 90 hari",
+     "quality": "wrong",
+     "feedback": "Sengketa pajak menjadi kompetensi Pengadilan Pajak."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Gugatan terhadap pelaksanaan Surat Paksa, Surat Perintah Melaksanakan Penyitaan, atau Pengumuman Lelang diajukan ke Pengadilan Pajak dalam 14 hari sejak tanggal pelaksanaan penagihan.",
+   "legalBasis": [
+    "UU KUP Pasal 23 ayat (2) dan (3)",
+    "UU 14/2002 Pasal 40 ayat (2)"
+   ],
+   "regs": [
+    "UU-KUP",
+    "UU-PP-14-2002"
+   ],
+   "tags": [
+    "gugatan",
+    "penagihan"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "sgk-003",
+   "version": 1,
+   "topic": "kup_pp",
+   "ukpLevel": "A",
+   "tier": 4,
+   "difficulty": 3,
+   "type": "mcq",
+   "client": {
+    "name": "PT Energi Hijau",
+    "kind": "Badan",
+    "sector": "Energi"
+   },
+   "scenario": "Banding klien atas SKPKB PPh Badan ditolak seluruhnya oleh Pengadilan Pajak.",
+   "question": "Sanksi administrasi apa yang timbul?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Denda 60% dari pajak berdasarkan putusan banding dikurangi pajak yang telah dibayar sebelum keberatan",
+     "quality": "best",
+     "feedback": "Tepat, sesuai UU HPP."
+    },
+    {
+     "id": "b",
+     "text": "Denda 100%",
+     "quality": "wrong",
+     "feedback": "100% adalah tarif sebelum UU HPP."
+    },
+    {
+     "id": "c",
+     "text": "Denda 30%",
+     "quality": "wrong",
+     "feedback": "30% untuk keberatan yang ditolak tanpa banding."
+    },
+    {
+     "id": "d",
+     "text": "Tidak ada sanksi tambahan",
+     "quality": "wrong",
+     "feedback": "Banding ditolak menimbulkan denda."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Jika banding ditolak atau dikabulkan sebagian, WP dikenai denda 60% dari jumlah pajak berdasarkan putusan banding dikurangi pembayaran sebelum mengajukan keberatan.",
+   "legalBasis": [
+    "UU KUP Pasal 27 ayat (5d) s.t.d.t.d. UU HPP"
+   ],
+   "regs": [
+    "UU-KUP"
+   ],
+   "tags": [
+    "banding",
+    "sanksi"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "sgk-004",
+   "version": 1,
+   "topic": "kup_pp",
+   "ukpLevel": "A",
+   "tier": 4,
+   "difficulty": 3,
+   "type": "mcq",
+   "client": {
+    "name": "PT Kencana Mining",
+    "kind": "Badan",
+    "sector": "Tambang"
+   },
+   "scenario": "Klien kalah di Pengadilan Pajak dan menemukan bukti tertulis baru yang menentukan, yang tidak dapat ditemukan saat persidangan.",
+   "question": "Upaya hukum apa yang tersedia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Peninjauan Kembali ke Mahkamah Agung",
+     "quality": "best",
+     "feedback": "Tepat. Putusan Pengadilan Pajak final; tersisa upaya luar biasa PK."
+    },
+    {
+     "id": "b",
+     "text": "Kasasi ke Mahkamah Agung",
+     "quality": "wrong",
+     "feedback": "Tidak ada kasasi atas putusan Pengadilan Pajak."
+    },
+    {
+     "id": "c",
+     "text": "Banding ke Pengadilan Tinggi TUN",
+     "quality": "wrong",
+     "feedback": "Tidak berwenang."
+    },
+    {
+     "id": "d",
+     "text": "Mengajukan keberatan ulang ke DJP",
+     "quality": "wrong",
+     "feedback": "Proses keberatan sudah selesai."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Putusan Pengadilan Pajak merupakan putusan akhir yang berkekuatan hukum tetap. Pihak yang bersengketa dapat mengajukan Peninjauan Kembali ke Mahkamah Agung, antara lain bila ada bukti tertulis baru yang penting dan bersifat menentukan.",
+   "legalBasis": [
+    "UU 14/2002 Pasal 77 ayat (1) dan (3)",
+    "UU 14/2002 Pasal 91"
+   ],
+   "regs": [
+    "UU-PP-14-2002"
+   ],
+   "tags": [
+    "PK",
+    "Mahkamah Agung"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "pngh-001",
+   "version": 1,
+   "topic": "kup_pp",
+   "ukpLevel": "A",
+   "tier": 4,
+   "difficulty": 2,
+   "type": "mcq",
+   "client": {
+    "name": "CV Maju Terus",
+    "kind": "Badan",
+    "sector": "Bengkel"
+   },
+   "scenario": "Surat Paksa telah diberitahukan kepada penanggung pajak CV Maju Terus pada Senin pukul 10.00. Utang belum dilunasi.",
+   "question": "Kapan paling cepat penyitaan dapat dilaksanakan?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Setelah lewat 2 × 24 jam sejak Surat Paksa diberitahukan",
+     "quality": "best",
+     "feedback": "Tepat."
+    },
+    {
+     "id": "b",
+     "text": "Langsung saat Surat Paksa diberitahukan",
+     "quality": "wrong",
+     "feedback": "Ada tenggang 2 × 24 jam."
+    },
+    {
+     "id": "c",
+     "text": "Setelah 21 hari",
+     "quality": "wrong",
+     "feedback": "21 hari bukan tenggang penyitaan setelah Surat Paksa."
+    },
+    {
+     "id": "d",
+     "text": "Setelah 14 hari",
+     "quality": "wrong",
+     "feedback": "14 hari bukan tenggang penyitaan; jangka 14 hari dikenal pada tahap lelang."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Pelaksanaan Surat Paksa tidak dapat dilanjutkan dengan penyitaan sebelum lewat 2 × 24 jam setelah Surat Paksa diberitahukan. Bila utang tetap tidak dilunasi, pejabat menerbitkan Surat Perintah Melaksanakan Penyitaan.",
+   "legalBasis": [
+    "UU PPSP Pasal 11",
+    "UU PPSP Pasal 12 ayat (1)"
+   ],
+   "regs": [
+    "UU-PPSP"
+   ],
+   "tags": [
+    "penagihan",
+    "penyitaan"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "eti-002",
+   "version": 1,
+   "topic": "etika",
+   "ukpLevel": "ETIKA",
+   "tier": 4,
+   "difficulty": 3,
+   "type": "ethics",
+   "client": {
+    "name": "PT Pesaing Utama",
+    "kind": "Badan",
+    "sector": "Ritel"
+   },
+   "scenario": "Anda sedang menangani sengketa PT Alfa. Pesaing langsungnya, PT Pesaing Utama, meminta Anda menyusun strategi yang memakai kelemahan posisi pajak PT Alfa yang Anda ketahui.",
+   "question": "Apa sikap yang benar?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tolak penugasan karena benturan kepentingan dan jaga kerahasiaan informasi PT Alfa",
+     "quality": "best",
+     "feedback": "Profesional.",
+     "effects": {
+      "integrity": 5
+     }
+    },
+    {
+     "id": "b",
+     "text": "Terima, asal tidak menyebut nama PT Alfa",
+     "quality": "wrong",
+     "feedback": "Tetap memakai informasi rahasia klien.",
+     "effects": {
+      "integrity": -12,
+      "risk": 30,
+      "feeMultiplier": 2
+     }
+    },
+    {
+     "id": "c",
+     "text": "Terima dan tugaskan staf lain tanpa pemisahan informasi",
+     "quality": "wrong",
+     "feedback": "Benturan kepentingan tetap ada.",
+     "effects": {
+      "integrity": -8,
+      "risk": 20,
+      "feeMultiplier": 1.5
+     }
+    },
+    {
+     "id": "d",
+     "text": "Tanya PT Alfa apakah keberatan",
+     "quality": "ok",
+     "feedback": "Transparan, tetapi memakai info rahasia untuk pesaing tidak bisa dibenarkan meski ada izin.",
+     "effects": {
+      "integrity": 1
+     }
+    }
+   ],
+   "correct": "a",
+   "explanation": "Konsultan wajib menghindari benturan kepentingan dan menjaga kerahasiaan informasi klien. Penugasan yang menuntut pemakaian informasi rahasia klien lain harus ditolak.",
+   "legalBasis": [
+    "Kode etik asosiasi konsultan pajak: benturan kepentingan dan kerahasiaan"
+   ],
+   "regs": [
+    "KODE-ETIK"
+   ],
+   "tags": [
+    "benturan kepentingan"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "eti-003",
+   "version": 1,
+   "topic": "etika",
+   "ukpLevel": "ETIKA",
+   "tier": 2,
+   "difficulty": 2,
+   "type": "ethics",
+   "client": {
+    "name": "Wartawan Bisnis",
+    "kind": "Pihak ketiga",
+    "sector": "Media"
+   },
+   "scenario": "Seorang wartawan menelepon dan meminta angka omzet serta nilai sengketa salah satu klien Anda yang sedang ramai diberitakan.",
+   "question": "Bagaimana Anda menanggapinya?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Menolak memberi atau mengonfirmasi informasi apa pun tentang klien",
+     "quality": "best",
+     "feedback": "Kerahasiaan klien terjaga.",
+     "effects": {
+      "integrity": 3
+     }
+    },
+    {
+     "id": "b",
+     "text": "Memberi kisaran angka tanpa menyebut nama klien",
+     "quality": "wrong",
+     "feedback": "Klien tetap mudah dikenali; ini pelanggaran kerahasiaan.",
+     "effects": {
+      "integrity": -8,
+      "risk": 15
+     }
+    },
+    {
+     "id": "c",
+     "text": "Meminta persetujuan tertulis klien lebih dulu, lalu memberi hanya yang disetujui",
+     "quality": "ok",
+     "feedback": "Boleh bila klien setuju, tetapi biasanya lebih aman membiarkan klien bicara sendiri.",
+     "effects": {
+      "integrity": 1
+     }
+    },
+    {
+     "id": "d",
+     "text": "Mengunggah ringkasan kasusnya di media sosial sebagai promosi keahlian",
+     "quality": "wrong",
+     "feedback": "Membuka informasi klien demi promosi.",
+     "effects": {
+      "integrity": -10,
+      "risk": 20
+     }
+    }
+   ],
+   "correct": "a",
+   "explanation": "Konsultan pajak wajib merahasiakan informasi yang diperoleh dari klien. Informasi hanya boleh dibuka atas persetujuan klien atau karena kewajiban hukum.",
+   "legalBasis": [
+    "Kode etik asosiasi konsultan pajak: kerahasiaan"
+   ],
+   "regs": [
+    "KODE-ETIK"
+   ],
+   "tags": [
+    "kerahasiaan"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "eti-004",
+   "version": 1,
+   "topic": "etika",
+   "ukpLevel": "ETIKA",
+   "tier": 3,
+   "difficulty": 2,
+   "type": "ethics",
+   "client": {
+    "name": "Tim Marketing Internal",
+    "kind": "Internal",
+    "sector": "Firma Anda"
+   },
+   "scenario": "Tim marketing firma Anda mengusulkan spanduk bertuliskan 'Dijamin 100% menang sengketa pajak!'.",
+   "question": "Apa keputusan Anda?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ganti dengan informasi layanan dan pengalaman yang faktual, tanpa menjanjikan hasil",
+     "quality": "best",
+     "feedback": "Promosi faktual dan tidak menyesatkan.",
+     "effects": {
+      "integrity": 3
+     }
+    },
+    {
+     "id": "b",
+     "text": "Pasang saja, toh menarik klien",
+     "quality": "wrong",
+     "feedback": "Menjanjikan hasil sengketa menyesatkan publik.",
+     "effects": {
+      "integrity": -6,
+      "risk": 15,
+      "rep": -3
+     }
+    },
+    {
+     "id": "c",
+     "text": "Pasang dengan tanda bintang 'syarat dan ketentuan berlaku'",
+     "quality": "risky",
+     "feedback": "Tetap menyesatkan; tanda bintang tidak menghapus janji.",
+     "effects": {
+      "integrity": -3,
+      "risk": 10
+     }
+    },
+    {
+     "id": "d",
+     "text": "Batalkan semua promosi",
+     "quality": "ok",
+     "feedback": "Aman, tetapi promosi faktual sebenarnya boleh."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Hasil sengketa diputus oleh lembaga peradilan, sehingga tidak ada konsultan yang dapat menjaminnya. Promosi jasa profesional harus faktual dan tidak menjanjikan hasil.",
+   "legalBasis": [
+    "Kode etik asosiasi konsultan pajak: promosi dan iklan"
+   ],
+   "regs": [
+    "KODE-ETIK"
+   ],
+   "tags": [
+    "iklan"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "tp-001",
+   "version": 1,
+   "topic": "pph_badan_intl",
+   "ukpLevel": "C",
+   "tier": 5,
+   "difficulty": 3,
+   "type": "calc",
+   "client": {
+    "name": "PT Indo Smelter",
+    "kind": "Badan PMA",
+    "sector": "Smelter"
+   },
+   "scenario": "Rata-rata utang PT Indo Smelter Rp600 miliar dan rata-rata ekuitas Rp100 miliar. Biaya bunga setahun Rp60 miliar. Perusahaan tidak termasuk sektor yang dikecualikan.",
+   "question": "Berapa biaya bunga yang dapat dibebankan secara fiskal?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp40 miliar",
+     "quality": "best",
+     "feedback": "Tepat: (4 × 100 / 600) × Rp60 miliar."
+    },
+    {
+     "id": "b",
+     "text": "Rp60 miliar",
+     "quality": "wrong",
+     "feedback": "DER 6:1 melebihi batas 4:1."
+    },
+    {
+     "id": "c",
+     "text": "Rp10 miliar",
+     "quality": "wrong",
+     "feedback": "Rasio yang dipakai adalah 4× ekuitas, bukan 1×."
+    },
+    {
+     "id": "d",
+     "text": "Rp0",
+     "quality": "wrong",
+     "feedback": "Bunga tetap dapat dibebankan sampai batas DER."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Besarnya DER paling tinggi 4:1. Bila utang melebihi batas, biaya pinjaman yang dapat dibebankan dihitung secara proporsional: (4 × ekuitas ÷ utang) × biaya pinjaman = (400/600) × 60 = Rp40 miliar.",
+   "legalBasis": [
+    "UU PPh Pasal 18 ayat (1)",
+    "PMK 169/PMK.010/2015"
+   ],
+   "regs": [
+    "UU-PPH",
+    "PMK-169-2015"
+   ],
+   "tags": [
+    "thin capitalization",
+    "DER"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "tp-002",
+   "version": 1,
+   "topic": "pph_badan_intl",
+   "ukpLevel": "C",
+   "tier": 5,
+   "difficulty": 3,
+   "type": "mcq",
+   "client": {
+    "name": "PT Otomotif Global Indonesia",
+    "kind": "Badan PMA",
+    "sector": "Suku cadang"
+   },
+   "scenario": "Pada tahun pajak sebelumnya, peredaran bruto klien Rp45 miliar, sedangkan pembelian suku cadang dari induk di luar negeri (pihak afiliasi) Rp25 miliar.",
+   "question": "Apakah klien wajib menyelenggarakan Ikhtisar (Master File) dan Dokumen Lokal (Local File)?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Wajib, karena transaksi afiliasi barang berwujud melebihi Rp20 miliar",
+     "quality": "best",
+     "feedback": "Tepat. Cukup satu kriteria terpenuhi."
+    },
+    {
+     "id": "b",
+     "text": "Tidak wajib karena peredaran bruto di bawah Rp50 miliar",
+     "quality": "wrong",
+     "feedback": "Kriteria bersifat alternatif, bukan kumulatif."
+    },
+    {
+     "id": "c",
+     "text": "Wajib menyampaikan CbCR",
+     "quality": "wrong",
+     "feedback": "CbCR untuk grup dengan peredaran bruto konsolidasi minimal Rp11 triliun."
+    },
+    {
+     "id": "d",
+     "text": "Hanya wajib saat diminta pemeriksa",
+     "quality": "risky",
+     "feedback": "Dokumen harus sudah tersedia paling lama 4 bulan setelah akhir tahun pajak.",
+     "effects": {
+      "risk": 15
+     }
+    }
+   ],
+   "correct": "a",
+   "explanation": "Master File dan Local File wajib bila pada tahun pajak sebelumnya: peredaran bruto lebih dari Rp50 miliar; atau transaksi afiliasi barang berwujud lebih dari Rp20 miliar; atau transaksi afiliasi lainnya lebih dari Rp5 miliar; atau ada afiliasi di yurisdiksi bertarif PPh lebih rendah dari tarif Pasal 17 ayat (1) huruf b.",
+   "legalBasis": [
+    "UU PPh Pasal 18 ayat (3)",
+    "PMK 172/2023"
+   ],
+   "regs": [
+    "UU-PPH",
+    "PMK-172-2023"
+   ],
+   "tags": [
+    "TP documentation"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "tp-003",
+   "version": 1,
+   "topic": "pph_badan_intl",
+   "ukpLevel": "C",
+   "tier": 5,
+   "difficulty": 3,
+   "type": "calc",
+   "client": {
+    "name": "Nordic Engineering AS (BUT)",
+    "kind": "BUT",
+    "sector": "Rekayasa"
+   },
+   "scenario": "BUT Nordic Engineering memiliki PKP Rp10 miliar. Laba setelah pajak tidak ditanamkan kembali, dan untuk soal ini abaikan P3B.",
+   "question": "Berapa PPh Pasal 26 ayat (4) atas laba setelah pajak BUT (branch profit tax)?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp1,56 miliar",
+     "quality": "best",
+     "feedback": "Tepat: 20% × (Rp10 M − Rp2,2 M)."
+    },
+    {
+     "id": "b",
+     "text": "Rp2 miliar",
+     "quality": "wrong",
+     "feedback": "Dasarnya PKP setelah dikurangi PPh Badan."
+    },
+    {
+     "id": "c",
+     "text": "Rp2,2 miliar",
+     "quality": "wrong",
+     "feedback": "Itu PPh Badan 22%, bukan branch profit tax."
+    },
+    {
+     "id": "d",
+     "text": "Rp0",
+     "quality": "wrong",
+     "feedback": "Pembebasan hanya bila ditanamkan kembali sesuai syarat."
+    }
+   ],
+   "correct": "a",
+   "explanation": "PKP sesudah dikurangi PPh dari BUT dikenai PPh 20%, kecuali ditanamkan kembali di Indonesia sesuai ketentuan. Tarif dapat turun bila P3B mengaturnya.",
+   "legalBasis": [
+    "UU PPh Pasal 26 ayat (4)"
+   ],
+   "regs": [
+    "UU-PPH"
+   ],
+   "tags": [
+    "BUT",
+    "branch profit tax"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "tp-004",
+   "version": 1,
+   "topic": "pph_badan_intl",
+   "ukpLevel": "C",
+   "tier": 5,
+   "difficulty": 3,
+   "type": "mcq",
+   "client": {
+    "name": "PT Kosmetika Distribusi",
+    "kind": "Badan PMA",
+    "sector": "Distribusi kosmetik"
+   },
+   "scenario": "Klien membeli produk jadi dari afiliasi dan menjualnya kembali ke pihak independen tanpa menambah nilai berarti. Tidak ada harga pembanding untuk produk identik, tetapi tersedia data margin kotor distributor independen yang sebanding.",
+   "question": "Metode penentuan harga transfer yang paling tepat?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Metode Harga Penjualan Kembali (RPM)",
+     "quality": "best",
+     "feedback": "Tepat untuk distributor rutin dengan data margin kotor."
+    },
+    {
+     "id": "b",
+     "text": "Metode Laba Bersih Transaksional (TNMM)",
+     "quality": "ok",
+     "feedback": "Bisa diterima bila data margin kotor kurang andal, tetapi di sini RPM lebih tepat."
+    },
+    {
+     "id": "c",
+     "text": "Metode Biaya-Plus (Cost Plus)",
+     "quality": "wrong",
+     "feedback": "Cocok untuk produsen atau penyedia jasa rutin."
+    },
+    {
+     "id": "d",
+     "text": "Metode Pembagian Laba (Profit Split)",
+     "quality": "wrong",
+     "feedback": "Untuk transaksi yang sangat terintegrasi dengan kontribusi unik kedua pihak."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Pemilihan metode mengikuti analisis kesebandingan. Untuk distributor yang menjual kembali tanpa nilai tambah signifikan dan memiliki data margin kotor pembanding yang andal, RPM umumnya paling sesuai.",
+   "legalBasis": [
+    "UU PPh Pasal 18 ayat (3)",
+    "PMK 172/2023"
+   ],
+   "regs": [
+    "UU-PPH",
+    "PMK-172-2023"
+   ],
+   "tags": [
+    "metode TP"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "intl-001",
+   "version": 1,
+   "topic": "pajak_intl",
+   "ukpLevel": "C",
+   "tier": 6,
+   "difficulty": 3,
+   "type": "mcq",
+   "client": {
+    "name": "PT Agro Investama",
+    "kind": "Badan",
+    "sector": "Agribisnis"
+   },
+   "scenario": "Klien akan membagi dividen kepada pemegang saham badan di negara mitra P3B. P3B mengatur tarif maksimum 10% untuk pemilik manfaat dengan kepemilikan minimal 25%; pemegang saham memiliki 30%.",
+   "question": "Tarif PPh Pasal 26 yang tepat dan syaratnya?",
+   "options": [
+    {
+     "id": "a",
+     "text": "10%, bila penerima adalah pemilik manfaat dan menyerahkan Form DGT yang sah",
+     "quality": "best",
+     "feedback": "Tepat."
+    },
+    {
+     "id": "b",
+     "text": "20%, karena tarif domestik selalu berlaku",
+     "quality": "wrong",
+     "feedback": "P3B dapat menurunkan tarif bila syarat dipenuhi."
+    },
+    {
+     "id": "c",
+     "text": "10% tanpa dokumen apa pun",
+     "quality": "risky",
+     "feedback": "Tanpa Form DGT, pemotong menanggung risiko kurang potong.",
+     "effects": {
+      "risk": 20
+     }
+    },
+    {
+     "id": "d",
+     "text": "0%, karena dividen dari laba ditahan",
+     "quality": "wrong",
+     "feedback": "Tidak ada pembebasan semacam itu untuk penerima luar negeri."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Tarif domestik PPh 26 atas dividen 20%. Tarif P3B hanya boleh diterapkan bila penerima menyerahkan Form DGT yang sah, merupakan pemilik manfaat, dan tidak terjadi penyalahgunaan P3B.",
+   "legalBasis": [
+    "UU PPh Pasal 26 ayat (1)",
+    "UU PPh Pasal 32A",
+    "PMK 112/2025"
+   ],
+   "regs": [
+    "UU-PPH",
+    "PMK-112-2025"
+   ],
+   "tags": [
+    "P3B",
+    "Form DGT",
+    "dividen"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "intl-002",
+   "version": 1,
+   "topic": "pajak_intl",
+   "ukpLevel": "C",
+   "tier": 6,
+   "difficulty": 3,
+   "type": "mcq",
+   "client": {
+    "name": "Mr. Arjun",
+    "kind": "OP Ekspatriat",
+    "sector": "Eksekutif"
+   },
+   "scenario": "Mr. Arjun memenuhi syarat subjek pajak dalam negeri di Indonesia dan di negara mitra P3B sekaligus (dual resident).",
+   "question": "Urutan uji tie-breaker untuk orang pribadi menurut Model OECD?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tempat tinggal tetap → pusat kepentingan vital → tempat biasa tinggal → kewarganegaraan → kesepakatan bersama (MAP)",
+     "quality": "best",
+     "feedback": "Tepat."
+    },
+    {
+     "id": "b",
+     "text": "Kewarganegaraan → tempat tinggal tetap → pusat kepentingan vital → MAP",
+     "quality": "wrong",
+     "feedback": "Kewarganegaraan diuji di tahap keempat."
+    },
+    {
+     "id": "c",
+     "text": "Jumlah hari tinggal terbanyak saja",
+     "quality": "wrong",
+     "feedback": "Uji 183 hari bukan tie-breaker."
+    },
+    {
+     "id": "d",
+     "text": "Langsung MAP",
+     "quality": "wrong",
+     "feedback": "MAP adalah langkah terakhir."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Pasal 4 ayat (2) Model OECD menetapkan urutan: permanent home, centre of vital interests, habitual abode, nationality, lalu mutual agreement.",
+   "legalBasis": [
+    "OECD Model Tax Convention Pasal 4 ayat (2)",
+    "P3B terkait"
+   ],
+   "regs": [
+    "OECD-MTC"
+   ],
+   "tags": [
+    "tie-breaker",
+    "residensi"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "intl-003",
+   "version": 1,
+   "topic": "pajak_intl",
+   "ukpLevel": "C",
+   "tier": 6,
+   "difficulty": 3,
+   "type": "mcq",
+   "client": {
+    "name": "PT Elektronika Asia",
+    "kind": "Badan PMA",
+    "sector": "Elektronik"
+   },
+   "scenario": "Koreksi transfer pricing di Indonesia menimbulkan pemajakan berganda karena mitra afiliasi di luar negeri sudah membayar pajak atas laba yang sama.",
+   "question": "Menurut pola Pasal 25 ayat (1) Model OECD, kapan permohonan MAP umumnya harus diajukan?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dalam 3 tahun sejak pemberitahuan pertama atas tindakan yang menimbulkan pemajakan tidak sesuai P3B",
+     "quality": "best",
+     "feedback": "Tepat. Tetap cek batas waktu di P3B yang bersangkutan."
+    },
+    {
+     "id": "b",
+     "text": "Dalam 3 bulan sejak SKP diterbitkan",
+     "quality": "wrong",
+     "feedback": "Itu jangka waktu keberatan domestik."
+    },
+    {
+     "id": "c",
+     "text": "Hanya setelah putusan Pengadilan Pajak",
+     "quality": "wrong",
+     "feedback": "MAP dapat berjalan terpisah dari upaya hukum domestik."
+    },
+    {
+     "id": "d",
+     "text": "Kapan saja tanpa batas waktu",
+     "quality": "wrong",
+     "feedback": "Ada batas waktu."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Pasal 25 ayat (1) Model OECD memberi waktu 3 tahun sejak pemberitahuan pertama. Banyak P3B Indonesia mengikuti pola ini, tetapi teks P3B spesifik tetap yang menentukan. Tata cara domestiknya diatur dalam PMK 172/2023.",
+   "legalBasis": [
+    "OECD Model Tax Convention Pasal 25 ayat (1)",
+    "PMK 172/2023"
+   ],
+   "regs": [
+    "OECD-MTC",
+    "PMK-172-2023"
+   ],
+   "tags": [
+    "MAP"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "intl-004",
+   "version": 1,
+   "topic": "pajak_intl",
+   "ukpLevel": "C",
+   "tier": 6,
+   "difficulty": 4,
+   "type": "mcq",
+   "client": {
+    "name": "PT Farmasi Sehat Indonesia",
+    "kind": "Badan PMA",
+    "sector": "Farmasi"
+   },
+   "scenario": "Klien ingin kepastian harga royalti kepada induk untuk beberapa tahun ke depan dan mengajukan Advance Pricing Agreement (APA).",
+   "question": "Pernyataan yang benar tentang periode APA?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Berlaku paling lama 5 tahun pajak, dan dapat diberlakukan surut (roll-back) bila syarat terpenuhi",
+     "quality": "best",
+     "feedback": "Tepat."
+    },
+    {
+     "id": "b",
+     "text": "Hanya untuk 1 tahun pajak dan harus diperpanjang tiap tahun",
+     "quality": "wrong",
+     "feedback": "Periode APA bisa beberapa tahun."
+    },
+    {
+     "id": "c",
+     "text": "Berlaku 10 tahun tanpa evaluasi",
+     "quality": "wrong",
+     "feedback": "Terlalu panjang."
+    },
+    {
+     "id": "d",
+     "text": "Tidak dapat diberlakukan untuk tahun sebelumnya dalam kondisi apa pun",
+     "quality": "wrong",
+     "feedback": "Roll-back dimungkinkan dengan syarat."
+    }
+   ],
+   "correct": "a",
+   "explanation": "APA, baik unilateral maupun bilateral, dapat mencakup paling lama 5 tahun pajak, dan kesepakatannya dapat diterapkan untuk tahun pajak sebelum periode APA (roll-back) bila syarat tertentu dipenuhi.",
+   "legalBasis": [
+    "UU PPh Pasal 18 ayat (3a)",
+    "PMK 172/2023"
+   ],
+   "regs": [
+    "UU-PPH",
+    "PMK-172-2023"
+   ],
+   "tags": [
+    "APA",
+    "roll-back"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "cfc-001",
+   "version": 1,
+   "topic": "pajak_intl",
+   "ukpLevel": "C",
+   "tier": 6,
+   "difficulty": 3,
+   "type": "mcq",
+   "client": {
+    "name": "Keluarga Wijaya Holdings",
+    "kind": "OP & Badan",
+    "sector": "Investasi"
+   },
+   "scenario": "Tiga WP dalam negeri (anggota keluarga) bersama-sama memiliki 55% saham perusahaan investasi di luar negeri yang tidak tercatat di bursa. Perusahaan itu tidak membagikan dividen.",
+   "question": "Bagaimana aturan CFC berlaku?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Berlaku: kepemilikan bersama WPDN minimal 50%, sehingga ada saat diperolehnya dividen yang ditetapkan (deemed dividend)",
+     "quality": "best",
+     "feedback": "Tepat."
+    },
+    {
+     "id": "b",
+     "text": "Tidak berlaku karena tiap orang memiliki kurang dari 50%",
+     "quality": "wrong",
+     "feedback": "Kepemilikan bersama-sama WPDN juga dihitung."
+    },
+    {
+     "id": "c",
+     "text": "Hanya berlaku jika dividen benar-benar dibagikan",
+     "quality": "wrong",
+     "feedback": "CFC justru menyasar laba yang tidak dibagikan."
+    },
+    {
+     "id": "d",
+     "text": "Berlaku mulai kepemilikan 25%",
+     "quality": "wrong",
+     "feedback": "Ambangnya 50%."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Atas penyertaan modal pada badan usaha luar negeri non-bursa dengan kepemilikan minimal 50%, sendiri atau bersama WPDN lain, Menteri Keuangan menetapkan saat diperolehnya dividen walaupun dividen tidak dibagikan.",
+   "legalBasis": [
+    "UU PPh Pasal 18 ayat (2)",
+    "PMK 107/PMK.03/2017"
+   ],
+   "regs": [
+    "UU-PPH",
+    "PMK-107-2017"
+   ],
+   "tags": [
+    "CFC"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "gmt-001",
+   "version": 1,
+   "topic": "pajak_intl",
+   "ukpLevel": "C",
+   "tier": 7,
+   "difficulty": 4,
+   "type": "mcq",
+   "client": {
+    "name": "Grup Nusantara Resources",
+    "kind": "Grup PMN",
+    "sector": "Sumber daya"
+   },
+   "scenario": "Grup multinasional berinduk di Indonesia menanyakan apakah mereka masuk cakupan Pajak Minimum Global.",
+   "question": "Ambang batas cakupan Pajak Minimum Global menurut PMK 136/2024?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Peredaran bruto konsolidasi minimal EUR750 juta pada paling sedikit 2 dari 4 tahun pajak sebelumnya",
+     "quality": "best",
+     "feedback": "Tepat."
+    },
+    {
+     "id": "b",
+     "text": "Peredaran bruto konsolidasi minimal Rp11 triliun",
+     "quality": "wrong",
+     "feedback": "Itu ambang CbCR."
+    },
+    {
+     "id": "c",
+     "text": "Peredaran bruto global minimal EUR20 miliar",
+     "quality": "wrong",
+     "feedback": "Itu ambang Pillar One Amount A."
+    },
+    {
+     "id": "d",
+     "text": "Semua grup yang punya anak usaha di luar negeri",
+     "quality": "wrong",
+     "feedback": "Ada ambang peredaran bruto."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Pajak Minimum Global (tarif efektif minimum 15%) berlaku bagi grup PMN dengan peredaran bruto tahunan dalam laporan keuangan konsolidasi entitas induk utama minimal EUR750 juta pada paling sedikit 2 dari 4 tahun pajak sebelum tahun pajak yang diuji.",
+   "legalBasis": [
+    "PMK 136/2024",
+    "OECD GloBE Model Rules Pasal 1.1"
+   ],
+   "regs": [
+    "PMK-136-2024",
+    "OECD-GLOBE"
+   ],
+   "tags": [
+    "GMT",
+    "Pillar Two"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "gmt-002",
+   "version": 1,
+   "topic": "adv_global",
+   "ukpLevel": "X",
+   "tier": 7,
+   "difficulty": 5,
+   "type": "calc",
+   "client": {
+    "name": "Grup Garuda Teknologi",
+    "kind": "Grup PMN",
+    "sector": "Teknologi"
+   },
+   "scenario": "Di satu yurisdiksi, ETR GloBE grup 9%. Laba GloBE neto Rp1,2 triliun dan pengecualian berbasis substansi (SBIE) Rp200 miliar. Abaikan QDMTT dan penyesuaian lain.",
+   "question": "Berapa top-up tax untuk yurisdiksi tersebut?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp60 miliar",
+     "quality": "best",
+     "feedback": "Tepat: (15% − 9%) × (Rp1,2 T − Rp200 M)."
+    },
+    {
+     "id": "b",
+     "text": "Rp72 miliar",
+     "quality": "wrong",
+     "feedback": "SBIE belum dikurangkan."
+    },
+    {
+     "id": "c",
+     "text": "Rp150 miliar",
+     "quality": "wrong",
+     "feedback": "Persentase top-up adalah selisih 15% dengan ETR, bukan 15% penuh."
+    },
+    {
+     "id": "d",
+     "text": "Rp90 miliar",
+     "quality": "wrong",
+     "feedback": "Memakai 9% sebagai persentase top-up."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Persentase top-up = 15% − ETR = 6%. Laba lebih (excess profit) = laba GloBE neto − SBIE = Rp1 triliun. Top-up tax = 6% × Rp1 triliun = Rp60 miliar.",
+   "legalBasis": [
+    "PMK 136/2024",
+    "OECD GloBE Model Rules Pasal 5.2"
+   ],
+   "regs": [
+    "PMK-136-2024",
+    "OECD-GLOBE"
+   ],
+   "tags": [
+    "top-up tax",
+    "SBIE"
+   ],
+   "reviewStatus": "reviewed"
+  }
+ ],
+ "codex": [
+  {
+   "id": "cx-bm",
+   "topic": "bea_meterai",
+   "title": "Bea Meterai",
+   "body": "Tarif tetap Rp10.000. Objek antara lain surat perjanjian, akta notaris/PPAT, surat berharga, dokumen lelang, dan dokumen yang menyatakan penerimaan uang di atas Rp5 juta. Saat terutang berbeda menurut jenis dokumen: perjanjian saat ditandatangani, surat berharga saat selesai dibuat, kuitansi saat diserahkan.",
+   "refs": [
+    "UU 10/2020"
+   ]
+  },
+  {
+   "id": "cx-pphop",
+   "topic": "pph_op",
+   "title": "PPh Orang Pribadi",
+   "body": "PTKP diri Rp54 juta, kawin +Rp4,5 juta, tanggungan +Rp4,5 juta (maks. 3). Tarif: 5% s.d. Rp60 juta; 15% s.d. Rp250 juta; 25% s.d. Rp500 juta; 30% s.d. Rp5 miliar; 35% di atasnya. WP OP UMKM tidak dikenai PPh atas omzet s.d. Rp500 juta setahun.",
+   "refs": [
+    "UU PPh Pasal 7 & 17",
+    "PMK 101/2016"
+   ]
+  },
+  {
+   "id": "cx-kup",
+   "topic": "kup_pp",
+   "title": "KUP, PPSP & Pengadilan Pajak",
+   "body": "SPT Tahunan: OP 3 bulan, Badan 4 bulan setelah akhir tahun pajak. Daluwarsa penetapan 5 tahun. Keberatan 3 bulan sejak dikirim; banding 3 bulan sejak diterima; gugatan penagihan 14 hari. Denda keberatan ditolak 30%, banding ditolak 60%. Penyitaan setelah 2×24 jam sejak Surat Paksa diberitahukan. Putusan Pengadilan Pajak final; upaya luar biasa PK ke MA.",
+   "refs": [
+    "UU KUP",
+    "UU PPSP",
+    "UU 14/2002"
+   ]
+  },
+  {
+   "id": "cx-pot",
+   "topic": "pph_potput",
+   "title": "PPh Potong/Pungut",
+   "body": "PPh 21 pegawai tetap: TER untuk Januari–November, Pasal 17 di masa terakhir. PPh 23: 2% jasa/sewa harta selain tanah-bangunan; 15% dividen, bunga, royalti, hadiah. Identitas penerima di bukti potong: NPWP badan, atau NIK bagi orang pribadi penduduk (NIK yang diaktivasi adalah NPWP-nya). Sewa tanah/bangunan: PPh 4(2) final 10%.",
+   "refs": [
+    "PP 58/2023",
+    "PMK 168/2023",
+    "UU PPh Pasal 23",
+    "PP 34/2017",
+    "PMK 81/2024"
+   ]
+  },
+  {
+   "id": "cx-ppn",
+   "topic": "ppn",
+   "title": "PPN",
+   "body": "Tarif 12% sejak 2025; untuk barang/jasa non-mewah DPP nilai lain 11/12 sehingga efektif 11%. PM yang belum dikreditkan dapat dikreditkan paling lama 3 masa setelah masa faktur dibuat. Denda telat SPT Masa PPN Rp500.000.",
+   "refs": [
+    "UU PPN",
+    "PMK 131/2024"
+   ]
+  },
+  {
+   "id": "cx-badan",
+   "topic": "pph_badan",
+   "title": "PPh Badan",
+   "body": "Tarif 22%. Pasal 31E: peredaran bruto s.d. Rp50 miliar mendapat pengurangan 50% tarif atas PKP dari porsi omzet s.d. Rp4,8 miliar. Natura dapat dibiayakan; makanan untuk seluruh pegawai dikecualikan dari objek penerima. Kelompok 1: 4 tahun, 25% GL / 50% SM.",
+   "refs": [
+    "UU PPh Pasal 11, 17, 31E",
+    "PMK 66/2023"
+   ]
+  },
+  {
+   "id": "cx-ak",
+   "topic": "akuntansi",
+   "title": "Akuntansi Perpajakan",
+   "body": "PPh bukan biaya fiskal: penyesuaian fiskal positif. Beda temporer kena pajak (dasar pajak aset < jumlah tercatat) menimbulkan liabilitas pajak tangguhan; beda temporer dapat dikurangkan menimbulkan aset pajak tangguhan.",
+   "refs": [
+    "UU PPh Pasal 9",
+    "PSAK 212"
+   ]
+  },
+  {
+   "id": "cx-pbb",
+   "topic": "pbb_p5l",
+   "title": "PBB-P5L",
+   "body": "PBB sektor perkebunan, perhutanan, pertambangan (migas, panas bumi, minerba), dan sektor lainnya dikelola DJP. PBB-P2 adalah pajak daerah dan tidak mencakup kawasan usaha tersebut.",
+   "refs": [
+    "UU PBB",
+    "UU HKPD"
+   ]
+  },
+  {
+   "id": "cx-intl-badan",
+   "topic": "pph_badan_intl",
+   "title": "PPh Badan Transaksi Internasional",
+   "body": "DER maksimal 4:1. Master/Local File wajib bila (tahun sebelumnya) omzet > Rp50 M, atau afiliasi barang berwujud > Rp20 M, atau afiliasi lain > Rp5 M, atau afiliasi di yurisdiksi bertarif lebih rendah. CbCR untuk grup ≥ Rp11 triliun. Branch profit tax 20% atas laba setelah pajak BUT.",
+   "refs": [
+    "PMK 169/2015",
+    "PMK 172/2023",
+    "UU PPh Pasal 26(4)"
+   ]
+  },
+  {
+   "id": "cx-intl",
+   "topic": "pajak_intl",
+   "title": "Pajak Internasional",
+   "body": "Tarif P3B butuh Form DGT dan status pemilik manfaat. Tie-breaker OP: tempat tinggal tetap, pusat kepentingan vital, tempat biasa tinggal, kewarganegaraan, MAP. APA maks. 5 tahun pajak, bisa roll-back. CFC: kepemilikan WPDN ≥ 50%. GMT: grup ≥ EUR750 juta, ETR minimum 15%.",
+   "refs": [
+    "PMK 112/2025",
+    "PMK 172/2023",
+    "PMK 107/2017",
+    "PMK 136/2024"
+   ]
+  },
+  {
+   "id": "cx-etika",
+   "topic": "etika",
+   "title": "Etika Konsultan",
+   "body": "Tolak keterlibatan dalam faktur fiktif (pidana Pasal 39A UU KUP). Hindari benturan kepentingan dan jaga kerahasiaan klien. Integritas adalah aset jangka panjang.",
+   "refs": [
+    "UU KUP Pasal 39A",
+    "Kode etik asosiasi"
+   ]
+  },
+  {
+   "id": "cx-global",
+   "topic": "adv_global",
+   "title": "Pajak Global Lanjutan",
+   "body": "Top-up tax = (15% − ETR) × (laba GloBE neto − SBIE), sebelum QDMTT dan penyesuaian lain. Pillar Two berjalan lewat IIR, UTPR, dan QDMTT.",
+   "refs": [
+    "PMK 136/2024",
+    "OECD GloBE Rules"
+   ]
+  }
+ ],
+ "retire": []
+}

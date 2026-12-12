@@ -1,0 +1,177 @@
+/* ============================================================================
+   本懐 Phantasy — Sistem desain "Neraca Malam" (AIS-U0)
+   Token tunggal untuk seluruh antarmuka. Panduan: docs/ui/README.md
+   Awalan --u-* dipakai src/ui dan U1–U5. Token lama --ll-* (A1) dipetakan ke sini.
+   ========================================================================== */
+
+:root {
+  /* ---------- Permukaan (gelap berlapis: obsidian → indigo malam) ---------- */
+  --u-bg-0: #060a14;            /* dasar layar */
+  --u-bg-1: #0b1323;            /* panel */
+  --u-bg-2: #121c32;            /* kartu di dalam panel */
+  --u-bg-3: #1a2643;            /* hover / dinaikkan */
+  --u-glass: rgba(10, 17, 32, 0.78);
+  --u-glass-strong: rgba(8, 14, 27, 0.92);
+  --u-glass-soft: rgba(18, 28, 50, 0.62);
+  --u-blur: 14px;
+
+  /* ---------- Garis ---------- */
+  --u-line: rgba(196, 210, 245, 0.11);
+  --u-line-2: rgba(196, 210, 245, 0.2);
+  --u-line-gold: rgba(232, 194, 114, 0.42);
+  --u-hairline-gold: linear-gradient(90deg, transparent, rgba(232, 194, 114, 0.75) 18%, rgba(255, 227, 163, 0.95) 50%, rgba(232, 194, 114, 0.75) 82%, transparent);
+
+  /* ---------- Teks (kontras ≥ 4,5:1 di atas --u-bg-1) ---------- */
+  --u-ink-1: #f2f5fc;           /* utama  ~16:1 */
+  --u-ink-2: #bcc7df;           /* kedua  ~10:1 */
+  --u-ink-3: #8f9bb8;           /* metadata ~6,3:1 */
+  --u-ink-inv: #1b1204;         /* teks di atas emas */
+
+  /* ---------- Aksen ---------- */
+  --u-gold: #e8c272;
+  --u-gold-hi: #ffe3a3;
+  --u-gold-deep: #b4852f;
+  --u-gold-grad: linear-gradient(180deg, #ffe7ad 0%, #ecc675 46%, #c99a43 100%);
+  --u-gold-glow: 0 0 0 1px rgba(232, 194, 114, 0.5), 0 6px 22px rgba(232, 194, 114, 0.22);
+
+  /* Tokoh utama */
+  --u-satya: #a62639;           /* merah tua */
+  --u-satya-hi: #d6475b;
+  --u-satya-ember: #e58a3a;
+  --u-aruna: #6fb6ff;           /* biru langit */
+  --u-aruna-violet: #8f7cff;
+  --u-hero: var(--u-gold);      /* diganti per tokoh: body[data-u-hero] */
+
+  /* Status */
+  --u-ok: #4fd18b;
+  --u-warn: #f2b84b;
+  --u-bad: #ff5d6c;
+  --u-info: #6fb6ff;
+  --u-love: #ff7aa2;
+
+  /* Rarity — sama dengan RAR_C mesin (game_v3.js) supaya --rc mesin tetap selaras */
+  --u-r-common: #b8bec9;
+  --u-r-uncommon: #4ade80;
+  --u-r-rare: #4f9dff;
+  --u-r-epic: #c084fc;
+  --u-r-unique: #ff4d6d;
+  --u-r-legendary: #ff9f43;
+  --u-r-mythic: #ff7ad9;
+  --u-r-mythic-grad: linear-gradient(110deg, #ff4d6d, #ffb020, #4ade80, #4f9dff, #c084fc, #ff7ad9);
+
+  /* ---------- Tipografi ---------- */
+  --u-font: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --u-font-display: 'Montserrat', 'Inter', system-ui, sans-serif;
+  --u-font-jp: 'Noto Serif JP', 'Noto Serif CJK JP', 'Shippori Mincho', 'Hiragino Mincho ProN', serif;
+  --u-font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Skala (×--ll-ts dari pengaturan ukuran teks) */
+  --u-fs-label: 12px;           /* minimum label A0b */
+  --u-fs-meta: 12.5px;
+  --u-fs-body: 14px;            /* minimum paragraf A0b */
+  --u-fs-body-lg: 15px;
+  --u-fs-h4: 15px;
+  --u-fs-h3: 17px;
+  --u-fs-h2: 21px;
+  --u-fs-h1: 27px;
+  --u-fs-num: 22px;             /* angka besar */
+  --u-fs-hero: 34px;
+
+  --u-fw-reg: 400;
+  --u-fw-med: 500;
+  --u-fw-semi: 600;
+  --u-fw-bold: 700;
+  --u-fw-heavy: 800;
+
+  --u-track-caps: 0.14em;       /* label kapital */
+  --u-track-display: 0.02em;
+  --u-lh-tight: 1.2;
+  --u-lh-body: 1.5;
+
+  /* ---------- Radius (bersudut, bukan membulat) ---------- */
+  --u-rad-xs: 3px;
+  --u-rad-s: 6px;
+  --u-rad-m: 10px;
+  --u-rad-l: 14px;
+  --u-rad-pill: 999px;          /* hanya untuk chip/lencana kecil */
+  --u-cut: 9px;                 /* potongan sudut tombol utama */
+
+  /* ---------- Jarak (kelipatan 4) ---------- */
+  --u-s-1: 4px;
+  --u-s-2: 8px;
+  --u-s-3: 12px;
+  --u-s-4: 16px;
+  --u-s-5: 20px;
+  --u-s-6: 24px;
+  --u-s-8: 32px;
+  --u-s-10: 40px;
+  --u-touch: 44px;              /* target sentuh minimum */
+
+  /* ---------- Bayangan & cahaya ---------- */
+  --u-shadow-1: 0 2px 8px rgba(0, 0, 0, 0.35);
+  --u-shadow-2: 0 10px 30px rgba(0, 0, 0, 0.45);
+  --u-shadow-3: 0 18px 50px rgba(0, 0, 0, 0.6);
+  --u-inner-hi: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  --u-focus: 0 0 0 2px #0b1323, 0 0 0 4px var(--u-gold-hi);
+
+  /* ---------- Gerak ---------- */
+  --u-dur-1: 120ms;             /* tekan */
+  --u-dur-2: 200ms;             /* hover, tab */
+  --u-dur-3: 260ms;             /* panel, modal */
+  --u-dur-4: 420ms;             /* masuk layar */
+  --u-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --u-ease-in: cubic-bezier(0.55, 0, 1, 0.45);
+  --u-ease-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
+
+  /* ---------- Lapisan ---------- */
+  --u-z-panel: 30;
+  --u-z-modal: 60;
+  --u-z-toast: 80;
+  --u-z-tip: 90;
+
+  /* ---------- Jembatan ke token A1 (src/layout) ---------- */
+  --ll-gold: var(--u-gold);
+  --ll-gold-bright: var(--u-gold-hi);
+  --ll-navy: var(--u-bg-1);
+  --ll-navy-2: var(--u-bg-2);
+  --ll-glass: var(--u-glass);
+  --ll-glass-strong: var(--u-glass-strong);
+  --ll-border: var(--u-line-gold);
+  --ll-border-soft: var(--u-line-2);
+
+  /* ---------- Jembatan ke variabel mesin (index.html) ---------- */
+  --bg: var(--u-bg-1);
+  --pan: var(--u-bg-2);
+  --pan2: var(--u-bg-3);
+  --line: var(--u-line-2);
+  --ink: var(--u-ink-1);
+  --mut: var(--u-ink-2);
+  --gold: var(--u-gold);
+  --cyan: var(--u-aruna);
+  --red: var(--u-bad);
+  --green: var(--u-ok);
+  --orange: var(--u-warn);
+}
+
+/* Aksen per tokoh utama (diset src/ui/main.js dari save) */
+body[data-u-hero='satya'] {
+  --u-hero: var(--u-satya-hi);
+}
+body[data-u-hero='aruna'] {
+  --u-hero: var(--u-aruna);
+}
+
+/* Animasi hemat: OS atau pengaturan game */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --u-dur-2: 1ms;
+    --u-dur-3: 1ms;
+    --u-dur-4: 1ms;
+  }
+}
+body.rm50,
+body.u-rm {
+  --u-dur-2: 1ms;
+  --u-dur-3: 1ms;
+  --u-dur-4: 1ms;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "本懐 Phantasy: The Financial Pathways",
+  "description": "本懐 Phantasy: The Financial Pathways — game edukasi karier profesi keuangan, perpajakan, akuntansi, dan kepabeanan Indonesia dengan Distrik 3D dan Mentor AI.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

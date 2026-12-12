@@ -1,0 +1,64 @@
+/* ============================================================================
+   Full-Viewport 3D Stage (#ll-stage3d) inside #stage
+   ========================================================================== */
+
+#ll-stage3d {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+  overflow: hidden;
+  background: #060a14;
+}
+
+#ll-stage3d canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Keep legacy 2D SVG #bg, #veh, #chars hidden while preserving DOM for engine compatibility */
+body.ll-3d-active #stage > #bg,
+body.ll-3d-active #stage > #veh,
+body.ll-3d-active #stage > #chars {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+/* Ensure VN dialog, FX cutins, and Lobby Hero stay cleanly above the 3D stage */
+body.ll-3d-active #stage > #ll-lobby-hero {
+  z-index: 3;
+}
+
+body.ll-3d-active #stage > #dlg,
+body.ll-3d-active #stage > #fx,
+body.ll-3d-active #stage > #title {
+  z-index: 6;
+}
+
+/* Subtle camera badge in corner during 3D scene playback */
+.ll-s3d-badge {
+  position: fixed;
+  right: 14px;
+  bottom: 14px;
+  z-index: 4;
+  pointer-events: none;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: rgba(8, 13, 25, 0.72);
+  border: 1px solid rgba(232, 194, 114, 0.25);
+  color: rgba(255, 227, 163, 0.85);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+body.ll-3d-active #app.ll-mode-page .ll-s3d-badge,
+body.ll-3d-active #app.ll-mode-wide .ll-s3d-badge,
+body.ll-3d-active #app.ll-mode-quiz .ll-s3d-badge,
+body.ll-3d-active #app.is-dialog .ll-s3d-badge {
+  opacity: 0;
+}

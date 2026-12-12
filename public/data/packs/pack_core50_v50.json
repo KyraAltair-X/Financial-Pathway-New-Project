@@ -1,0 +1,2395 @@
+{
+ "manifest": {
+  "packId": "core50",
+  "version": "5.0.0",
+  "title": "本懐: Financial Pathway v5.0 — isi toko marketplace, hadiah, dan buku baru",
+  "author": "Tim Konten",
+  "createdAt": "2026-11-24",
+  "minEngineVersion": "5.0.0",
+  "language": "id",
+  "sources": [
+   "Konten permainan (tanpa peraturan baru)"
+  ],
+  "notes": "Toko v5.0 berganti stok tiap minggu; buku disusun dari fakta yang sudah ada."
+ },
+ "equipment": [
+  {
+   "id": "e5_kacamata_c1",
+   "n": "Kacamata Anti Radiasi Layar",
+   "slot": "kacamata",
+   "r": "common",
+   "st": {
+    "TEL": 1,
+    "ANL": 1
+   },
+   "tr": [],
+   "p": 500000,
+   "d": "Mata tidak cepat lelah membaca e-Faktur."
+  },
+  {
+   "id": "e5_kacamata_c2",
+   "n": "Kacamata Bingkai Bulat",
+   "slot": "kacamata",
+   "r": "common",
+   "st": {
+    "TEL": 1
+   },
+   "tr": [],
+   "p": 750000,
+   "d": "Kesan ramah di depan klien baru."
+  },
+  {
+   "id": "e5_kacamata_u1",
+   "n": "Kacamata Blue-Light Premium",
+   "slot": "kacamata",
+   "r": "uncommon",
+   "st": {
+    "TEL": 2,
+    "ANL": 1
+   },
+   "tr": [],
+   "p": 1300000,
+   "d": "Lensa jernih untuk lembur rekonsiliasi."
+  },
+  {
+   "id": "e5_kacamata_u2",
+   "n": "Kacamata Bingkai Tanduk",
+   "slot": "kacamata",
+   "r": "uncommon",
+   "st": {
+    "TEL": 1,
+    "ANL": 1
+   },
+   "tr": [],
+   "p": 1950000,
+   "d": "Terlihat seperti dosen senior."
+  },
+  {
+   "id": "e5_kacamata_r1",
+   "n": "Kacamata Progresif Presisi",
+   "slot": "kacamata",
+   "r": "rare",
+   "st": {
+    "TEL": 3,
+    "ANL": 2
+   },
+   "tr": [
+    "check"
+   ],
+   "p": 7950000,
+   "d": "Baca angka kecil di lampiran tanpa menyipit."
+  },
+  {
+   "id": "e5_kacamata_r2",
+   "n": "Kacamata Polaroid Lapangan",
+   "slot": "kacamata",
+   "r": "rare",
+   "st": {
+    "TEL": 2,
+    "ANL": 1
+   },
+   "tr": [],
+   "p": 4450000,
+   "d": "Nyaman untuk stock opname di gudang berpendar."
+  },
+  {
+   "id": "e5_dasi_c1",
+   "n": "Dasi Rajut Kasual",
+   "slot": "dasi",
+   "r": "common",
+   "st": {
+    "KOM": 1,
+    "KAR": 1
+   },
+   "tr": [],
+   "p": 650000,
+   "d": "Santai tapi tetap sopan."
+  },
+  {
+   "id": "e5_dasi_c2",
+   "n": "Dasi Motif Garis",
+   "slot": "dasi",
+   "r": "common",
+   "st": {
+    "KOM": 1
+   },
+   "tr": [],
+   "p": 900000,
+   "d": "Klasik untuk rapat pagi."
+  },
+  {
+   "id": "e5_dasi_u1",
+   "n": "Dasi Sutra Motif Batik",
+   "slot": "dasi",
+   "r": "uncommon",
+   "st": {
+    "KOM": 2,
+    "KAR": 1
+   },
+   "tr": [],
+   "p": 1700000,
+   "d": "Sentuhan lokal di forum internasional."
+  },
+  {
+   "id": "e5_dasi_u2",
+   "n": "Dasi Kupu-kupu Hitam",
+   "slot": "dasi",
+   "r": "uncommon",
+   "st": {
+    "KOM": 1,
+    "KAR": 1
+   },
+   "tr": [],
+   "p": 2350000,
+   "d": "Untuk malam penghargaan asosiasi."
+  },
+  {
+   "id": "e5_dasi_r1",
+   "n": "Dasi Sutra Tenun Tangan",
+   "slot": "dasi",
+   "r": "rare",
+   "st": {
+    "KOM": 3,
+    "KAR": 2
+   },
+   "tr": [
+    "aff"
+   ],
+   "p": 3600000,
+   "d": "Satu-satunya dengan motif itu di kota."
+  },
+  {
+   "id": "e5_dasi_r2",
+   "n": "Dasi Jacquard Edisi Gala",
+   "slot": "dasi",
+   "r": "rare",
+   "st": {
+    "KOM": 2,
+    "KAR": 1
+   },
+   "tr": [],
+   "p": 5650000,
+   "d": "Langsung jadi pusat perhatian ruangan."
+  },
+  {
+   "id": "e5_jas_c1",
+   "n": "Blazer Katun Ringan",
+   "slot": "jas",
+   "r": "common",
+   "st": {
+    "KOM": 1,
+    "KAR": 1
+   },
+   "tr": [],
+   "p": 800000,
+   "d": "Tidak gerah di KPP siang hari."
+  },
+  {
+   "id": "e5_jas_c2",
+   "n": "Jas Abu Siap Pakai",
+   "slot": "jas",
+   "r": "common",
+   "st": {
+    "KOM": 1
+   },
+   "tr": [],
+   "p": 400000,
+   "d": "Netral untuk semua klien."
+  },
+  {
+   "id": "e5_jas_u1",
+   "n": "Jas Wol Slim Fit",
+   "slot": "jas",
+   "r": "uncommon",
+   "st": {
+    "KOM": 2,
+    "KAR": 1
+   },
+   "tr": [],
+   "p": 2100000,
+   "d": "Potongan pas yang menambah percaya diri."
+  },
+  {
+   "id": "e5_jas_u2",
+   "n": "Blazer Linen Premium",
+   "slot": "jas",
+   "r": "uncommon",
+   "st": {
+    "KOM": 1,
+    "KAR": 1
+   },
+   "tr": [],
+   "p": 2750000,
+   "d": "Elegan untuk seminar di luar kota."
+  },
+  {
+   "id": "e5_jas_r1",
+   "n": "Jas Tiga Potong Jahitan Penjahit",
+   "slot": "jas",
+   "r": "rare",
+   "st": {
+    "KOM": 3,
+    "KAR": 2
+   },
+   "tr": [
+    "fee5"
+   ],
+   "p": 4800000,
+   "d": "Diukur khusus; bahu tidak pernah kusut."
+  },
+  {
+   "id": "e5_jas_r2",
+   "n": "Jas Tuxedo Gala",
+   "slot": "jas",
+   "r": "rare",
+   "st": {
+    "KOM": 2,
+    "KAR": 1
+   },
+   "tr": [],
+   "p": 6900000,
+   "d": "Untuk malam penghargaan dan gala klien."
+  },
+  {
+   "id": "e5_kemeja_c1",
+   "n": "Kemeja Oxford Putih",
+   "slot": "kemeja",
+   "r": "common",
+   "st": {
+    "STA": 1,
+    "KOM": 1
+   },
+   "tr": [],
+   "p": 250000,
+   "d": "Wajib punya untuk sidang."
+  },
+  {
+   "id": "e5_kemeja_c2",
+   "n": "Kemeja Batik Kerja",
+   "slot": "kemeja",
+   "r": "common",
+   "st": {
+    "STA": 1
+   },
+   "tr": [],
+   "p": 550000,
+   "d": "Rapi untuk hari Jumat."
+  },
+  {
+   "id": "e5_kemeja_u1",
+   "n": "Kemeja Anti Kusut",
+   "slot": "kemeja",
+   "r": "uncommon",
+   "st": {
+    "STA": 2,
+    "KOM": 1
+   },
+   "tr": [],
+   "p": 2500000,
+   "d": "Tetap licin setelah perjalanan dinas."
+  },
+  {
+   "id": "e5_kemeja_u2",
+   "n": "Kemeja Batik Cap Halus",
+   "slot": "kemeja",
+   "r": "uncommon",
+   "st": {
+    "STA": 1,
+    "KOM": 1
+   },
+   "tr": [],
+   "p": 1350000,
+   "d": "Sopan untuk acara resmi."
+  },
+  {
+   "id": "e5_kemeja_r1",
+   "n": "Kemeja Katun Mesir",
+   "slot": "kemeja",
+   "r": "rare",
+   "st": {
+    "STA": 3,
+    "KOM": 2
+   },
+   "tr": [
+    "hours"
+   ],
+   "p": 6050000,
+   "d": "Sejuk dan nyaman sepanjang pemeriksaan."
+  },
+  {
+   "id": "e5_kemeja_r2",
+   "n": "Kemeja Batik Tulis Sutra",
+   "slot": "kemeja",
+   "r": "rare",
+   "st": {
+    "STA": 2,
+    "KOM": 1
+   },
+   "tr": [],
+   "p": 8150000,
+   "d": "Dipuji hakim pada sela persidangan."
+  },
+  {
+   "id": "e5_jam_c1",
+   "n": "Jam Digital Olahraga",
+   "slot": "jam",
+   "r": "common",
+   "st": {
+    "STA": 1,
+    "TEL": 1
+   },
+   "tr": [],
+   "p": 450000,
+   "d": "Pengingat tenggat bergetar di pergelangan."
+  },
+  {
+   "id": "e5_jam_c2",
+   "n": "Jam Kulit Sederhana",
+   "slot": "jam",
+   "r": "common",
+   "st": {
+    "STA": 1
+   },
+   "tr": [],
+   "p": 700000,
+   "d": "Tidak pernah telat ke kelas."
+  },
+  {
+   "id": "e5_jam_u1",
+   "n": "Jam Otomatis Kaca Safir",
+   "slot": "jam",
+   "r": "uncommon",
+   "st": {
+    "STA": 2,
+    "TEL": 1
+   },
+   "tr": [],
+   "p": 2900000,
+   "d": "Tahan gores, tahan tekanan deadline."
+  },
+  {
+   "id": "e5_jam_u2",
+   "n": "Jam Pintar Kerja",
+   "slot": "jam",
+   "r": "uncommon",
+   "st": {
+    "STA": 1,
+    "TEL": 1
+   },
+   "tr": [],
+   "p": 1750000,
+   "d": "Notifikasi tenggat tanpa membuka ponsel."
+  },
+  {
+   "id": "e5_jam_r1",
+   "n": "Jam Kronograf Swiss",
+   "slot": "jam",
+   "r": "rare",
+   "st": {
+    "STA": 3,
+    "TEL": 2
+   },
+   "tr": [
+    "time"
+   ],
+   "p": 7300000,
+   "d": "Detik demi detik di ruang sidang."
+  },
+  {
+   "id": "e5_jam_r2",
+   "n": "Jam Dua Zona Waktu",
+   "slot": "jam",
+   "r": "rare",
+   "st": {
+    "STA": 2,
+    "TEL": 1
+   },
+   "tr": [],
+   "p": 3750000,
+   "d": "Rapat dengan otoritas mitra P3B tanpa salah jam."
+  },
+  {
+   "id": "e5_cincin_c1",
+   "n": "Cincin Perak Polos",
+   "slot": "cincin",
+   "r": "common",
+   "st": {
+    "NET": 1,
+    "KAR": 1
+   },
+   "tr": [],
+   "p": 600000,
+   "d": "Sederhana dan bersahaja."
+  },
+  {
+   "id": "e5_cincin_c2",
+   "n": "Cincin Batu Akik",
+   "slot": "cincin",
+   "r": "common",
+   "st": {
+    "NET": 1
+   },
+   "tr": [],
+   "p": 850000,
+   "d": "Pembuka obrolan dengan klien senior."
+  },
+  {
+   "id": "e5_cincin_u1",
+   "n": "Cincin Almamater",
+   "slot": "cincin",
+   "r": "uncommon",
+   "st": {
+    "NET": 2,
+    "KAR": 1
+   },
+   "tr": [],
+   "p": 1500000,
+   "d": "Tanda alumni yang membuka jejaring."
+  },
+  {
+   "id": "e5_cincin_u2",
+   "n": "Cincin Titanium",
+   "slot": "cincin",
+   "r": "uncommon",
+   "st": {
+    "NET": 1,
+    "KAR": 1
+   },
+   "tr": [],
+   "p": 2150000,
+   "d": "Ringan dan modern."
+  },
+  {
+   "id": "e5_cincin_r1",
+   "n": "Cincin Stempel Keluarga",
+   "slot": "cincin",
+   "r": "rare",
+   "st": {
+    "NET": 3,
+    "KAR": 2
+   },
+   "tr": [
+    "aff"
+   ],
+   "p": 8500000,
+   "d": "Tanda kepercayaan dari klien lama."
+  },
+  {
+   "id": "e5_cincin_r2",
+   "n": "Cincin Safir Biru",
+   "slot": "cincin",
+   "r": "rare",
+   "st": {
+    "NET": 2,
+    "KAR": 1
+   },
+   "tr": [],
+   "p": 5000000,
+   "d": "Menenangkan suasana negosiasi."
+  },
+  {
+   "id": "e5_pena_c1",
+   "n": "Pena Gel 0,5",
+   "slot": "pena",
+   "r": "common",
+   "st": {
+    "ANL": 1,
+    "TEL": 1
+   },
+   "tr": [],
+   "p": 750000,
+   "d": "Tinta tidak luntur di formulir."
+  },
+  {
+   "id": "e5_pena_c2",
+   "n": "Pensil Mekanik Teknik",
+   "slot": "pena",
+   "r": "common",
+   "st": {
+    "ANL": 1
+   },
+   "tr": [],
+   "p": 300000,
+   "d": "Untuk coretan hitungan cepat."
+  },
+  {
+   "id": "e5_pena_u1",
+   "n": "Pena Roller Logam",
+   "slot": "pena",
+   "r": "uncommon",
+   "st": {
+    "ANL": 2,
+    "TEL": 1
+   },
+   "tr": [],
+   "p": 1850000,
+   "d": "Tanda tangan tegas di surat kuasa."
+  },
+  {
+   "id": "e5_pena_u2",
+   "n": "Stylus Tablet Presisi",
+   "slot": "pena",
+   "r": "uncommon",
+   "st": {
+    "ANL": 1,
+    "TEL": 1
+   },
+   "tr": [],
+   "p": 2550000,
+   "d": "Anotasi PDF peraturan lebih cepat."
+  },
+  {
+   "id": "e5_pena_r1",
+   "n": "Pena Tinta Emas 18K",
+   "slot": "pena",
+   "r": "rare",
+   "st": {
+    "ANL": 3,
+    "TEL": 2
+   },
+   "tr": [
+    "fee5"
+   ],
+   "p": 4150000,
+   "d": "Tanda tangan perjanjian bernilai miliaran."
+  },
+  {
+   "id": "e5_pena_r2",
+   "n": "Pena Arsitek Titanium",
+   "slot": "pena",
+   "r": "rare",
+   "st": {
+    "ANL": 2,
+    "TEL": 1
+   },
+   "tr": [
+    "km"
+   ],
+   "p": 6200000,
+   "d": "Coretan diagram struktur grup jadi rapi."
+  },
+  {
+   "id": "e5_ponsel_c1",
+   "n": "Ponsel Murah Tahan Banting",
+   "slot": "ponsel",
+   "r": "common",
+   "st": {
+    "KOM": 1,
+    "NET": 1
+   },
+   "tr": [],
+   "p": 900000,
+   "d": "Baterai awet, aplikasi pajak lancar."
+  },
+  {
+   "id": "e5_ponsel_c2",
+   "n": "Ponsel Lipat Bekas",
+   "slot": "ponsel",
+   "r": "common",
+   "st": {
+    "KOM": 1
+   },
+   "tr": [],
+   "p": 450000,
+   "d": "Murah tetapi masih andal."
+  },
+  {
+   "id": "e5_ponsel_u1",
+   "n": "Ponsel Kelas Menengah",
+   "slot": "ponsel",
+   "r": "uncommon",
+   "st": {
+    "KOM": 2,
+    "NET": 1
+   },
+   "tr": [],
+   "p": 2250000,
+   "d": "Kamera cukup untuk memotret bukti."
+  },
+  {
+   "id": "e5_ponsel_u2",
+   "n": "Ponsel Bisnis Dua SIM",
+   "slot": "ponsel",
+   "r": "uncommon",
+   "st": {
+    "KOM": 1,
+    "NET": 1
+   },
+   "tr": [],
+   "p": 1150000,
+   "d": "Nomor klien dan pribadi terpisah."
+  },
+  {
+   "id": "e5_ponsel_r1",
+   "n": "Ponsel Flagship Kamera Ganda",
+   "slot": "ponsel",
+   "r": "rare",
+   "st": {
+    "KOM": 3,
+    "NET": 2
+   },
+   "tr": [
+    "check"
+   ],
+   "p": 5400000,
+   "d": "Dokumen dipindai sejernih aslinya."
+  },
+  {
+   "id": "e5_ponsel_r2",
+   "n": "Ponsel Lipat Premium",
+   "slot": "ponsel",
+   "r": "rare",
+   "st": {
+    "KOM": 2,
+    "NET": 1
+   },
+   "tr": [],
+   "p": 7450000,
+   "d": "Membaca peraturan di layar lebar."
+  },
+  {
+   "id": "e5_laptop_c1",
+   "n": "Laptop Pelajar",
+   "slot": "laptop",
+   "r": "common",
+   "st": {
+    "ANL": 1,
+    "TEL": 1
+   },
+   "tr": [],
+   "p": 350000,
+   "d": "Cukup untuk e-Bupot dan spreadsheet."
+  },
+  {
+   "id": "e5_laptop_c2",
+   "n": "Laptop Rekondisi Bisnis",
+   "slot": "laptop",
+   "r": "common",
+   "st": {
+    "ANL": 1
+   },
+   "tr": [],
+   "p": 600000,
+   "d": "Bekas kantor, masih kencang."
+  },
+  {
+   "id": "e5_laptop_u1",
+   "n": "Laptop Tipis SSD",
+   "slot": "laptop",
+   "r": "uncommon",
+   "st": {
+    "ANL": 2,
+    "TEL": 1
+   },
+   "tr": [],
+   "p": 2650000,
+   "d": "Menyala dalam hitungan detik."
+  },
+  {
+   "id": "e5_laptop_u2",
+   "n": "Laptop Layar 16 Inci",
+   "slot": "laptop",
+   "r": "uncommon",
+   "st": {
+    "ANL": 1,
+    "TEL": 1
+   },
+   "tr": [],
+   "p": 1550000,
+   "d": "Dua spreadsheet berdampingan."
+  },
+  {
+   "id": "e5_laptop_r1",
+   "n": "Workstation Laptop RAM Besar",
+   "slot": "laptop",
+   "r": "rare",
+   "st": {
+    "ANL": 3,
+    "TEL": 2
+   },
+   "tr": [
+    "hours"
+   ],
+   "p": 6600000,
+   "d": "Membuka data ekualisasi setahun tanpa macet."
+  },
+  {
+   "id": "e5_laptop_r2",
+   "n": "Laptop Ultra Ringan Karbon",
+   "slot": "laptop",
+   "r": "rare",
+   "st": {
+    "ANL": 2,
+    "TEL": 1
+   },
+   "tr": [],
+   "p": 8700000,
+   "d": "Kerja dari mana saja selama 15 jam."
+  },
+  {
+   "id": "e5_tas_c1",
+   "n": "Ransel Laptop Kanvas",
+   "slot": "tas",
+   "r": "common",
+   "st": {
+    "NET": 1,
+    "STA": 1
+   },
+   "tr": [],
+   "p": 500000,
+   "d": "Muat laptop dan berkas sidang."
+  },
+  {
+   "id": "e5_tas_c2",
+   "n": "Tas Selempang Dokumen",
+   "slot": "tas",
+   "r": "common",
+   "st": {
+    "NET": 1
+   },
+   "tr": [],
+   "p": 750000,
+   "d": "Ringkas untuk ke KPP."
+  },
+  {
+   "id": "e5_tas_u1",
+   "n": "Tas Kerja Kulit Sintetis",
+   "slot": "tas",
+   "r": "uncommon",
+   "st": {
+    "NET": 2,
+    "STA": 1
+   },
+   "tr": [],
+   "p": 1250000,
+   "d": "Terlihat profesional tanpa mahal."
+  },
+  {
+   "id": "e5_tas_u2",
+   "n": "Koper Kabin Dinas",
+   "slot": "tas",
+   "r": "uncommon",
+   "st": {
+    "NET": 1,
+    "STA": 1
+   },
+   "tr": [],
+   "p": 1950000,
+   "d": "Siap ke pemeriksaan luar kota."
+  },
+  {
+   "id": "e5_tas_r1",
+   "n": "Tas Dokumen Kulit Asli",
+   "slot": "tas",
+   "r": "rare",
+   "st": {
+    "NET": 3,
+    "STA": 2
+   },
+   "tr": [
+    "risk"
+   ],
+   "p": 7850000,
+   "d": "Berkas penting aman dan tertata."
+  },
+  {
+   "id": "e5_tas_r2",
+   "n": "Ransel Teknis Antiair",
+   "slot": "tas",
+   "r": "rare",
+   "st": {
+    "NET": 2,
+    "STA": 1
+   },
+   "tr": [],
+   "p": 4300000,
+   "d": "Bukti asli tetap kering saat hujan."
+  },
+  {
+   "id": "e5_sepatu_c1",
+   "n": "Sepatu Kanvas Hitam",
+   "slot": "sepatu",
+   "r": "common",
+   "st": {
+    "KAR": 1,
+    "STA": 1
+   },
+   "tr": [],
+   "p": 650000,
+   "d": "Ringan untuk perjalanan jauh."
+  },
+  {
+   "id": "e5_sepatu_c2",
+   "n": "Pantofel Sintetis",
+   "slot": "sepatu",
+   "r": "common",
+   "st": {
+    "KAR": 1
+   },
+   "tr": [],
+   "p": 900000,
+   "d": "Rapi untuk sidang."
+  },
+  {
+   "id": "e5_sepatu_u1",
+   "n": "Sepatu Kulit Derby",
+   "slot": "sepatu",
+   "r": "uncommon",
+   "st": {
+    "KAR": 2,
+    "STA": 1
+   },
+   "tr": [],
+   "p": 1650000,
+   "d": "Nyaman dipakai seharian."
+  },
+  {
+   "id": "e5_sepatu_u2",
+   "n": "Sepatu Loafer Suede",
+   "slot": "sepatu",
+   "r": "uncommon",
+   "st": {
+    "KAR": 1,
+    "STA": 1
+   },
+   "tr": [],
+   "p": 2300000,
+   "d": "Santai tapi berkelas."
+  },
+  {
+   "id": "e5_sepatu_r1",
+   "n": "Sepatu Oxford Jahitan Goodyear",
+   "slot": "sepatu",
+   "r": "rare",
+   "st": {
+    "KAR": 3,
+    "STA": 2
+   },
+   "tr": [
+    "hours"
+   ],
+   "p": 3500000,
+   "d": "Bisa disol ulang seumur hidup."
+  },
+  {
+   "id": "e5_sepatu_r2",
+   "n": "Sepatu Lari Profesional",
+   "slot": "sepatu",
+   "r": "rare",
+   "st": {
+    "KAR": 2,
+    "STA": 1
+   },
+   "tr": [],
+   "p": 5550000,
+   "d": "Kebugaran terjaga di tengah musim SPT."
+  },
+  {
+   "id": "e5_parfum_c1",
+   "n": "Parfum Segar Citrus",
+   "slot": "parfum",
+   "r": "common",
+   "st": {
+    "KAR": 1,
+    "KOM": 1
+   },
+   "tr": [],
+   "p": 800000,
+   "d": "Kesan bersih di pagi hari."
+  },
+  {
+   "id": "e5_parfum_c2",
+   "n": "Body Mist Lavender",
+   "slot": "parfum",
+   "r": "common",
+   "st": {
+    "KAR": 1
+   },
+   "tr": [],
+   "p": 350000,
+   "d": "Menenangkan sebelum ujian."
+  },
+  {
+   "id": "e5_parfum_u1",
+   "n": "Eau de Parfum Kayu Cendana",
+   "slot": "parfum",
+   "r": "uncommon",
+   "st": {
+    "KAR": 2,
+    "KOM": 1
+   },
+   "tr": [],
+   "p": 2050000,
+   "d": "Kesan hangat dan dewasa."
+  },
+  {
+   "id": "e5_parfum_u2",
+   "n": "Parfum Melati Nusantara",
+   "slot": "parfum",
+   "r": "uncommon",
+   "st": {
+    "KAR": 1,
+    "KOM": 1
+   },
+   "tr": [],
+   "p": 2700000,
+   "d": "Wangi khas yang mudah diingat."
+  },
+  {
+   "id": "e5_parfum_r1",
+   "n": "Parfum Racikan Pribadi",
+   "slot": "parfum",
+   "r": "rare",
+   "st": {
+    "KAR": 3,
+    "KOM": 2
+   },
+   "tr": [
+    "aff"
+   ],
+   "p": 4700000,
+   "d": "Tak ada yang menyamai aromamu."
+  },
+  {
+   "id": "e5_parfum_r2",
+   "n": "Ekstrak Gaharu Murni",
+   "slot": "parfum",
+   "r": "rare",
+   "st": {
+    "KAR": 2,
+    "KOM": 1
+   },
+   "tr": [],
+   "p": 6800000,
+   "d": "Wangi yang mengundang rasa hormat."
+  },
+  {
+   "id": "e5_pusaka_c1",
+   "n": "Gantungan Kunci Lambang Asosiasi",
+   "slot": "pusaka",
+   "r": "common",
+   "st": {
+    "KPM": 1,
+    "INT": 1
+   },
+   "tr": [],
+   "p": 250000,
+   "d": "Pengingat kode etik setiap hari."
+  },
+  {
+   "id": "e5_pusaka_c2",
+   "n": "Buku Catatan Kulit",
+   "slot": "pusaka",
+   "r": "common",
+   "st": {
+    "KPM": 1
+   },
+   "tr": [],
+   "p": 500000,
+   "d": "Semua janji ke klien tercatat."
+  },
+  {
+   "id": "e5_pusaka_u1",
+   "n": "Plakat Penghargaan Mentor",
+   "slot": "pusaka",
+   "r": "uncommon",
+   "st": {
+    "KPM": 2,
+    "INT": 1
+   },
+   "tr": [],
+   "p": 2450000,
+   "d": "Kenang-kenangan dari atasan pertama."
+  },
+  {
+   "id": "e5_pusaka_u2",
+   "n": "Kalkulator Keuangan Klasik",
+   "slot": "pusaka",
+   "r": "uncommon",
+   "st": {
+    "KPM": 1,
+    "INT": 1
+   },
+   "tr": [],
+   "p": 1300000,
+   "d": "Bunga majemuk tanpa membuka laptop."
+  },
+  {
+   "id": "e5_pusaka_r1",
+   "n": "Kitab Undang-Undang Bertanda Tangan Penyusun",
+   "slot": "pusaka",
+   "r": "rare",
+   "st": {
+    "KPM": 3,
+    "INT": 2
+   },
+   "tr": [
+    "km"
+   ],
+   "p": 5950000,
+   "d": "Hadiah dari guru besar hukum pajak."
+  },
+  {
+   "id": "e5_pusaka_r2",
+   "n": "Medali Kehormatan Profesi",
+   "slot": "pusaka",
+   "r": "rare",
+   "st": {
+    "KPM": 2,
+    "INT": 1
+   },
+   "tr": [
+    "risk"
+   ],
+   "p": 8000000,
+   "d": "Pengingat integritas di saat sulit."
+  },
+  {
+   "id": "e5_uq_pena",
+   "n": "Pena Kayu Ulin Ukiran Tunggal",
+   "slot": "pena",
+   "r": "unique",
+   "st": {
+    "TEL": 3,
+    "ANL": 3,
+    "INT": 1
+   },
+   "tr": [
+    "km",
+    "check"
+   ],
+   "p": 0,
+   "d": "Dibuat sekali oleh pengrajin Kalimantan; tak ada kembarannya."
+  },
+  {
+   "id": "e5_uq_jas",
+   "n": "Jas Tenun Songket Merah",
+   "slot": "jas",
+   "r": "unique",
+   "st": {
+    "KAR": 4,
+    "KOM": 3
+   },
+   "tr": [
+    "fee5",
+    "aff"
+   ],
+   "p": 0,
+   "d": "Tenun tangan berbulan-bulan untuk satu pemakai."
+  },
+  {
+   "id": "e5_uq_jam",
+   "n": "Jam Saku Warisan Pendiri Firma",
+   "slot": "jam",
+   "r": "unique",
+   "st": {
+    "TEL": 3,
+    "STA": 2,
+    "INT": 2
+   },
+   "tr": [
+    "time",
+    "hours"
+   ],
+   "p": 0,
+   "d": "Diwariskan dari generasi ke generasi praktisi."
+  },
+  {
+   "id": "e5_lg_tas",
+   "n": "Tas Diplomat Perjanjian Pajak",
+   "slot": "tas",
+   "r": "legendary",
+   "st": {
+    "NET": 4,
+    "STA": 3,
+    "KOM": 2
+   },
+   "tr": [
+    "fee10",
+    "risk"
+   ],
+   "p": 0,
+   "d": "Pernah membawa naskah P3B ke meja perundingan."
+  },
+  {
+   "id": "e5_lg_pusaka",
+   "n": "Palu Kehormatan Majelis",
+   "slot": "pusaka",
+   "r": "legendary",
+   "st": {
+    "INT": 5,
+    "KPM": 4
+   },
+   "tr": [
+    "heart",
+    "firasat"
+   ],
+   "p": 0,
+   "d": "Kenang-kenangan dari ketua majelis yang pensiun."
+  },
+  {
+   "id": "e5_my_laptop",
+   "n": "Terminal Kuantum Fiskal",
+   "slot": "laptop",
+   "r": "mythic",
+   "st": {
+    "TEL": 6,
+    "ANL": 5,
+    "KPM": 2
+   },
+   "tr": [
+    "hours",
+    "check",
+    "km"
+   ],
+   "p": 0,
+   "d": "Seolah menghitung seluruh SPT negeri dalam sekejap."
+  }
+ ],
+ "consumables": [
+  {
+   "id": "c5_espresso",
+   "n": "Espresso Ganda",
+   "kind": "use",
+   "eff": {
+    "hoursNow": 1
+   },
+   "p": 28000,
+   "d": "+1 jam kerja hari ini (maks. 1 per hari)."
+  },
+  {
+   "id": "c5_kopisusu",
+   "n": "Kopi Susu Gula Aren",
+   "kind": "use",
+   "eff": {
+    "hoursNow": 1
+   },
+   "p": 22000,
+   "d": "+1 jam kerja hari ini (maks. 1 per hari)."
+  },
+  {
+   "id": "c5_matcha",
+   "n": "Matcha Latte",
+   "kind": "use",
+   "eff": {
+    "tempKOM": 2
+   },
+   "p": 45000,
+   "d": "KOM +2 sampai akhir hari."
+  },
+  {
+   "id": "c5_madu",
+   "n": "Madu Hutan & Jahe",
+   "kind": "use",
+   "eff": {
+    "hoursNext": 1
+   },
+   "p": 65000,
+   "d": "Besok +1 jam kerja."
+  },
+  {
+   "id": "c5_tidur",
+   "n": "Aromaterapi Tidur Nyenyak",
+   "kind": "use",
+   "eff": {
+    "hoursNext": 1
+   },
+   "p": 90000,
+   "d": "Tidur berkualitas: besok +1 jam kerja."
+  },
+  {
+   "id": "c5_buah",
+   "n": "Salad Buah Segar",
+   "kind": "use",
+   "eff": {
+    "patience": 1
+   },
+   "p": 35000,
+   "d": "+1 kesabaran di pendampingan berikutnya."
+  },
+  {
+   "id": "c5_coklat",
+   "n": "Cokelat Hitam 70%",
+   "kind": "use",
+   "eff": {
+    "heart": 1
+   },
+   "p": 40000,
+   "d": "+1 hati di sidang berikutnya."
+  },
+  {
+   "id": "c5_isotonik",
+   "n": "Minuman Isotonik",
+   "kind": "use",
+   "eff": {
+    "eveNow": 1
+   },
+   "p": 18000,
+   "d": "+1 slot malam ini (sekali per hari), besok −1 jam kerja."
+  },
+  {
+   "id": "c5_oat",
+   "n": "Oatmeal Kacang Almond",
+   "kind": "use",
+   "eff": {
+    "permSTA": 0.3
+   },
+   "p": 250000,
+   "d": "30% peluang STA +1 permanen (maks. 1 per minggu)."
+  },
+  {
+   "id": "c5_kacang",
+   "n": "Mix Kacang Fokus",
+   "kind": "use",
+   "eff": {
+    "permANL": 0.3
+   },
+   "p": 300000,
+   "d": "30% peluang ANL +1 permanen (maks. 1 per minggu)."
+  },
+  {
+   "id": "c5_teh_bunga",
+   "n": "Teh Bunga Telang",
+   "kind": "use",
+   "eff": {
+    "tempKOM": 3
+   },
+   "p": 70000,
+   "d": "KOM +3 sampai akhir hari."
+  },
+  {
+   "id": "c5_jamu_kunyit",
+   "n": "Jamu Kunyit Asam",
+   "kind": "use",
+   "eff": {
+    "patience": 1
+   },
+   "p": 25000,
+   "d": "+1 kesabaran di pendampingan berikutnya."
+  },
+  {
+   "id": "c5_kurma",
+   "n": "Kurma Medjool",
+   "kind": "use",
+   "eff": {
+    "heart": 1
+   },
+   "p": 60000,
+   "d": "+1 hati di sidang berikutnya."
+  },
+  {
+   "id": "c5_smoothie",
+   "n": "Smoothie Bayam & Pisang",
+   "kind": "use",
+   "eff": {
+    "hoursNext": 1
+   },
+   "p": 55000,
+   "d": "Besok +1 jam kerja."
+  },
+  {
+   "id": "c5_kopi_dingin",
+   "n": "Cold Brew Literan",
+   "kind": "use",
+   "eff": {
+    "hoursNow": 1
+   },
+   "p": 48000,
+   "d": "+1 jam kerja hari ini (maks. 1 per hari)."
+  },
+  {
+   "id": "c5_vitd",
+   "n": "Vitamin D3",
+   "kind": "use",
+   "eff": {
+    "permSTA": 0.35
+   },
+   "p": 320000,
+   "d": "35% peluang STA +1 permanen (maks. 1 per minggu)."
+  },
+  {
+   "id": "c5_kolagen",
+   "n": "Minuman Kolagen",
+   "kind": "use",
+   "eff": {
+    "tempKOM": 2
+   },
+   "p": 85000,
+   "d": "KOM +2 sampai akhir hari."
+  },
+  {
+   "id": "c5_ginseng",
+   "n": "Teh Ginseng Merah",
+   "kind": "use",
+   "eff": {
+    "eveNow": 1
+   },
+   "p": 65000,
+   "d": "+1 slot malam ini (sekali per hari), besok −1 jam kerja."
+  },
+  {
+   "id": "c5_omega_plus",
+   "n": "Omega-3 Konsentrat Tinggi",
+   "kind": "use",
+   "eff": {
+    "permANL": 0.45
+   },
+   "p": 650000,
+   "d": "45% peluang ANL +1 permanen (maks. 1 per minggu)."
+  },
+  {
+   "id": "c5_sarapan",
+   "n": "Paket Sarapan Sehat",
+   "kind": "use",
+   "eff": {
+    "patience": 1
+   },
+   "p": 50000,
+   "d": "+1 kesabaran di pendampingan berikutnya."
+  },
+  {
+   "id": "c5_permen_jahe",
+   "n": "Permen Jahe Tenggorokan",
+   "kind": "use",
+   "eff": {
+    "heart": 1
+   },
+   "p": 15000,
+   "d": "+1 hati di sidang berikutnya."
+  },
+  {
+   "id": "c5_energi_bar",
+   "n": "Energy Bar Gandum",
+   "kind": "use",
+   "eff": {
+    "hoursNow": 1
+   },
+   "p": 25000,
+   "d": "+1 jam kerja hari ini (maks. 1 per hari)."
+  },
+  {
+   "id": "c5_pijat",
+   "n": "Voucher Pijat Refleksi",
+   "kind": "use",
+   "eff": {
+    "hoursNext": 1
+   },
+   "p": 150000,
+   "d": "Badan segar: besok +1 jam kerja."
+  },
+  {
+   "id": "c5_yoga",
+   "n": "Kelas Yoga Satu Sesi",
+   "kind": "use",
+   "eff": {
+    "permSTA": 0.25
+   },
+   "p": 180000,
+   "d": "25% peluang STA +1 permanen (maks. 1 per minggu)."
+  },
+  {
+   "id": "g5_kopi_luwak",
+   "n": "Kopi Luwak Bersertifikat",
+   "kind": "gift",
+   "eff": {},
+   "p": 600000,
+   "d": "Hadiah — afinitas naik; lebih tinggi bila sesuai kesukaan."
+  },
+  {
+   "id": "g5_teh_tarik",
+   "n": "Set Teh Tarik Kemasan Kayu",
+   "kind": "gift",
+   "eff": {},
+   "p": 280000,
+   "d": "Hadiah — afinitas naik; lebih tinggi bila sesuai kesukaan."
+  },
+  {
+   "id": "g5_buku_puisi",
+   "n": "Antologi Puisi Edisi Bertanda Tangan",
+   "kind": "gift",
+   "eff": {},
+   "p": 180000,
+   "d": "Hadiah — afinitas naik; lebih tinggi bila sesuai kesukaan."
+  },
+  {
+   "id": "g5_tanaman",
+   "n": "Tanaman Monstera dalam Pot Keramik",
+   "kind": "gift",
+   "eff": {},
+   "p": 350000,
+   "d": "Hadiah — afinitas naik; lebih tinggi bila sesuai kesukaan."
+  },
+  {
+   "id": "g5_jam_meja",
+   "n": "Jam Meja Kayu Jati",
+   "kind": "gift",
+   "eff": {},
+   "p": 550000,
+   "d": "Hadiah — afinitas naik; lebih tinggi bila sesuai kesukaan."
+  },
+  {
+   "id": "g5_pena",
+   "n": "Pena Grafir Nama",
+   "kind": "gift",
+   "eff": {},
+   "p": 450000,
+   "d": "Hadiah — afinitas naik; lebih tinggi bila sesuai kesukaan."
+  },
+  {
+   "id": "g5_cokelat",
+   "n": "Cokelat Artisan Isi 24",
+   "kind": "gift",
+   "eff": {},
+   "p": 320000,
+   "d": "Hadiah — afinitas naik; lebih tinggi bila sesuai kesukaan."
+  },
+  {
+   "id": "g5_wine_free",
+   "n": "Sirup Markisa Premium",
+   "kind": "gift",
+   "eff": {},
+   "p": 150000,
+   "d": "Hadiah — afinitas naik; lebih tinggi bila sesuai kesukaan."
+  },
+  {
+   "id": "g5_tiket_teater",
+   "n": "Tiket Teater Musikal",
+   "kind": "gift",
+   "eff": {},
+   "p": 1200000,
+   "d": "Hadiah — afinitas naik; lebih tinggi bila sesuai kesukaan."
+  },
+  {
+   "id": "g5_tiket_bola",
+   "n": "Tiket Laga Tim Nasional",
+   "kind": "gift",
+   "eff": {},
+   "p": 900000,
+   "d": "Hadiah — afinitas naik; lebih tinggi bila sesuai kesukaan."
+  },
+  {
+   "id": "g5_kain_ulos",
+   "n": "Kain Ulos Tenun",
+   "kind": "gift",
+   "eff": {},
+   "p": 1800000,
+   "d": "Hadiah — afinitas naik; lebih tinggi bila sesuai kesukaan."
+  },
+  {
+   "id": "g5_songket",
+   "n": "Selendang Songket Palembang",
+   "kind": "gift",
+   "eff": {},
+   "p": 2200000,
+   "d": "Hadiah — afinitas naik; lebih tinggi bila sesuai kesukaan."
+  },
+  {
+   "id": "g5_lukisan",
+   "n": "Lukisan Cat Air Pemandangan",
+   "kind": "gift",
+   "eff": {},
+   "p": 2800000,
+   "d": "Hadiah — afinitas naik; lebih tinggi bila sesuai kesukaan."
+  },
+  {
+   "id": "g5_vinyl",
+   "n": "Piringan Hitam Jazz Klasik",
+   "kind": "gift",
+   "eff": {},
+   "p": 750000,
+   "d": "Hadiah — afinitas naik; lebih tinggi bila sesuai kesukaan."
+  },
+  {
+   "id": "g5_board",
+   "n": "Board Game Strategi",
+   "kind": "gift",
+   "eff": {},
+   "p": 450000,
+   "d": "Hadiah — afinitas naik; lebih tinggi bila sesuai kesukaan."
+  },
+  {
+   "id": "g5_puzzle",
+   "n": "Puzzle 1000 Keping",
+   "kind": "gift",
+   "eff": {},
+   "p": 220000,
+   "d": "Hadiah — afinitas naik; lebih tinggi bila sesuai kesukaan."
+  },
+  {
+   "id": "g5_parfum",
+   "n": "Parfum Mini Set",
+   "kind": "gift",
+   "eff": {},
+   "p": 650000,
+   "d": "Hadiah — afinitas naik; lebih tinggi bila sesuai kesukaan."
+  },
+  {
+   "id": "g5_kue_nastar",
+   "n": "Toples Kue Nastar",
+   "kind": "gift",
+   "eff": {},
+   "p": 200000,
+   "d": "Hadiah — afinitas naik; lebih tinggi bila sesuai kesukaan."
+  },
+  {
+   "id": "g5_rendang",
+   "n": "Rendang Kemasan Kaleng",
+   "kind": "gift",
+   "eff": {},
+   "p": 180000,
+   "d": "Hadiah — afinitas naik; lebih tinggi bila sesuai kesukaan."
+  },
+  {
+   "id": "g5_spa",
+   "n": "Voucher Spa Hari Libur",
+   "kind": "gift",
+   "eff": {},
+   "p": 1500000,
+   "d": "Hadiah — afinitas naik; lebih tinggi bila sesuai kesukaan."
+  }
+ ],
+ "books": [
+  {
+   "id": "b_v5_ppn_lanjut",
+   "n": "PPN Lanjutan: Besaran Tertentu & Fasilitas",
+   "p": 180000,
+   "st": {
+    "ANL": 1,
+    "TEL": 1
+   },
+   "ch": [
+    "f-ppn-1112",
+    "f-ppn-retur-sama",
+    "f-ppn-upload",
+    "f-ppn-vat-kesehatan",
+    "f-bt-paket",
+    "f-token",
+    "f-tembakau",
+    "f-pmk70-parkir"
+   ]
+  },
+  {
+   "id": "b_v5_pph21",
+   "n": "Panduan PPh 21 & TER Sehari-hari",
+   "p": 120000,
+   "st": {
+    "TEL": 1
+   },
+   "ch": [
+    "f-21-pensiun",
+    "f-23-tarif",
+    "f-22-pemungut",
+    "f-22-industri",
+    "f-21-santunan",
+    "f-pp34-ganti",
+    "f-pp34-tarif",
+    "f-pp91-tarif"
+   ]
+  },
+  {
+   "id": "b_v5_badan",
+   "n": "Rekonsiliasi Fiskal PPh Badan",
+   "p": 200000,
+   "st": {
+    "ANL": 2
+   },
+   "ch": [
+    "f-nat-mobil",
+    "f-pph-susut",
+    "f-p79-syarat",
+    "f-k475",
+    "f-35-susut-k4",
+    "f-nat-olahraga",
+    "f-pph-9",
+    "f-nat-biaya"
+   ]
+  },
+  {
+   "id": "b_v5_kup_sengketa",
+   "n": "Jalan Panjang Sengketa Pajak",
+   "p": 260000,
+   "st": {
+    "KOM": 1,
+    "ANL": 1
+   },
+   "ch": [
+    "f-kup-perpanjang",
+    "f-k44-pensiun",
+    "f-p111-hasil",
+    "f-p15-qakec",
+    "f-kup-26a",
+    "f-kup-skpkb-bunga",
+    "f-kup-ungkap",
+    "f-kup-dividen-lapor"
+   ]
+  },
+  {
+   "id": "b_v5_intl",
+   "n": "Pajak Internasional untuk Praktisi",
+   "p": 320000,
+   "st": {
+    "ANL": 1,
+    "NET": 1
+   },
+   "ch": [
+    "f-mp-pb",
+    "f-sp-dual",
+    "f-mp-paralel",
+    "f-mp-putus",
+    "f-pph-26-saham",
+    "f-mp-teliti",
+    "f-mp-henti",
+    "f-pph-26-premi"
+   ]
+  },
+  {
+   "id": "b_v5_tp",
+   "n": "Transfer Pricing: Dari Benchmark ke APA",
+   "p": 340000,
+   "st": {
+    "ANL": 2
+   },
+   "ch": [
+    "f-ap-14",
+    "f-ap-syarat",
+    "f-ap-kriteria",
+    "f-pph-24",
+    "f-ap-uni",
+    "f-ap-laba",
+    "f-pp9-but",
+    "f-ap-dok"
+   ]
+  },
+  {
+   "id": "b_v5_pbb",
+   "n": "PBB P5L & BPHTB dalam Praktik",
+   "p": 150000,
+   "st": {
+    "TEL": 1
+   },
+   "ch": [
+    "f-pbb-areal",
+    "f-pbb-daftar",
+    "f-pbb-njop",
+    "f-pbb-spop",
+    "f-pbb-sektor",
+    "f-pbb-pembanding",
+    "f-kup-sppt",
+    "f-pbb-offshore"
+   ]
+  },
+  {
+   "id": "b_v5_meterai",
+   "n": "Bea Meterai Tanpa Ragu",
+   "p": 90000,
+   "st": {
+    "TEL": 1
+   },
+   "ch": [
+    "f-bm-kemudian",
+    "f-bm-bukan",
+    "f-bm-bentuk",
+    "f-bm-saat-serah",
+    "f-bm-tarif",
+    "f-bm-pihak-sb",
+    "f-bm-objek",
+    "f-bm-lunas"
+   ]
+  },
+  {
+   "id": "b_v5_etika",
+   "n": "Etika Profesi di Tengah Godaan",
+   "p": 140000,
+   "st": {
+    "INT": 2
+   },
+   "ch": [
+    "f-ke-konflik",
+    "f-adv-sumpah",
+    "f-keai-perkara",
+    "f-k55-nama",
+    "f-k55-wajib",
+    "f-k55-transisi",
+    "f-ke-lepas",
+    "f-adv-honor"
+   ]
+  },
+  {
+   "id": "b_v5_global",
+   "n": "Pajak Minimum Global & Pilar Dua",
+   "p": 380000,
+   "st": {
+    "ANL": 2
+   },
+   "ch": [
+    "f-gm-dmtt",
+    "f-gm-deminimis",
+    "f-gm-kecuali",
+    "f-gm-gir",
+    "f-gm-ambang"
+   ]
+  },
+  {
+   "id": "b_v5_akt",
+   "n": "Akuntansi Pajak & Pajak Tangguhan",
+   "p": 210000,
+   "st": {
+    "TEL": 1,
+    "ANL": 1
+   },
+   "ch": [
+    "f-ak-opini",
+    "f-ak-permanen",
+    "f-35-ab-bentuk",
+    "f-35-ab-ca",
+    "f-35-ab-kja",
+    "f-ak-residu",
+    "f-ak-dtax",
+    "f-35-ab-kompil"
+   ]
+  },
+  {
+   "id": "b_v5_bisnis",
+   "n": "Fondasi Bisnis untuk Konsultan",
+   "p": 160000,
+   "st": {
+    "KAR": 1,
+    "ANL": 1
+   },
+   "ch": [
+    "f-st-bcg",
+    "f-ek-kurs",
+    "f-iv-opsi",
+    "f-hk-pmh",
+    "f-jd-162",
+    "f-rs-insiden",
+    "f-cfa-std",
+    "f-35-ap-asurans"
+   ]
+  },
+  {
+   "id": "b_v5_pabean",
+   "n": "Kepabeanan dari PIB sampai Banding",
+   "p": 230000,
+   "st": {
+    "TEL": 1,
+    "KOM": 1
+   },
+   "ch": [
+    "f-35-pib-kosmetik",
+    "f-35-kpb-dalam",
+    "f-35-ppjk-ahli2",
+    "f-40-spktnp-2th",
+    "f-40-ikh-bc-syarat",
+    "f-35-pib-sementara",
+    "f-35-kpb-tldd",
+    "f-40-kbr-60"
+   ]
+  },
+  {
+   "id": "b_v5_potput",
+   "n": "Potong-Pungut Unifikasi Lengkap",
+   "p": 170000,
+   "st": {
+    "TEL": 2
+   },
+   "ch": [
+    "f-pp34-sendiri",
+    "f-pp34-nilai",
+    "f-pp91-dpp",
+    "f-p63-tarif",
+    "f-35-mewah-tarif",
+    "f-35-psg-dpptk",
+    "f-35-pp55-natura-dt",
+    "f-21-harian-besar"
+   ]
+  }
+ ],
+ "trivia": [
+  {
+   "program": "nego2",
+   "subj": "soft",
+   "f": "Negosiasi berprinsip (Fisher & Ury, Getting to Yes): pisahkan orang dari masalah, fokus pada kepentingan, ciptakan opsi, dan gunakan kriteria objektif.",
+   "q": "Menurut negosiasi berprinsip (Getting to Yes), negosiator sebaiknya fokus pada…",
+   "o": [
+    "kepentingan, bukan posisi",
+    "posisi awal setinggi mungkin",
+    "kemenangan satu pihak",
+    "tenggat yang menekan lawan"
+   ],
+   "a": 0
+  },
+  {
+   "program": "nego2",
+   "subj": "soft",
+   "f": "ZOPA (zone of possible agreement) adalah rentang tempat batas kedua pihak tumpang tindih sehingga kesepakatan mungkin tercapai.",
+   "q": "Rentang tempat batas penawaran kedua pihak tumpang tindih disebut…",
+   "o": [
+    "ZOPA",
+    "BATNA",
+    "anchoring",
+    "reservation price"
+   ],
+   "a": 0
+  },
+  {
+   "program": "nego2",
+   "subj": "soft",
+   "f": "Mediator membantu para pihak mencapai kesepakatan tetapi tidak memutus sengketa; arbiter memberi putusan.",
+   "q": "Perbedaan utama mediator dengan arbiter: mediator…",
+   "o": [
+    "tidak memberi putusan yang mengikat",
+    "selalu memihak pemohon",
+    "menetapkan denda",
+    "harus seorang hakim"
+   ],
+   "a": 0
+  },
+  {
+   "program": "nego2",
+   "subj": "soft",
+   "f": "Negosiasi integratif memperbesar nilai bersama (\"memperbesar kue\"); negosiasi distributif membagi nilai yang tetap.",
+   "q": "Negosiasi yang berusaha \"memperbesar kue\" sebelum membaginya disebut…",
+   "o": [
+    "integratif",
+    "distributif",
+    "posisional",
+    "zero-sum"
+   ],
+   "a": 0
+  },
+  {
+   "program": "nego2",
+   "subj": "soft",
+   "f": "Anchoring: tawaran pertama cenderung menjadi jangkar yang menarik hasil akhir negosiasi ke arahnya.",
+   "q": "Efek tawaran pertama yang menarik hasil negosiasi ke arahnya disebut…",
+   "o": [
+    "anchoring",
+    "reframing",
+    "BATNA",
+    "resiprositas"
+   ],
+   "a": 0
+  },
+  {
+   "program": "pm",
+   "subj": "soft",
+   "f": "Segitiga kendala proyek: lingkup, waktu, dan biaya saling memengaruhi, dan ketiganya berdampak pada mutu.",
+   "q": "Tiga kendala klasik manajemen proyek adalah…",
+   "o": [
+    "lingkup, waktu, biaya",
+    "SDM, laba, pajak",
+    "visi, misi, nilai",
+    "input, proses, output"
+   ],
+   "a": 0
+  },
+  {
+   "program": "pm",
+   "subj": "soft",
+   "f": "Work Breakdown Structure (WBS) memecah lingkup proyek menjadi paket kerja yang lebih kecil dan terkelola.",
+   "q": "Dokumen yang memecah lingkup engagement menjadi paket kerja disebut…",
+   "o": [
+    "WBS",
+    "RACI",
+    "Gantt chart",
+    "risk register"
+   ],
+   "a": 0
+  },
+  {
+   "program": "pm",
+   "subj": "soft",
+   "f": "Jalur kritis adalah rangkaian aktivitas terpanjang yang menentukan durasi minimum proyek; keterlambatan di jalur ini menunda proyek.",
+   "q": "Rangkaian aktivitas yang menentukan durasi minimum proyek disebut…",
+   "o": [
+    "jalur kritis",
+    "float",
+    "milestone",
+    "baseline"
+   ],
+   "a": 0
+  },
+  {
+   "program": "pm",
+   "subj": "soft",
+   "f": "Matriks RACI memetakan peran: Responsible, Accountable, Consulted, Informed.",
+   "q": "Dalam matriks RACI, huruf A berarti…",
+   "o": [
+    "Accountable — penanggung jawab akhir",
+    "Assistant",
+    "Auditor",
+    "Approved budget"
+   ],
+   "a": 0
+  },
+  {
+   "program": "pm",
+   "subj": "soft",
+   "f": "Scope creep: lingkup bertambah tanpa pengendalian perubahan atas waktu dan biaya yang disepakati.",
+   "q": "Permintaan klien di luar lingkup yang terus bertambah tanpa perubahan fee atau jadwal disebut…",
+   "o": [
+    "scope creep",
+    "fast tracking",
+    "crashing",
+    "baseline"
+   ],
+   "a": 0
+  },
+  {
+   "program": "present",
+   "subj": "soft",
+   "f": "Prinsip Piramida (Barbara Minto): sampaikan kesimpulan atau rekomendasi utama lebih dahulu, lalu argumen pendukung yang dikelompokkan.",
+   "q": "Menurut Prinsip Piramida, presentasi kepada direksi sebaiknya dimulai dengan…",
+   "o": [
+    "kesimpulan atau rekomendasi utama",
+    "seluruh data mentah",
+    "riwayat proyek",
+    "daftar istilah"
+   ],
+   "a": 0
+  },
+  {
+   "program": "present",
+   "subj": "soft",
+   "f": "SCQA: Situation, Complication, Question, Answer — kerangka pembuka yang mengantar ke rekomendasi.",
+   "q": "Dalam kerangka SCQA, huruf C berarti…",
+   "o": [
+    "Complication",
+    "Conclusion",
+    "Client",
+    "Cost"
+   ],
+   "a": 0
+  },
+  {
+   "program": "present",
+   "subj": "soft",
+   "f": "Judul slide eksekutif yang efektif berupa kalimat pesan (action title), bukan sekadar topik.",
+   "q": "Judul slide eksekutif yang efektif berupa…",
+   "o": [
+    "kalimat pesan utama slide",
+    "satu kata topik",
+    "nama penyusun",
+    "nomor halaman"
+   ],
+   "a": 0
+  },
+  {
+   "program": "present",
+   "subj": "soft",
+   "f": "Grafik garis cocok untuk tren antarwaktu; grafik batang untuk membandingkan kategori.",
+   "q": "Untuk menunjukkan tren penerimaan per bulan, grafik yang paling tepat adalah…",
+   "o": [
+    "grafik garis",
+    "grafik pai",
+    "tabel 3D",
+    "word cloud"
+   ],
+   "a": 0
+  },
+  {
+   "program": "present",
+   "subj": "soft",
+   "f": "Rasio data-tinta (Edward Tufte): kurangi elemen dekoratif yang tidak membawa informasi.",
+   "q": "Konsep Tufte untuk mengurangi elemen grafis yang tidak membawa informasi disebut…",
+   "o": [
+    "rasio data-tinta",
+    "skala logaritmik",
+    "pivot table",
+    "heat map"
+   ],
+   "a": 0
+  },
+  {
+   "program": "execlead",
+   "subj": "soft",
+   "f": "Kepemimpinan situasional (Hersey & Blanchard): gaya memimpin disesuaikan dengan tingkat kesiapan anggota tim.",
+   "q": "Kepemimpinan situasional menyesuaikan gaya dengan…",
+   "o": [
+    "kesiapan anggota tim",
+    "jabatan pemimpin",
+    "ukuran kantor",
+    "musim pajak"
+   ],
+   "a": 0
+  },
+  {
+   "program": "execlead",
+   "subj": "soft",
+   "f": "Rasa aman psikologis (Amy Edmondson): keyakinan bahwa tim aman untuk mengambil risiko interpersonal, seperti bertanya atau mengakui kesalahan.",
+   "q": "Kondisi ketika staf berani mengakui kesalahan tanpa takut dipermalukan disebut…",
+   "o": [
+    "rasa aman psikologis",
+    "micromanagement",
+    "groupthink",
+    "halo effect"
+   ],
+   "a": 0
+  },
+  {
+   "program": "execlead",
+   "subj": "soft",
+   "f": "Model delapan langkah perubahan John Kotter diawali dengan membangun rasa urgensi.",
+   "q": "Langkah pertama model perubahan Kotter adalah…",
+   "o": [
+    "membangun rasa urgensi",
+    "merayakan kemenangan kecil",
+    "menyusun struktur gaji",
+    "merekrut konsultan"
+   ],
+   "a": 0
+  },
+  {
+   "program": "execlead",
+   "subj": "soft",
+   "f": "Delegasi mengalihkan wewenang dan tanggung jawab tugas, tetapi akuntabilitas akhir tetap pada pemimpin.",
+   "q": "Saat pemimpin mendelegasikan tugas, akuntabilitas akhir…",
+   "o": [
+    "tetap pada pemimpin",
+    "berpindah penuh ke staf",
+    "hilang",
+    "menjadi milik klien"
+   ],
+   "a": 0
+  },
+  {
+   "program": "execlead",
+   "subj": "soft",
+   "f": "Umpan balik SBI: Situation, Behavior, Impact — jelaskan situasi, perilaku yang diamati, dan dampaknya.",
+   "q": "Dalam model umpan balik SBI, huruf B berarti…",
+   "o": [
+    "Behavior — perilaku yang diamati",
+    "Budget",
+    "Benchmark",
+    "Bias"
+   ],
+   "a": 0
+  },
+  {
+   "program": "crisis",
+   "subj": "soft",
+   "f": "Situational Crisis Communication Theory (W. Timothy Coombs) menyesuaikan strategi respons dengan tingkat tanggung jawab organisasi yang dipersepsikan publik.",
+   "q": "Teori komunikasi krisis situasional (SCCT) mengaitkan strategi respons dengan…",
+   "o": [
+    "tanggung jawab yang dipersepsikan publik",
+    "jumlah pengikut media sosial",
+    "ukuran logo",
+    "jumlah rapat"
+   ],
+   "a": 0
+  },
+  {
+   "program": "crisis",
+   "subj": "soft",
+   "f": "Saat krisis, tetapkan satu juru bicara dan pesan kunci agar komunikasi cepat, akurat, dan konsisten.",
+   "q": "Untuk menjaga konsistensi pesan saat krisis, organisasi sebaiknya…",
+   "o": [
+    "menetapkan satu juru bicara dan pesan kunci",
+    "membiarkan semua staf berkomentar",
+    "menolak semua pertanyaan",
+    "menunggu sebulan"
+   ],
+   "a": 0
+  },
+  {
+   "program": "crisis",
+   "subj": "soft",
+   "f": "Bridging: akui pertanyaan wartawan, lalu jembatani ke pesan kunci.",
+   "q": "Teknik wawancara media yang mengakui pertanyaan lalu mengarah ke pesan kunci disebut…",
+   "o": [
+    "bridging",
+    "stonewalling",
+    "spinning",
+    "off the record"
+   ],
+   "a": 0
+  },
+  {
+   "program": "crisis",
+   "subj": "soft",
+   "f": "Anggap semua ucapan kepada wartawan dapat dipublikasikan, termasuk yang diminta \"off the record\".",
+   "q": "Sikap paling aman saat berbicara dengan wartawan adalah…",
+   "o": [
+    "menganggap semua ucapan dapat dipublikasikan",
+    "mengandalkan off the record",
+    "berspekulasi",
+    "menyebut data klien"
+   ],
+   "a": 0
+  },
+  {
+   "program": "crisis",
+   "subj": "soft",
+   "f": "Kerahasiaan klien tetap berlaku saat krisis: konsultan tidak mengungkap informasi klien tanpa persetujuan atau dasar hukum.",
+   "q": "Saat wartawan menanyakan perkara pajak klien, konsultan sebaiknya…",
+   "o": [
+    "menjaga kerahasiaan dan merujuk ke juru bicara klien",
+    "membuka detail SPT",
+    "berkomentar spekulatif",
+    "membandingkan dengan klien lain"
+   ],
+   "a": 0
+  },
+  {
+   "program": "trusted",
+   "subj": "soft",
+   "f": "Persamaan kepercayaan (Maister, Green & Galford): (kredibilitas + keandalan + keintiman) ÷ orientasi diri.",
+   "q": "Dalam persamaan kepercayaan Maister, faktor pembagi yang menurunkan kepercayaan adalah…",
+   "o": [
+    "orientasi diri",
+    "kredibilitas",
+    "keandalan",
+    "keintiman"
+   ],
+   "a": 0
+  },
+  {
+   "program": "trusted",
+   "subj": "soft",
+   "f": "Mendengarkan aktif: parafrase, pertanyaan terbuka, dan konfirmasi pemahaman sebelum memberi solusi.",
+   "q": "Teknik mengulang dengan kata sendiri untuk memastikan pemahaman klien disebut…",
+   "o": [
+    "parafrase",
+    "interupsi",
+    "asumsi",
+    "closing"
+   ],
+   "a": 0
+  },
+  {
+   "program": "trusted",
+   "subj": "soft",
+   "f": "Rencana akun strategis memetakan pemangku kepentingan, kebutuhan, risiko, dan peluang layanan klien kunci.",
+   "q": "Pemetaan pemangku kepentingan klien kunci adalah bagian dari…",
+   "o": [
+    "rencana akun strategis",
+    "laporan laba rugi",
+    "SPT Masa",
+    "SOP absensi"
+   ],
+   "a": 0
+  },
+  {
+   "program": "trusted",
+   "subj": "soft",
+   "f": "Penasihat tepercaya mengungkap konflik kepentingan dan menolak penugasan yang mengganggu objektivitas.",
+   "q": "Bila penugasan baru berbenturan dengan kepentingan klien lama, penasihat tepercaya sebaiknya…",
+   "o": [
+    "mengungkap konflik dan menolak bila objektivitas terganggu",
+    "diam-diam menerima keduanya",
+    "menaikkan fee",
+    "berbagi informasi antarklien"
+   ],
+   "a": 0
+  },
+  {
+   "program": "trusted",
+   "subj": "soft",
+   "f": "Net Promoter Score (NPS) mengukur kesediaan klien merekomendasikan layanan pada skala 0–10.",
+   "q": "Net Promoter Score (NPS) mengukur…",
+   "o": [
+    "kesediaan klien merekomendasikan layanan",
+    "laba bersih per staf",
+    "jumlah SPT",
+    "nilai ujian staf"
+   ],
+   "a": 0
+  },
+  {
+   "program": "board",
+   "subj": "soft",
+   "f": "Model Tiga Lini (IIA, 2020): manajemen menjalankan peran lini pertama dan kedua; audit internal yang independen menjalankan peran lini ketiga; badan pengatur mengawasi.",
+   "q": "Dalam Model Tiga Lini IIA, peran lini ketiga dijalankan oleh…",
+   "o": [
+    "audit internal",
+    "tim penjualan",
+    "klien",
+    "pemeriksa pajak"
+   ],
+   "a": 0
+  },
+  {
+   "program": "board",
+   "subj": "soft",
+   "f": "UU 40/2007: Dewan Komisaris adalah organ perseroan yang melakukan pengawasan dan memberi nasihat kepada Direksi.",
+   "q": "Menurut UU 40/2007, organ PT yang mengawasi dan memberi nasihat kepada Direksi adalah…",
+   "o": [
+    "Dewan Komisaris",
+    "RUPS",
+    "Sekretaris Perusahaan",
+    "Komite Audit"
+   ],
+   "a": 0
+  },
+  {
+   "program": "board",
+   "subj": "soft",
+   "f": "Business judgment rule (UU 40/2007 Pasal 97 ayat (5)): Direksi tidak bertanggung jawab atas kerugian bila bukan karena kesalahannya, beriktikad baik dan hati-hati, tanpa benturan kepentingan, serta telah mencegah kerugian berlanjut.",
+   "q": "Doktrin yang melindungi Direksi yang beriktikad baik, hati-hati, dan tanpa benturan kepentingan disebut…",
+   "o": [
+    "business judgment rule",
+    "piercing the corporate veil",
+    "ultra vires",
+    "strict liability"
+   ],
+   "a": 0
+  },
+  {
+   "program": "board",
+   "subj": "soft",
+   "f": "Tax control framework adalah kerangka pengendalian internal untuk mengelola risiko pajak sesuai selera risiko yang ditetapkan dewan.",
+   "q": "Kerangka pengendalian internal khusus risiko pajak disebut…",
+   "o": [
+    "tax control framework",
+    "tax amnesty",
+    "tax holiday",
+    "tax ratio"
+   ],
+   "a": 0
+  },
+  {
+   "program": "board",
+   "subj": "soft",
+   "f": "Memo untuk dewan sebaiknya diawali keputusan yang diminta dan rekomendasi, lalu opsi dan risikonya.",
+   "q": "Memo untuk dewan sebaiknya memuat lebih dahulu…",
+   "o": [
+    "keputusan yang diminta dan rekomendasi",
+    "seluruh lampiran",
+    "notulen rapat lama",
+    "biodata penyusun"
+   ],
+   "a": 0
+  },
+  {
+   "program": "global",
+   "subj": "soft",
+   "f": "Dimensi budaya Hofstede antara lain jarak kekuasaan, individualisme–kolektivisme, dan penghindaran ketidakpastian.",
+   "q": "Dimensi budaya Hofstede tentang penerimaan ketimpangan kekuasaan disebut…",
+   "o": [
+    "jarak kekuasaan",
+    "indulgensi",
+    "maskulinitas",
+    "orientasi jangka pendek"
+   ],
+   "a": 0
+  },
+  {
+   "program": "global",
+   "subj": "soft",
+   "f": "Budaya konteks tinggi (Edward T. Hall) mengandalkan makna implisit dan hubungan; budaya konteks rendah mengandalkan pesan eksplisit.",
+   "q": "Budaya yang banyak mengandalkan makna implisit dan hubungan disebut budaya…",
+   "o": [
+    "konteks tinggi",
+    "konteks rendah",
+    "monokronik",
+    "egaliter"
+   ],
+   "a": 0
+  },
+  {
+   "program": "global",
+   "subj": "soft",
+   "f": "Budaya monokronik memandang waktu linear (satu hal sekali); budaya polikronik mengerjakan banyak hal sekaligus dan lebih fleksibel.",
+   "q": "Budaya yang memandang waktu fleksibel dan mengerjakan banyak hal sekaligus disebut…",
+   "o": [
+    "polikronik",
+    "monokronik",
+    "asertif",
+    "individualis"
+   ],
+   "a": 0
+  },
+  {
+   "program": "global",
+   "subj": "soft",
+   "f": "Tim virtual lintas zona waktu butuh norma komunikasi: jam kerja yang tumpang tindih, kanal, dan waktu tanggap yang disepakati.",
+   "q": "Kunci efektivitas tim virtual lintas negara adalah…",
+   "o": [
+    "norma komunikasi yang disepakati",
+    "rapat tengah malam setiap hari",
+    "satu bahasa daerah",
+    "tanpa dokumentasi"
+   ],
+   "a": 0
+  },
+  {
+   "program": "global",
+   "subj": "soft",
+   "f": "Dalam negosiasi lintas budaya, pahami gaya pengambilan keputusan pihak lain (konsensus atau dari atas ke bawah).",
+   "q": "Hal penting yang perlu dipahami dalam negosiasi lintas budaya adalah…",
+   "o": [
+    "gaya pengambilan keputusan pihak lain",
+    "warna logo perusahaan",
+    "merek ponsel lawan",
+    "urutan abjad nama"
+   ],
+   "a": 0
+  },
+  {
+   "program": "thought",
+   "subj": "soft",
+   "f": "Siklus kebijakan publik umumnya: penetapan agenda, formulasi, adopsi, implementasi, dan evaluasi.",
+   "q": "Tahap siklus kebijakan setelah formulasi dan adopsi adalah…",
+   "o": [
+    "implementasi",
+    "penetapan agenda",
+    "privatisasi",
+    "tidak ada tahap lagi"
+   ],
+   "a": 0
+  },
+  {
+   "program": "thought",
+   "subj": "soft",
+   "f": "Kebijakan berbasis bukti memakai data dan evaluasi dampak untuk merumuskan rekomendasi.",
+   "q": "Rekomendasi kebijakan yang kuat didasarkan pada…",
+   "o": [
+    "data dan evaluasi dampak",
+    "opini yang viral",
+    "jumlah pengikut",
+    "intuisi semata"
+   ],
+   "a": 0
+  },
+  {
+   "program": "thought",
+   "subj": "soft",
+   "f": "Regulatory Impact Assessment (RIA) menilai manfaat dan biaya berbagai opsi regulasi sebelum ditetapkan.",
+   "q": "Analisis manfaat-biaya opsi regulasi sebelum ditetapkan disebut…",
+   "o": [
+    "Regulatory Impact Assessment (RIA)",
+    "pemeriksaan pajak",
+    "SWOT pribadi",
+    "due diligence klien"
+   ],
+   "a": 0
+  },
+  {
+   "program": "thought",
+   "subj": "soft",
+   "f": "UU 13/2022 menegaskan partisipasi masyarakat yang bermakna dalam pembentukan peraturan: hak untuk didengarkan pendapatnya, dipertimbangkan pendapatnya, dan mendapatkan penjelasan atau jawaban.",
+   "q": "Partisipasi bermakna dalam pembentukan peraturan (UU 13/2022) mencakup hak untuk…",
+   "o": [
+    "didengar, dipertimbangkan, dan mendapat penjelasan",
+    "memveto undang-undang",
+    "menetapkan tarif pajak",
+    "mengangkat menteri"
+   ],
+   "a": 0
+  },
+  {
+   "program": "thought",
+   "subj": "soft",
+   "f": "Kredibilitas thought leader dibangun dari gagasan orisinal yang konsisten, dipublikasikan, dan berbasis bukti.",
+   "q": "Kredibilitas seorang thought leader terutama berasal dari…",
+   "o": [
+    "gagasan orisinal yang konsisten dan berbasis bukti",
+    "jumlah iklan berbayar",
+    "gelar semata",
+    "sensasi"
+   ],
+   "a": 0
+  }
+ ]
+}

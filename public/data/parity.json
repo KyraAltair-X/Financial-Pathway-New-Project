@@ -1,0 +1,221 @@
+{
+ "version": "6.0.0",
+ "note": "Jumlah minimum isi game. Build AI Studio wajib >= angka ini (cek: buka game dengan ?parity). Jangan menurunkan angka; menaikkan boleh.",
+ "items": [
+  {
+   "k": "FACTS",
+   "label": "Fakta soal",
+   "min": 2923
+  },
+  {
+   "k": "TEMPLATES",
+   "label": "Template kasus (generator)",
+   "min": 317
+  },
+  {
+   "k": "CASES",
+   "label": "Kasus tetap",
+   "min": 83
+  },
+  {
+   "k": "ICS",
+   "label": "Karakter Penting",
+   "min": 24
+  },
+  {
+   "k": "SPECIALS",
+   "label": "Karakter spesial (rekrut & Bintang Firma)",
+   "min": 90
+  },
+  {
+   "k": "NPC",
+   "label": "NPC bernama",
+   "min": 159
+  },
+  {
+   "k": "QUESTS",
+   "label": "Quest",
+   "min": 38
+  },
+  {
+   "k": "EVENTS",
+   "label": "Event acak",
+   "min": 12
+  },
+  {
+   "k": "ITEMS",
+   "label": "Item (equipment & konsumsi)",
+   "min": 280
+  },
+  {
+   "k": "SLOTS",
+   "label": "Slot equipment",
+   "min": 13
+  },
+  {
+   "k": "RAR_ORDER",
+   "label": "Tingkat rarity",
+   "min": 7
+  },
+  {
+   "k": "TROPHIES",
+   "label": "Trofi",
+   "min": 114
+  },
+  {
+   "k": "PROGRAMS",
+   "label": "Program pendidikan/sertifikasi",
+   "min": 58
+  },
+  {
+   "k": "CERT_PROGS",
+   "label": "Sertifikasi dengan kursus persiapan",
+   "min": 20
+  },
+  {
+   "k": "CERT_NAME",
+   "label": "Nama sertifikat/izin/gelar",
+   "min": 71
+  },
+  {
+   "k": "EXAMS",
+   "label": "Ujian kompetensi",
+   "min": 11
+  },
+  {
+   "k": "SYLLABUS",
+   "label": "Silabus per program",
+   "min": 56
+  },
+  {
+   "k": "SUBJ",
+   "label": "Mata uji",
+   "min": 39
+  },
+  {
+   "k": "SKILLS",
+   "label": "Keahlian battle",
+   "min": 29
+  },
+  {
+   "k": "DISPUTES",
+   "label": "Arketipe sengketa",
+   "min": 57
+  },
+  {
+   "k": "LIB",
+   "label": "Aturan di Kitab Aturan",
+   "min": 71
+  },
+  {
+   "k": "REGS",
+   "label": "Regulasi terdaftar",
+   "min": 117
+  },
+  {
+   "k": "JOBS",
+   "label": "Pekerjaan",
+   "min": 22
+  },
+  {
+   "k": "RANKS",
+   "label": "Jenjang karier",
+   "min": 10
+  },
+  {
+   "k": "HOMES",
+   "label": "Hunian",
+   "min": 8
+  },
+  {
+   "k": "VEH",
+   "label": "Kendaraan",
+   "min": 11
+  },
+  {
+   "k": "OWN_OFF",
+   "label": "Kantor milik sendiri",
+   "min": 7
+  },
+  {
+   "k": "BIZ_T",
+   "label": "Jenis badan usaha",
+   "min": 5
+  },
+  {
+   "k": "SOFT50",
+   "label": "Pelatihan soft skill",
+   "min": 9
+  },
+  {
+   "k": "CHAINS",
+   "label": "Rantai quest Karakter Penting",
+   "min": 40
+  },
+  {
+   "k": "TRACKS",
+   "label": "Lagu latar",
+   "min": 9
+  },
+  {
+   "k": "STAT8",
+   "label": "Stat pemain",
+   "min": 8
+  },
+  {
+   "k": "TRAITS",
+   "label": "Trait",
+   "min": 15
+  },
+  {
+   "k": "LOC_BG",
+   "label": "Lokasi bergambar",
+   "min": 12
+  },
+  {
+   "k": "SIDE",
+   "label": "Kerja sampingan",
+   "min": 5
+  },
+  {
+   "k": "NEWS",
+   "label": "Berita pasar",
+   "min": 8
+  },
+  {
+   "k": "TPL",
+   "label": "Formulir SPT/latihan isian",
+   "min": 18
+  },
+  {
+   "k": "ORG50",
+   "label": "Penyelenggara terverifikasi",
+   "min": 59
+  },
+  {
+   "k": "SIMS_ITEMS",
+   "label": "Simulasi di menu Simulasi",
+   "min": 27
+  },
+  {
+   "k": "CAMPUS_ALL",
+   "label": "Kampus (semua jenjang)",
+   "min": 41
+  },
+  {
+   "k": "UU60_PASAL",
+   "label": "Pasal UU KUP/PPh/PPN di pembaca teks",
+   "min": 174
+  },
+  {
+   "k": "ITEMS_EQUIP",
+   "label": "Equipment",
+   "min": 169
+  },
+  {
+   "k": "MYTHIC_SLOTS",
+   "label": "Slot yang punya item Mythic",
+   "min": 13
+  }
+ ]
+}

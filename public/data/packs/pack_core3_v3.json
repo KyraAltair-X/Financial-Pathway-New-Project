@@ -1,0 +1,6890 @@
+{
+ "manifest": {
+  "packId": "core3",
+  "version": "3.0.1",
+  "title": "TaxPro Story v3 — Konten inti: dunia, karakter, dan aturan terbaru",
+  "author": "TaxPro Story",
+  "createdAt": "2026-11-22",
+  "minEngineVersion": "3.0.0",
+  "language": "id",
+  "sources": [
+   "UU KUP, UU PPh, UU PPN dalam satu naskah berdasarkan UU 6/2023",
+   "PMK 81/2024 s.t.d.t.d. PMK 1/2026",
+   "PMK 54/2025",
+   "PMK 1/2026",
+   "PMK 168/2023",
+   "PMK 66/2023",
+   "PMK 141/2015",
+   "PP 49/2022",
+   "PMK 186/2019 s.t.d.d. PMK 234/2022",
+   "PMK 131/2024"
+  ],
+  "notes": "Ketentuan PPh 22 (Pasal 217-225) dan kripto dalam PMK 81/2024 telah dihapus PMK 54/2025, sehingga tidak dipakai sebagai sumber soal."
+ },
+ "regulations": [
+  {
+   "id": "UU-KUP-2023",
+   "title": "UU KUP s.t.d.t.d. UU 6/2023 (naskah satu)",
+   "status": "berlaku"
+  },
+  {
+   "id": "UU-PPH-2023",
+   "title": "UU PPh s.t.d.t.d. UU 6/2023",
+   "status": "berlaku"
+  },
+  {
+   "id": "UU-PPN-2023",
+   "title": "UU PPN s.t.d.t.d. UU 6/2023",
+   "status": "berlaku"
+  },
+  {
+   "id": "PMK-81-2024",
+   "title": "PMK 81/2024 tentang Ketentuan Perpajakan dalam rangka Pelaksanaan Coretax s.t.d.t.d. PMK 1/2026",
+   "status": "berlaku"
+  },
+  {
+   "id": "PMK-54-2025",
+   "title": "PMK 54/2025 Perubahan Ketiga PMK 81/2024 (bulion, impor emas, kripto)",
+   "status": "berlaku",
+   "effectiveFrom": "2025-08-01"
+  },
+  {
+   "id": "PMK-1-2026",
+   "title": "PMK 1/2026 Perubahan Keempat PMK 81/2024 (nilai buku restrukturisasi)",
+   "status": "berlaku"
+  },
+  {
+   "id": "PMK-168-2023",
+   "title": "PMK 168/2023 tentang Petunjuk Pelaksanaan Pemotongan PPh 21/26",
+   "status": "berlaku"
+  },
+  {
+   "id": "PMK-66-2023",
+   "title": "PMK 66/2023 tentang Perlakuan PPh atas Natura dan/atau Kenikmatan",
+   "status": "berlaku"
+  },
+  {
+   "id": "PMK-141-2015",
+   "title": "PMK 141/2015 tentang Jenis Jasa Lain PPh 23",
+   "status": "berlaku"
+  },
+  {
+   "id": "PP-49-2022",
+   "title": "PP 49/2022 tentang PPN Dibebaskan dan PPN/PPnBM Tidak Dipungut",
+   "status": "berlaku"
+  },
+  {
+   "id": "PMK-186-2019",
+   "title": "PMK 186/2019 tentang Klasifikasi Objek dan Penetapan NJOP PBB s.t.d.d. PMK 234/2022",
+   "status": "berlaku"
+  },
+  {
+   "id": "PMK-234-2022",
+   "title": "PMK 234/2022 Perubahan PMK 186/2019 (PBB sektor lainnya)",
+   "status": "berlaku"
+  },
+  {
+   "id": "PMK-131-2024",
+   "title": "PMK 131/2024 tentang Perlakuan PPN atas Impor dan Penyerahan BKP/JKP",
+   "status": "berlaku"
+  }
+ ],
+ "cases": [
+  {
+   "id": "ter-001",
+   "version": 1,
+   "topic": "pph_potput",
+   "ukpLevel": "A",
+   "tier": 2,
+   "difficulty": 2,
+   "type": "mcq",
+   "client": {
+    "name": "PT Sumber Rejeki",
+    "kind": "Badan",
+    "sector": "Manufaktur"
+   },
+   "scenario": "Bagian HR memproses gaji Juli Tuan H, pegawai tetap berstatus K/2 dengan bruto sebulan Rp6.800.000.",
+   "question": "TER kategori apa yang dipakai untuk Masa Juli?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Kategori A",
+     "quality": "wrong",
+     "feedback": "Kategori A untuk TK/0, TK/1, dan K/0."
+    },
+    {
+     "id": "b",
+     "text": "Kategori B",
+     "quality": "best",
+     "feedback": "K/2 termasuk kategori B."
+    },
+    {
+     "id": "c",
+     "text": "Kategori C",
+     "quality": "wrong",
+     "feedback": "Kategori C khusus K/3."
+    },
+    {
+     "id": "d",
+     "text": "Tarif Pasal 17 setahun",
+     "quality": "wrong",
+     "feedback": "Pasal 17 setahun dipakai di Masa Pajak terakhir."
+    }
+   ],
+   "correct": "b",
+   "explanation": "PMK 168/2023 memakai TER bulanan untuk masa selain masa terakhir. Status K/1 dan K/2 (juga TK/2, TK/3) masuk kategori B, sesuai contoh Tuan H di lampiran PMK 168/2023.",
+   "legalBasis": [
+    "PMK 168/2023 Pasal 13 & 15",
+    "PP 58/2023"
+   ],
+   "regs": [
+    "PMK-168-2023"
+   ],
+   "tags": [
+    "TER",
+    "kategori"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "ter-002",
+   "version": 1,
+   "topic": "pph_potput",
+   "ukpLevel": "A",
+   "tier": 2,
+   "difficulty": 2,
+   "type": "calc",
+   "client": {
+    "name": "PT Arloji Presisi",
+    "kind": "Badan",
+    "sector": "Manufaktur"
+   },
+   "scenario": "Tuan K bekerja harian merakit jam tangan selama 20 hari dengan upah Rp500.000 per hari, dibayar harian.",
+   "question": "Berapa total PPh 21 yang dipotong untuk 20 hari kerja itu?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp50.000",
+     "quality": "best",
+     "feedback": "0,5% × Rp500.000 = Rp2.500/hari × 20 hari."
+    },
+    {
+     "id": "b",
+     "text": "Rp0",
+     "quality": "wrong",
+     "feedback": "TER harian 0% hanya sampai Rp450.000 sehari."
+    },
+    {
+     "id": "c",
+     "text": "Rp100.000",
+     "quality": "wrong",
+     "feedback": "Tarif harian 0,5%, bukan 1%."
+    },
+    {
+     "id": "d",
+     "text": "Rp250.000",
+     "quality": "wrong",
+     "feedback": "Ini 5% × Rp5 juta (tarif Pasal 17), tidak tepat."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Bruto sehari Rp500.000 berada di atas Rp450.000 s.d. Rp2,5 juta sehingga dikenai TER harian 0,5% = Rp2.500 per hari. Selama 20 hari = Rp50.000, dengan 20 bukti potong harian.",
+   "legalBasis": [
+    "PMK 168/2023 Pasal 16 ayat (2) huruf a",
+    "Lampiran IV.1.1"
+   ],
+   "regs": [
+    "PMK-168-2023"
+   ],
+   "tags": [
+    "TER harian"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "ter-003",
+   "version": 1,
+   "topic": "pph_potput",
+   "ukpLevel": "A",
+   "tier": 2,
+   "difficulty": 3,
+   "type": "calc",
+   "client": {
+    "name": "PT Bingkai Indah",
+    "kind": "Badan",
+    "sector": "Kerajinan"
+   },
+   "scenario": "Tuan L mengerjakan borongan perakitan bingkai foto selama 10 hari dan menerima Rp4.500.000 sekaligus.",
+   "question": "Berapa PPh 21 yang dipotong?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp0",
+     "quality": "best",
+     "feedback": "Rata-rata Rp450.000 sehari → TER harian 0%."
+    },
+    {
+     "id": "b",
+     "text": "Rp22.500",
+     "quality": "wrong",
+     "feedback": "Ini 0,5% × Rp4,5 juta; padahal rata-rata harian masih ≤ Rp450.000."
+    },
+    {
+     "id": "c",
+     "text": "Rp225.000",
+     "quality": "wrong",
+     "feedback": "Ini 5% × Rp4,5 juta."
+    },
+    {
+     "id": "d",
+     "text": "Rp112.500",
+     "quality": "wrong",
+     "feedback": "Ini 5% × 50%; aturan 50% hanya bila harian > Rp2,5 juta."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Rata-rata bruto sehari = Rp4.500.000 ÷ 10 = Rp450.000, dikenai TER harian 0%. Pemberi kerja tetap wajib membuat bukti potong.",
+   "legalBasis": [
+    "PMK 168/2023 Pasal 12 ayat (2) huruf a angka 2",
+    "Lampiran IV.1.2"
+   ],
+   "regs": [
+    "PMK-168-2023"
+   ],
+   "tags": [
+    "borongan"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "ter-004",
+   "version": 1,
+   "topic": "pph_potput",
+   "ukpLevel": "B",
+   "tier": 3,
+   "difficulty": 3,
+   "type": "calc",
+   "client": {
+    "name": "PT Andal Material",
+    "kind": "Badan",
+    "sector": "Konstruksi"
+   },
+   "scenario": "Tuan Z menerima Rp15.000.000 untuk pengecekan material selama 5 hari (pegawai tidak tetap, tidak dibayar bulanan).",
+   "question": "Berapa total PPh 21 atas pekerjaan itu?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp375.000",
+     "quality": "best",
+     "feedback": "Rp3 juta/hari > Rp2,5 juta → 5% × 50% × Rp3 juta = Rp75.000/hari × 5."
+    },
+    {
+     "id": "b",
+     "text": "Rp75.000",
+     "quality": "wrong",
+     "feedback": "Ini PPh per hari, bukan total 5 hari."
+    },
+    {
+     "id": "c",
+     "text": "Rp750.000",
+     "quality": "wrong",
+     "feedback": "DPP hanya 50% dari bruto."
+    },
+    {
+     "id": "d",
+     "text": "Rp75.000.000",
+     "quality": "wrong",
+     "feedback": "Salah hitung desimal."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Rata-rata sehari Rp3 juta melebihi Rp2,5 juta, sehingga DPP = 50% × bruto dan tarif Pasal 17: 5% × 50% × Rp3.000.000 = Rp75.000 per hari; 5 hari = Rp375.000.",
+   "legalBasis": [
+    "PMK 168/2023 Pasal 12 ayat (2) huruf b",
+    "Lampiran IV.1.4"
+   ],
+   "regs": [
+    "PMK-168-2023"
+   ],
+   "tags": [
+    "TER harian"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "ter-005",
+   "version": 1,
+   "topic": "pph_potput",
+   "ukpLevel": "B",
+   "tier": 3,
+   "difficulty": 3,
+   "type": "calc",
+   "client": {
+    "name": "PT Fikri Cipta",
+    "kind": "Badan",
+    "sector": "Media"
+   },
+   "scenario": "Tuan U, advokat, menerima imbalan Rp400.000.000 dari PT Fikri Cipta atas penyelesaian sengketa hak cipta.",
+   "question": "Berapa PPh 21 yang dipotong PT Fikri Cipta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp24.000.000",
+     "quality": "best",
+     "feedback": "DPP 50% = Rp200 juta: 5% × 60 juta + 15% × 140 juta."
+    },
+    {
+     "id": "b",
+     "text": "Rp20.000.000",
+     "quality": "wrong",
+     "feedback": "Ini 5% × Rp400 juta, tanpa DPP 50% dan lapisan tarif."
+    },
+    {
+     "id": "c",
+     "text": "Rp48.000.000",
+     "quality": "wrong",
+     "feedback": "Lapisan dihitung dari bruto penuh."
+    },
+    {
+     "id": "d",
+     "text": "Rp8.000.000",
+     "quality": "wrong",
+     "feedback": "Ini PPh 23 2%; advokat orang pribadi dipotong PPh 21."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Bukan pegawai dipotong tarif Pasal 17 × 50% bruto: DPP Rp200.000.000 → 5% × Rp60 juta (Rp3 juta) + 15% × Rp140 juta (Rp21 juta) = Rp24 juta.",
+   "legalBasis": [
+    "PMK 168/2023 Pasal 12 ayat (3) & Pasal 16 ayat (3)",
+    "Lampiran V.1"
+   ],
+   "regs": [
+    "PMK-168-2023"
+   ],
+   "tags": [
+    "bukan pegawai"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "ter-006",
+   "version": 1,
+   "topic": "pph_potput",
+   "ukpLevel": "B",
+   "tier": 3,
+   "difficulty": 3,
+   "type": "calc",
+   "client": {
+    "name": "RS Bunda Sehat",
+    "kind": "Badan",
+    "sector": "Kesehatan"
+   },
+   "scenario": "Pada Januari pasien membayar jasa dokter anak Tuan R sebesar Rp45.000.000. Rumah sakit menahan 20% sebagai bagian RS dan membayar 80% ke Tuan R.",
+   "question": "Berapa PPh 21 Januari atas Tuan R?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp1.125.000",
+     "quality": "best",
+     "feedback": "5% × 50% × Rp45 juta."
+    },
+    {
+     "id": "b",
+     "text": "Rp900.000",
+     "quality": "wrong",
+     "feedback": "Bruto memakai jasa yang dibayar pasien, bukan bagian 80%."
+    },
+    {
+     "id": "c",
+     "text": "Rp2.250.000",
+     "quality": "wrong",
+     "feedback": "DPP hanya 50% dari bruto."
+    },
+    {
+     "id": "d",
+     "text": "Rp1.800.000",
+     "quality": "wrong",
+     "feedback": "Bukan 5% × Rp36 juta."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Lampiran PMK 168/2023 memakai jasa dokter yang dibayar pasien sebagai bruto: DPP = 50% × Rp45.000.000 = Rp22.500.000; × 5% = Rp1.125.000.",
+   "legalBasis": [
+    "PMK 168/2023 Lampiran V.2"
+   ],
+   "regs": [
+    "PMK-168-2023"
+   ],
+   "tags": [
+    "dokter"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "ter-007",
+   "version": 1,
+   "topic": "pph_potput",
+   "ukpLevel": "A",
+   "tier": 1,
+   "difficulty": 1,
+   "type": "calc",
+   "client": {
+    "name": "PT Lancar Jaya",
+    "kind": "Badan",
+    "sector": "Distribusi"
+   },
+   "scenario": "Gaji bruto Bu Indah Rp15.000.000 sebulan. HR menghitung pengurang untuk PPh 21 setahun.",
+   "question": "Berapa biaya jabatan sebulan yang boleh dikurangkan?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp500.000",
+     "quality": "best",
+     "feedback": "5% × Rp15 juta = Rp750 ribu, dibatasi Rp500 ribu."
+    },
+    {
+     "id": "b",
+     "text": "Rp750.000",
+     "quality": "wrong",
+     "feedback": "Melebihi batas Rp500 ribu sebulan."
+    },
+    {
+     "id": "c",
+     "text": "Rp200.000",
+     "quality": "wrong",
+     "feedback": "Ini batas biaya pensiun."
+    },
+    {
+     "id": "d",
+     "text": "Rp6.000.000",
+     "quality": "wrong",
+     "feedback": "Ini batas setahun."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Biaya jabatan 5% dari bruto dengan batas Rp500.000 sebulan atau Rp6.000.000 setahun.",
+   "legalBasis": [
+    "PMK 168/2023 Pasal 10 ayat (2)"
+   ],
+   "regs": [
+    "PMK-168-2023"
+   ],
+   "tags": [
+    "biaya jabatan"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "ter-008",
+   "version": 1,
+   "topic": "pph_potput",
+   "ukpLevel": "C",
+   "tier": 5,
+   "difficulty": 3,
+   "type": "mcq",
+   "client": {
+    "name": "Mr. Tanaka",
+    "kind": "Orang pribadi",
+    "sector": "Ekspatriat"
+   },
+   "scenario": "Mr. Tanaka datang Maret dan sejak Juli memenuhi syarat sebagai WP dalam negeri. Untuk Maret–Juni, PPh 26 atas gajinya sudah dipotong 20%.",
+   "question": "Bagaimana perlakuan PPh 26 yang sudah dipotong tersebut?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tidak final dan dapat dikreditkan di SPT Tahunan",
+     "quality": "best",
+     "feedback": "Status berubah menjadi WPDN."
+    },
+    {
+     "id": "b",
+     "text": "Tetap final, tidak bisa dikreditkan",
+     "quality": "wrong",
+     "feedback": "Final hanya selama statusnya WPLN."
+    },
+    {
+     "id": "c",
+     "text": "Dikembalikan otomatis oleh DJP",
+     "quality": "wrong",
+     "feedback": "Tidak ada mekanisme otomatis."
+    },
+    {
+     "id": "d",
+     "text": "Dianggap angsuran PPh 25",
+     "quality": "wrong",
+     "feedback": "Bukan PPh 25."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Bila WP orang pribadi luar negeri berubah menjadi WP dalam negeri, PPh 26 yang sudah dipotong tidak bersifat final dan dapat dikreditkan dalam SPT Tahunan untuk tahun atau bagian tahun pajak yang bersangkutan.",
+   "legalBasis": [
+    "PMK 168/2023 Pasal 14 ayat (3)"
+   ],
+   "regs": [
+    "PMK-168-2023"
+   ],
+   "tags": [
+    "PPh 26",
+    "ekspatriat"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "nat-001",
+   "version": 1,
+   "topic": "pph_badan",
+   "ukpLevel": "B",
+   "tier": 2,
+   "difficulty": 2,
+   "type": "calc",
+   "client": {
+    "name": "PT Niaga Prima",
+    "kind": "Badan",
+    "sector": "Distribusi"
+   },
+   "scenario": "Tim pemasaran PT Niaga Prima tidak bisa makan di kantin kantor, jadi tiap orang diberi kupon makan Rp2.300.000 sebulan.",
+   "question": "Berapa bagian kupon yang menjadi objek PPh tiap pegawai per bulan?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp300.000",
+     "quality": "best",
+     "feedback": "Batas pengecualian Rp2 juta sebulan."
+    },
+    {
+     "id": "b",
+     "text": "Rp0",
+     "quality": "wrong",
+     "feedback": "Pengecualian dibatasi Rp2 juta."
+    },
+    {
+     "id": "c",
+     "text": "Rp2.300.000",
+     "quality": "wrong",
+     "feedback": "Rp2 juta pertama dikecualikan."
+    },
+    {
+     "id": "d",
+     "text": "Rp1.300.000",
+     "quality": "wrong",
+     "feedback": "Batas bukan Rp1 juta."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Kupon makan bagi pegawai pemasaran, transportasi, dan dinas luar dikecualikan s.d. Rp2.000.000 per pegawai per bulan. Selisih Rp300.000 merupakan objek PPh.",
+   "legalBasis": [
+    "PMK 66/2023 Pasal 5 ayat (4)-(5)"
+   ],
+   "regs": [
+    "PMK-66-2023"
+   ],
+   "tags": [
+    "natura",
+    "kupon"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "nat-002",
+   "version": 1,
+   "topic": "pph_badan",
+   "ukpLevel": "B",
+   "tier": 2,
+   "difficulty": 2,
+   "type": "calc",
+   "client": {
+    "name": "PT Bina Cipta",
+    "kind": "Badan",
+    "sector": "Jasa"
+   },
+   "scenario": "Sepanjang tahun, PT Bina Cipta memberi Tuan BZ bingkisan apresiasi kinerja (bukan hari raya) senilai total Rp5.000.000.",
+   "question": "Berapa nilai bingkisan yang menjadi objek PPh Tuan BZ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp2.000.000",
+     "quality": "best",
+     "feedback": "Rp5 juta − batas Rp3 juta setahun."
+    },
+    {
+     "id": "b",
+     "text": "Rp5.000.000",
+     "quality": "wrong",
+     "feedback": "Rp3 juta pertama dikecualikan."
+    },
+    {
+     "id": "c",
+     "text": "Rp0",
+     "quality": "wrong",
+     "feedback": "Melebihi batas Rp3 juta."
+    },
+    {
+     "id": "d",
+     "text": "Rp3.000.000",
+     "quality": "wrong",
+     "feedback": "Itu batas pengecualian, bukan objeknya."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Bingkisan selain hari raya keagamaan dikecualikan bila total ≤ Rp3.000.000 per pegawai per tahun. Kelebihan Rp2.000.000 menjadi objek PPh.",
+   "legalBasis": [
+    "Lampiran PMK 66/2023 angka 2"
+   ],
+   "regs": [
+    "PMK-66-2023"
+   ],
+   "tags": [
+    "natura",
+    "bingkisan"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "nat-003",
+   "version": 1,
+   "topic": "pph_badan",
+   "ukpLevel": "B",
+   "tier": 2,
+   "difficulty": 1,
+   "type": "mcq",
+   "client": {
+    "name": "PT Data Kilat",
+    "kind": "Badan",
+    "sector": "Teknologi"
+   },
+   "scenario": "Semua pegawai PT Data Kilat menerima laptop kerja dan paket internet bulanan untuk menunjang pekerjaan.",
+   "question": "Bagaimana perlakuan PPh bagi pegawai?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dikecualikan dari objek PPh",
+     "quality": "best",
+     "feedback": "Peralatan dan fasilitas kerja penunjang pekerjaan."
+    },
+    {
+     "id": "b",
+     "text": "Objek PPh penuh sebesar nilai laptop",
+     "quality": "wrong",
+     "feedback": "Masuk daftar natura dengan jenis tertentu yang dikecualikan."
+    },
+    {
+     "id": "c",
+     "text": "Objek PPh di atas Rp3 juta",
+     "quality": "wrong",
+     "feedback": "Batas Rp3 juta untuk bingkisan non-hari raya."
+    },
+    {
+     "id": "d",
+     "text": "Dipotong PPh 23",
+     "quality": "wrong",
+     "feedback": "PPh 23 tidak relevan."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Komputer, laptop, ponsel, pulsa, dan internet yang menunjang pekerjaan termasuk natura dengan jenis/batasan tertentu yang dikecualikan.",
+   "legalBasis": [
+    "Lampiran PMK 66/2023 angka 3"
+   ],
+   "regs": [
+    "PMK-66-2023"
+   ],
+   "tags": [
+    "natura"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "nat-004",
+   "version": 1,
+   "topic": "pph_badan",
+   "ukpLevel": "B",
+   "tier": 3,
+   "difficulty": 2,
+   "type": "mcq",
+   "client": {
+    "name": "PT Mega Resort",
+    "kind": "Badan",
+    "sector": "Properti"
+   },
+   "scenario": "Direktur keuangan PT Mega Resort mendapat keanggotaan klub golf yang dibayar perusahaan.",
+   "question": "Bagaimana perlakuan PPh atas fasilitas golf itu bagi direktur?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Objek PPh (golf tidak termasuk pengecualian)",
+     "quality": "best",
+     "feedback": "Golf dikeluarkan dari pengecualian fasilitas olahraga."
+    },
+    {
+     "id": "b",
+     "text": "Dikecualikan s.d. Rp1,5 juta setahun",
+     "quality": "wrong",
+     "feedback": "Batas Rp1,5 juta hanya untuk olahraga selain golf dan sejenisnya."
+    },
+    {
+     "id": "c",
+     "text": "Dikecualikan penuh",
+     "quality": "wrong",
+     "feedback": "Bukan fasilitas keselamatan kerja."
+    },
+    {
+     "id": "d",
+     "text": "PPh final 10%",
+     "quality": "wrong",
+     "feedback": "Tidak ada PPh final untuk ini."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Fasilitas olahraga dikecualikan s.d. Rp1,5 juta per pegawai per tahun, kecuali golf, pacuan kuda, balap perahu bermotor, terbang layang, dan olahraga otomotif.",
+   "legalBasis": [
+    "Lampiran PMK 66/2023 angka 5"
+   ],
+   "regs": [
+    "PMK-66-2023"
+   ],
+   "tags": [
+    "natura",
+    "golf"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "nat-005",
+   "version": 1,
+   "topic": "pph_badan",
+   "ukpLevel": "B",
+   "tier": 3,
+   "difficulty": 3,
+   "type": "mcq",
+   "client": {
+    "name": "PT Tambang Nusa",
+    "kind": "Badan",
+    "sector": "Pertambangan"
+   },
+   "scenario": "Perusahaan menyediakan mes bersama untuk 200 pekerja tambang, sekaligus apartemen pribadi untuk 5 manajer di kota.",
+   "question": "Mana pernyataan yang tepat?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mes komunal dikecualikan; apartemen individual dikecualikan s.d. Rp2 juta per pegawai per bulan",
+     "quality": "best",
+     "feedback": "Sesuai lampiran PMK 66/2023 angka 6-7."
+    },
+    {
+     "id": "b",
+     "text": "Keduanya dikecualikan penuh",
+     "quality": "wrong",
+     "feedback": "Apartemen individual dibatasi."
+    },
+    {
+     "id": "c",
+     "text": "Keduanya objek PPh penuh",
+     "quality": "wrong",
+     "feedback": "Mes komunal dikecualikan."
+    },
+    {
+     "id": "d",
+     "text": "Mes objek PPh, apartemen dikecualikan",
+     "quality": "wrong",
+     "feedback": "Terbalik."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Tempat tinggal komunal (mes, asrama, barak) dikecualikan tanpa batas nilai. Tempat tinggal individual seperti apartemen atau rumah tapak dikecualikan s.d. Rp2.000.000 per pegawai per bulan.",
+   "legalBasis": [
+    "Lampiran PMK 66/2023 angka 6-7"
+   ],
+   "regs": [
+    "PMK-66-2023"
+   ],
+   "tags": [
+    "natura"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "p23-001",
+   "version": 1,
+   "topic": "pph_potput",
+   "ukpLevel": "A",
+   "tier": 2,
+   "difficulty": 2,
+   "type": "calc",
+   "client": {
+    "name": "PT Tenaga Prima",
+    "kind": "Badan",
+    "sector": "Outsourcing"
+   },
+   "scenario": "PT Tenaga Prima menagih Rp100.000.000 (belum PPN) atas jasa outsourcing. Rp80.000.000 adalah gaji pekerja yang didukung kontrak kerja dan daftar gaji.",
+   "question": "Berapa PPh 23 yang dipotong pengguna jasa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp400.000",
+     "quality": "best",
+     "feedback": "2% × (Rp100 juta − Rp80 juta)."
+    },
+    {
+     "id": "b",
+     "text": "Rp2.000.000",
+     "quality": "wrong",
+     "feedback": "Gaji pekerja yang dibuktikan dikeluarkan dari bruto."
+    },
+    {
+     "id": "c",
+     "text": "Rp1.600.000",
+     "quality": "wrong",
+     "feedback": "Yang dipotong bagian fee, bukan gaji."
+    },
+    {
+     "id": "d",
+     "text": "Rp0",
+     "quality": "wrong",
+     "feedback": "Fee jasa tetap objek PPh 23."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Untuk jasa penyedia tenaga kerja, bruto tidak termasuk gaji tenaga kerja yang dapat dibuktikan dengan kontrak dan daftar gaji. PPh 23 = 2% × Rp20 juta = Rp400.000.",
+   "legalBasis": [
+    "PMK 141/2015 Pasal 1 ayat (1), (3), (4)"
+   ],
+   "regs": [
+    "PMK-141-2015"
+   ],
+   "tags": [
+    "PPh 23",
+    "outsourcing"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "p23-002",
+   "version": 1,
+   "topic": "pph_potput",
+   "ukpLevel": "A",
+   "tier": 1,
+   "difficulty": 1,
+   "type": "calc",
+   "client": {
+    "name": "CV Dapur Nusantara",
+    "kind": "Badan",
+    "sector": "Katering"
+   },
+   "scenario": "CV Dapur Nusantara menagih Rp30.000.000 untuk katering rapat; menurut rinciannya Rp20.000.000 untuk bahan makanan.",
+   "question": "Berapa PPh 23 yang dipotong?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp600.000",
+     "quality": "best",
+     "feedback": "2% × Rp30 juta; bahan makanan tidak dikurangkan."
+    },
+    {
+     "id": "b",
+     "text": "Rp200.000",
+     "quality": "wrong",
+     "feedback": "Pengurangan material tidak berlaku untuk katering."
+    },
+    {
+     "id": "c",
+     "text": "Rp400.000",
+     "quality": "wrong",
+     "feedback": "Bruto katering adalah seluruh pembayaran."
+    },
+    {
+     "id": "d",
+     "text": "Rp1.500.000",
+     "quality": "wrong",
+     "feedback": "Tarif 2%, bukan 5%."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Untuk jasa katering, jumlah bruto adalah seluruh jumlah penghasilan yang dibayarkan, sehingga PPh 23 = 2% × Rp30.000.000.",
+   "legalBasis": [
+    "PMK 141/2015 Pasal 1 ayat (3) huruf a"
+   ],
+   "regs": [
+    "PMK-141-2015"
+   ],
+   "tags": [
+    "PPh 23",
+    "katering"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "p23-003",
+   "version": 1,
+   "topic": "pph_potput",
+   "ukpLevel": "A",
+   "tier": 2,
+   "difficulty": 2,
+   "type": "calc",
+   "client": {
+    "name": "Studio Garis",
+    "kind": "Badan",
+    "sector": "Desain"
+   },
+   "scenario": "Studio Garis membayar Rp10.000.000 kepada desainer lepas (orang pribadi, penduduk) yang memberikan NIK tetapi tidak pernah mengurus kartu NPWP. Staf ingin memotong PPh 23 4%.",
+   "question": "Berapa pajak yang seharusnya dipotong?",
+   "options": [
+    {
+     "id": "a",
+     "text": "PPh 21 Rp250.000",
+     "quality": "best",
+     "feedback": "Jasa OP dipotong PPh 21 bukan pegawai: 5% × 50% × Rp10 juta."
+    },
+    {
+     "id": "b",
+     "text": "PPh 23 Rp400.000",
+     "quality": "wrong",
+     "feedback": "PPh 23 untuk jasa oleh badan, dan tidak ada tarif ganda: NIK penduduk adalah NPWP-nya."
+    },
+    {
+     "id": "c",
+     "text": "PPh 21 Rp300.000",
+     "quality": "wrong",
+     "feedback": "Tidak ada tambahan 20%: PMK 168/2023 tidak mengatur tarif lebih tinggi."
+    },
+    {
+     "id": "d",
+     "text": "PPh 21 Rp500.000",
+     "quality": "wrong",
+     "feedback": "DPP bukan pegawai 50% dari bruto, bukan 100%."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Imbalan jasa kepada orang pribadi dipotong PPh 21 bukan pegawai: tarif Pasal 17 × 50% bruto = 5% × Rp5 juta = Rp250.000. NIK yang diaktivasi adalah NPWP orang pribadi penduduk, dan PMK 168/2023 tidak mengatur tarif lebih tinggi, jadi cukup cantumkan NIK di bukti potong.",
+   "legalBasis": [
+    "PMK 168/2023 Pasal 12 ayat (3)",
+    "PMK 81/2024 Pasal 16 ayat (2)"
+   ],
+   "regs": [
+    "PMK-168-2023",
+    "PMK-81-2024"
+   ],
+   "tags": [
+    "PPh 21",
+    "NIK sebagai NPWP"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "ppn-101",
+   "version": 1,
+   "topic": "ppn",
+   "ukpLevel": "A",
+   "tier": 2,
+   "difficulty": 2,
+   "type": "mcq",
+   "client": {
+    "name": "Klinik Sehat Sentosa",
+    "kind": "Badan",
+    "sector": "Kesehatan"
+   },
+   "scenario": "Klinik swasta bertanya apakah jasa dokter umum yang mereka berikan harus dipungut PPN.",
+   "question": "Bagaimana perlakuan PPN atas jasa pelayanan kesehatan medis itu?",
+   "options": [
+    {
+     "id": "a",
+     "text": "JKP strategis yang dibebaskan dari PPN",
+     "quality": "best",
+     "feedback": "PP 49/2022 Pasal 10 huruf a."
+    },
+    {
+     "id": "b",
+     "text": "Bukan JKP sehingga di luar UU PPN",
+     "quality": "wrong",
+     "feedback": "Sejak UU HPP, jasa kesehatan bukan lagi dikeluarkan dari JKP, melainkan dibebaskan."
+    },
+    {
+     "id": "c",
+     "text": "Dipungut PPN efektif 11%",
+     "quality": "wrong",
+     "feedback": "Ada fasilitas pembebasan."
+    },
+    {
+     "id": "d",
+     "text": "PPN 0%",
+     "quality": "wrong",
+     "feedback": "0% untuk ekspor."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Jasa pelayanan kesehatan medis termasuk JKP tertentu bersifat strategis yang dibebaskan dari pengenaan PPN menurut PP 49/2022.",
+   "legalBasis": [
+    "PP 49/2022 Pasal 10 & 11"
+   ],
+   "regs": [
+    "PP-49-2022"
+   ],
+   "tags": [
+    "PPN dibebaskan"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "ppn-102",
+   "version": 1,
+   "topic": "ppn",
+   "ukpLevel": "A",
+   "tier": 1,
+   "difficulty": 1,
+   "type": "mcq",
+   "client": {
+    "name": "Bu Ratih",
+    "kind": "Orang pribadi",
+    "sector": "Rumah tangga"
+   },
+   "scenario": "Tagihan listrik rumah Bu Ratih berdaya 7.700 VA.",
+   "question": "Apakah tagihan listrik itu terutang PPN?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ya, rumah tangga di atas 6.600 VA tidak mendapat pembebasan",
+     "quality": "best",
+     "feedback": "PP 49/2022 Pasal 6 ayat (2)."
+    },
+    {
+     "id": "b",
+     "text": "Tidak, listrik selalu dibebaskan",
+     "quality": "wrong",
+     "feedback": "Ada pengecualian di atas 6.600 VA."
+    },
+    {
+     "id": "c",
+     "text": "Tidak, listrik bukan BKP",
+     "quality": "wrong",
+     "feedback": "Listrik adalah BKP yang dibebaskan dengan batasan."
+    },
+    {
+     "id": "d",
+     "text": "Ya, tarif 0%",
+     "quality": "wrong",
+     "feedback": "Bukan tarif 0%."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Listrik dibebaskan PPN kecuali untuk rumah tangga dengan daya di atas 6.600 VA.",
+   "legalBasis": [
+    "PP 49/2022 Pasal 6 ayat (2)"
+   ],
+   "regs": [
+    "PP-49-2022"
+   ],
+   "tags": [
+    "listrik"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "ppn-103",
+   "version": 1,
+   "topic": "ppn",
+   "ukpLevel": "A",
+   "tier": 1,
+   "difficulty": 1,
+   "type": "mcq",
+   "client": {
+    "name": "Depot Air Segar",
+    "kind": "Badan",
+    "sector": "Ritel"
+   },
+   "scenario": "Depot air minum isi ulang mengira penjualannya dibebaskan PPN seperti air bersih PDAM.",
+   "question": "Bagaimana perlakuannya?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tidak termasuk air bersih yang dibebaskan",
+     "quality": "best",
+     "feedback": "PP 49/2022 Pasal 8 ayat (4)."
+    },
+    {
+     "id": "b",
+     "text": "Dibebaskan seperti air bersih",
+     "quality": "wrong",
+     "feedback": "Air minum yang diolah khusus dan dikemas dikecualikan dari pembebasan."
+    },
+    {
+     "id": "c",
+     "text": "Bukan objek PPN",
+     "quality": "wrong",
+     "feedback": "Tetap BKP."
+    },
+    {
+     "id": "d",
+     "text": "Tarif 0%",
+     "quality": "wrong",
+     "feedback": "Tidak ada tarif 0% untuk ini."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Air bersih yang dibebaskan tidak termasuk air yang telah diolah dengan perlakuan khusus dan dikemas, termasuk air minum isi ulang.",
+   "legalBasis": [
+    "PP 49/2022 Pasal 8 ayat (4)"
+   ],
+   "regs": [
+    "PP-49-2022"
+   ],
+   "tags": [
+    "air"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "ppn-104",
+   "version": 1,
+   "topic": "ppn",
+   "ukpLevel": "A",
+   "tier": 2,
+   "difficulty": 2,
+   "type": "calc",
+   "client": {
+    "name": "PT Mobil Mewah",
+    "kind": "Badan",
+    "sector": "Otomotif"
+   },
+   "scenario": "Dealer menyerahkan mobil yang tergolong barang mewah objek PPnBM dengan harga jual Rp100.000.000 (belum termasuk pajak).",
+   "question": "Berapa PPN-nya?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp12.000.000",
+     "quality": "best",
+     "feedback": "Barang mewah: 12% × harga jual."
+    },
+    {
+     "id": "b",
+     "text": "Rp11.000.000",
+     "quality": "wrong",
+     "feedback": "DPP 11/12 untuk barang non-mewah."
+    },
+    {
+     "id": "c",
+     "text": "Rp10.000.000",
+     "quality": "wrong",
+     "feedback": "Tarif 10% sudah tidak berlaku."
+    },
+    {
+     "id": "d",
+     "text": "Rp22.000.000",
+     "quality": "wrong",
+     "feedback": "Itu menggabungkan PPN dengan PPnBM secara keliru."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Sejak 2025, tarif 12% dikenakan penuh atas harga jual barang mewah yang dikenai PPnBM; barang non-mewah memakai DPP nilai lain 11/12.",
+   "legalBasis": [
+    "UU PPN Pasal 7 ayat (1)",
+    "PMK 131/2024"
+   ],
+   "regs": [
+    "PMK-131-2024"
+   ],
+   "tags": [
+    "PPN 12%",
+    "mewah"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "ppn-105",
+   "version": 1,
+   "topic": "ppn",
+   "ukpLevel": "B",
+   "tier": 3,
+   "difficulty": 2,
+   "type": "mcq",
+   "client": {
+    "name": "PT Elektro Prima",
+    "kind": "Badan",
+    "sector": "Elektronik"
+   },
+   "scenario": "Pelanggan mengembalikan 10 TV cacat dan PT Elektro Prima menggantinya dengan 10 TV identik dengan harga yang sama.",
+   "question": "Apakah perlu nota retur dan pengurangan Pajak Keluaran?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tidak; dianggap tidak terjadi pengembalian",
+     "quality": "best",
+     "feedback": "Diganti BKP yang sama jumlah, jenis, dan harga."
+    },
+    {
+     "id": "b",
+     "text": "Ya, nota retur wajib dibuat",
+     "quality": "wrong",
+     "feedback": "Penggantian identik dianggap tidak terjadi retur."
+    },
+    {
+     "id": "c",
+     "text": "Ya, faktur baru wajib dibuat",
+     "quality": "wrong",
+     "feedback": "Tidak ada penyerahan baru."
+    },
+    {
+     "id": "d",
+     "text": "PM pembeli harus dibatalkan",
+     "quality": "wrong",
+     "feedback": "Tidak ada retur."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Pengembalian BKP dianggap tidak terjadi bila BKP yang dikembalikan diganti dengan BKP yang sama dalam jumlah fisik, jenis, maupun harganya.",
+   "legalBasis": [
+    "PMK 81/2024 Pasal 286 ayat (4)"
+   ],
+   "regs": [
+    "PMK-81-2024"
+   ],
+   "tags": [
+    "retur"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "kup-101",
+   "version": 1,
+   "topic": "kup_pp",
+   "ukpLevel": "A",
+   "tier": 0,
+   "difficulty": 1,
+   "type": "mcq",
+   "client": {
+    "name": "PT Rumah Kopi",
+    "kind": "Badan",
+    "sector": "F&B"
+   },
+   "scenario": "PT Rumah Kopi memotong PPh 23 atas jasa desain menu pada Juni.",
+   "question": "Kapan batas setor dan lapornya?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Setor 15 Juli, lapor SPT Masa Unifikasi 20 Juli",
+     "quality": "best",
+     "feedback": "PMK 81/2024 Pasal 94 & 171."
+    },
+    {
+     "id": "b",
+     "text": "Setor 10 Juli, lapor 20 Juli",
+     "quality": "wrong",
+     "feedback": "Batas setor sekarang tanggal 15."
+    },
+    {
+     "id": "c",
+     "text": "Setor dan lapor 31 Juli",
+     "quality": "wrong",
+     "feedback": "Itu batas PPN."
+    },
+    {
+     "id": "d",
+     "text": "Setor 20 Juli, lapor 15 Juli",
+     "quality": "wrong",
+     "feedback": "Terbalik."
+    }
+   ],
+   "correct": "a",
+   "explanation": "PPh potput disetor paling lambat tanggal 15 bulan berikutnya dan SPT Masa PPh Unifikasi dilaporkan paling lama 20 hari setelah Masa Pajak berakhir.",
+   "legalBasis": [
+    "PMK 81/2024 Pasal 94 ayat (2)",
+    "PMK 81/2024 Pasal 171 ayat (1)"
+   ],
+   "regs": [
+    "PMK-81-2024"
+   ],
+   "tags": [
+    "jatuh tempo"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "kup-102",
+   "version": 1,
+   "topic": "kup_pp",
+   "ukpLevel": "A",
+   "tier": 1,
+   "difficulty": 1,
+   "type": "mcq",
+   "client": {
+    "name": "PT Teh Hijau",
+    "kind": "Badan",
+    "sector": "Manufaktur"
+   },
+   "scenario": "PKP PT Teh Hijau menanyakan batas waktu PPN Masa Agustus.",
+   "question": "Kapan PPN Masa Agustus harus disetor dan dilaporkan?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Paling lambat 30 September, disetor sebelum SPT dilaporkan",
+     "quality": "best",
+     "feedback": "Akhir bulan berikutnya."
+    },
+    {
+     "id": "b",
+     "text": "Setor 15 September, lapor 20 September",
+     "quality": "wrong",
+     "feedback": "Itu batas PPh potput."
+    },
+    {
+     "id": "c",
+     "text": "Setor 31 Agustus",
+     "quality": "wrong",
+     "feedback": "Masa belum berakhir."
+    },
+    {
+     "id": "d",
+     "text": "Lapor 30 September, setor 15 Oktober",
+     "quality": "wrong",
+     "feedback": "Setoran harus sebelum SPT disampaikan."
+    }
+   ],
+   "correct": "a",
+   "explanation": "PPN terutang disetor paling lambat akhir bulan berikutnya dan sebelum SPT Masa PPN disampaikan; SPT Masa PPN dilaporkan paling lambat akhir bulan berikutnya.",
+   "legalBasis": [
+    "PMK 81/2024 Pasal 94 ayat (3) huruf e",
+    "Pasal 171 ayat (13)"
+   ],
+   "regs": [
+    "PMK-81-2024"
+   ],
+   "tags": [
+    "PPN",
+    "jatuh tempo"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "kup-103",
+   "version": 1,
+   "topic": "kup_pp",
+   "ukpLevel": "B",
+   "tier": 4,
+   "difficulty": 4,
+   "type": "calc",
+   "client": {
+    "name": "PT Baja Andalan",
+    "kind": "Badan",
+    "sector": "Manufaktur"
+   },
+   "scenario": "Putusan Banding menetapkan pajak terutang Rp500 juta. Sebelum keberatan, PT Baja Andalan sudah membayar Rp100 juta. Banding ditolak.",
+   "question": "Berapa denda Pasal 27 ayat (5d) UU KUP?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp240 juta",
+     "quality": "best",
+     "feedback": "60% × (Rp500 juta − Rp100 juta)."
+    },
+    {
+     "id": "b",
+     "text": "Rp300 juta",
+     "quality": "wrong",
+     "feedback": "Pembayaran sebelum keberatan dikurangkan dulu."
+    },
+    {
+     "id": "c",
+     "text": "Rp120 juta",
+     "quality": "wrong",
+     "feedback": "Denda banding 60%, bukan 30%."
+    },
+    {
+     "id": "d",
+     "text": "Rp375 juta",
+     "quality": "wrong",
+     "feedback": "Bukan kenaikan 75%."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Banding ditolak/dikabulkan sebagian dikenai denda 60% dari jumlah pajak berdasarkan Putusan Banding dikurangi pembayaran sebelum keberatan: 60% × Rp400 juta = Rp240 juta.",
+   "legalBasis": [
+    "UU KUP Pasal 27 ayat (5d)"
+   ],
+   "regs": [
+    "UU-KUP-2023"
+   ],
+   "tags": [
+    "banding",
+    "denda"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "kup-104",
+   "version": 1,
+   "topic": "kup_pp",
+   "ukpLevel": "B",
+   "tier": 4,
+   "difficulty": 4,
+   "type": "calc",
+   "client": {
+    "name": "PT Kayu Jati",
+    "kind": "Badan",
+    "sector": "Furnitur"
+   },
+   "scenario": "Keputusan keberatan menetapkan pajak Rp300 juta; sebelum keberatan PT Kayu Jati sudah membayar Rp50 juta. Keberatan ditolak dan perusahaan memutuskan tidak banding.",
+   "question": "Berapa denda Pasal 25 ayat (9) UU KUP?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp75 juta",
+     "quality": "best",
+     "feedback": "30% × (Rp300 juta − Rp50 juta)."
+    },
+    {
+     "id": "b",
+     "text": "Rp90 juta",
+     "quality": "wrong",
+     "feedback": "Pembayaran sebelum keberatan dikurangkan."
+    },
+    {
+     "id": "c",
+     "text": "Rp150 juta",
+     "quality": "wrong",
+     "feedback": "Denda keberatan 30%, bukan 60%."
+    },
+    {
+     "id": "d",
+     "text": "Rp0",
+     "quality": "wrong",
+     "feedback": "Denda berlaku karena keberatan ditolak dan tidak banding."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Keberatan ditolak/dikabulkan sebagian dikenai denda 30% dari pajak berdasarkan keputusan keberatan dikurangi pembayaran sebelum keberatan: 30% × Rp250 juta = Rp75 juta.",
+   "legalBasis": [
+    "UU KUP Pasal 25 ayat (9)"
+   ],
+   "regs": [
+    "UU-KUP-2023"
+   ],
+   "tags": [
+    "keberatan",
+    "denda"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "kup-105",
+   "version": 1,
+   "topic": "kup_pp",
+   "ukpLevel": "B",
+   "tier": 3,
+   "difficulty": 3,
+   "type": "mcq",
+   "client": {
+    "name": "PT Logistik Cepat",
+    "kind": "Badan",
+    "sector": "Logistik"
+   },
+   "scenario": "Saat pemeriksaan ditemukan PPh 23 Rp40 juta sudah dipotong dari vendor tetapi tidak disetor.",
+   "question": "Sanksi apa yang dikenakan dalam SKPKB?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Kenaikan 75% dari PPh yang tidak disetor",
+     "quality": "best",
+     "feedback": "UU KUP Pasal 13 ayat (3) huruf d."
+    },
+    {
+     "id": "b",
+     "text": "Bunga (acuan + 15%) ÷ 12 per bulan",
+     "quality": "wrong",
+     "feedback": "Bunga untuk PPh kurang bayar/kurang dipotong, bukan yang sudah dipotong tapi tidak disetor."
+    },
+    {
+     "id": "c",
+     "text": "Denda Rp100.000",
+     "quality": "wrong",
+     "feedback": "Itu denda telat SPT."
+    },
+    {
+     "id": "d",
+     "text": "Denda 30%",
+     "quality": "wrong",
+     "feedback": "Itu denda keberatan."
+    }
+   ],
+   "correct": "a",
+   "explanation": "PPh yang dipotong atau dipungut tetapi tidak atau kurang disetor dikenai kenaikan 75% dalam SKPKB.",
+   "legalBasis": [
+    "UU KUP Pasal 13 ayat (3) huruf d"
+   ],
+   "regs": [
+    "UU-KUP-2023"
+   ],
+   "tags": [
+    "sanksi"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "kup-106",
+   "version": 1,
+   "topic": "pph_op",
+   "ukpLevel": "A",
+   "tier": 1,
+   "difficulty": 1,
+   "type": "calc",
+   "client": {
+    "name": "Koh Liong",
+    "kind": "Orang pribadi",
+    "sector": "Toko bangunan"
+   },
+   "scenario": "Koh Liong (WP OP Pengusaha Tertentu) punya satu toko dengan peredaran bruto Oktober Rp40.000.000.",
+   "question": "Berapa angsuran PPh 25 Oktober untuk toko itu?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp300.000",
+     "quality": "best",
+     "feedback": "0,75% × Rp40 juta."
+    },
+    {
+     "id": "b",
+     "text": "Rp200.000",
+     "quality": "wrong",
+     "feedback": "0,5% adalah tarif PPh final UMKM."
+    },
+    {
+     "id": "c",
+     "text": "Rp400.000",
+     "quality": "wrong",
+     "feedback": "Bukan 1%."
+    },
+    {
+     "id": "d",
+     "text": "Rp800.000",
+     "quality": "wrong",
+     "feedback": "Bukan 2%."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Angsuran PPh 25 WP OP Pengusaha Tertentu ditetapkan 0,75% dari peredaran bruto setiap bulan dari masing-masing tempat usaha.",
+   "legalBasis": [
+    "PMK 81/2024 Pasal 234 ayat (1)"
+   ],
+   "regs": [
+    "PMK-81-2024"
+   ],
+   "tags": [
+    "PPh 25"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "kup-107",
+   "version": 1,
+   "topic": "kup_pp",
+   "ukpLevel": "A",
+   "tier": 0,
+   "difficulty": 1,
+   "type": "mcq",
+   "client": {
+    "name": "PT Kapal Biru",
+    "kind": "Badan",
+    "sector": "Pelayaran"
+   },
+   "scenario": "Tahun buku PT Kapal Biru Januari–Desember 2025.",
+   "question": "Kapan batas penyampaian SPT Tahunan PPh Badan 2025?",
+   "options": [
+    {
+     "id": "a",
+     "text": "30 April 2026",
+     "quality": "best",
+     "feedback": "4 bulan setelah akhir tahun pajak."
+    },
+    {
+     "id": "b",
+     "text": "31 Maret 2026",
+     "quality": "wrong",
+     "feedback": "Itu batas OP."
+    },
+    {
+     "id": "c",
+     "text": "31 Mei 2026",
+     "quality": "wrong",
+     "feedback": "Lewat batas."
+    },
+    {
+     "id": "d",
+     "text": "30 Juni 2026",
+     "quality": "wrong",
+     "feedback": "Perpanjangan tidak otomatis."
+    }
+   ],
+   "correct": "a",
+   "explanation": "SPT Tahunan PPh Badan disampaikan paling lama 4 bulan setelah akhir Tahun Pajak.",
+   "legalBasis": [
+    "PMK 81/2024 Pasal 169"
+   ],
+   "regs": [
+    "PMK-81-2024"
+   ],
+   "tags": [
+    "SPT Tahunan"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "pbb-101",
+   "version": 1,
+   "topic": "pbb_p5l",
+   "ukpLevel": "B",
+   "tier": 3,
+   "difficulty": 2,
+   "type": "mcq",
+   "client": {
+    "name": "PT Gas Lepas Pantai",
+    "kind": "Badan",
+    "sector": "Migas"
+   },
+   "scenario": "PT Gas Lepas Pantai memiliki anjungan dan fasilitas di wilayah kerja migas lepas pantai.",
+   "question": "Objek PBB-nya termasuk klasifikasi apa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "PBB sektor pertambangan minyak dan gas bumi",
+     "quality": "best",
+     "feedback": "Berada di kawasan pertambangan migas."
+    },
+    {
+     "id": "b",
+     "text": "PBB-P2 perkotaan",
+     "quality": "wrong",
+     "feedback": "Kawasan migas termasuk P5L."
+    },
+    {
+     "id": "c",
+     "text": "PBB sektor lainnya",
+     "quality": "wrong",
+     "feedback": "Sektor lainnya untuk perairan selain sektor yang sudah disebut."
+    },
+    {
+     "id": "d",
+     "text": "Bukan objek PBB",
+     "quality": "wrong",
+     "feedback": "Bumi dan bangunan di kawasan migas adalah objek PBB."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Objek PBB sektor pertambangan migas meliputi bumi dan/atau bangunan yang berada di kawasan pertambangan minyak dan/atau gas bumi.",
+   "legalBasis": [
+    "PMK 186/2019 Pasal 2 huruf c"
+   ],
+   "regs": [
+    "PMK-186-2019"
+   ],
+   "tags": [
+    "PBB P5L"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "pbb-102",
+   "version": 1,
+   "topic": "pbb_p5l",
+   "ukpLevel": "B",
+   "tier": 3,
+   "difficulty": 2,
+   "type": "mcq",
+   "client": {
+    "name": "PT Sawit Lestari",
+    "kind": "Badan",
+    "sector": "Perkebunan"
+   },
+   "scenario": "Di kebun PT Sawit Lestari ada areal yang dipakai untuk kantor, perumahan karyawan, dan gudang.",
+   "question": "Areal tersebut termasuk kategori bumi perkebunan apa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Areal emplasemen",
+     "quality": "best",
+     "feedback": "Areal untuk bangunan dan fasilitas penunjang."
+    },
+    {
+     "id": "b",
+     "text": "Areal produktif",
+     "quality": "wrong",
+     "feedback": "Areal produktif sudah ditanami."
+    },
+    {
+     "id": "c",
+     "text": "Areal pengaman",
+     "quality": "wrong",
+     "feedback": "Pengaman untuk mendukung dan mengamankan usaha."
+    },
+    {
+     "id": "d",
+     "text": "Areal tidak produktif",
+     "quality": "wrong",
+     "feedback": "Tidak produktif berarti tidak dapat diusahakan."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Areal emplasemen perkebunan adalah areal yang di atasnya dimanfaatkan untuk bangunan serta fasilitas penunjangnya.",
+   "legalBasis": [
+    "PMK 186/2019 Pasal 14 ayat (1) huruf e"
+   ],
+   "regs": [
+    "PMK-186-2019"
+   ],
+   "tags": [
+    "PBB P5L",
+    "perkebunan"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "mrg-101",
+   "version": 1,
+   "topic": "pph_badan",
+   "ukpLevel": "C",
+   "tier": 5,
+   "difficulty": 4,
+   "type": "mcq",
+   "client": {
+    "name": "PT Alfa & PT Beta",
+    "kind": "Badan",
+    "sector": "Manufaktur"
+   },
+   "scenario": "Dua PT dalam negeri akan merger efektif 1 Maret. Mereka ingin harta yang dialihkan tidak menimbulkan keuntungan pengalihan.",
+   "question": "Apa yang harus dilakukan agar bisa memakai nilai buku?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mengajukan permohonan ke DJP paling lama 6 bulan setelah tanggal efektif dan memenuhi business purpose test",
+     "quality": "best",
+     "feedback": "PMK 81/2024 Pasal 392-393 s.t.d.d. PMK 1/2026."
+    },
+    {
+     "id": "b",
+     "text": "Cukup mencantumkan nilai buku di akta merger",
+     "quality": "wrong",
+     "feedback": "Nilai buku butuh persetujuan DJP."
+    },
+    {
+     "id": "c",
+     "text": "Otomatis karena keduanya WP dalam negeri",
+     "quality": "wrong",
+     "feedback": "Prinsip dasarnya nilai pasar."
+    },
+    {
+     "id": "d",
+     "text": "Mengajukan setelah 2 tahun beroperasi",
+     "quality": "wrong",
+     "feedback": "Batasnya 6 bulan."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Pengalihan harta dalam merger memakai nilai pasar, kecuali WP mendapat persetujuan DJP untuk memakai nilai buku. Permohonan diajukan paling lama 6 bulan setelah tanggal efektif, memenuhi business purpose test, dan syarat Surat Keterangan Fiskal.",
+   "legalBasis": [
+    "PMK 81/2024 Pasal 392-393 s.t.d.d. PMK 1/2026"
+   ],
+   "regs": [
+    "PMK-81-2024",
+    "PMK-1-2026"
+   ],
+   "tags": [
+    "merger",
+    "nilai buku"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "mrg-102",
+   "version": 1,
+   "topic": "pph_badan",
+   "ukpLevel": "C",
+   "tier": 6,
+   "difficulty": 5,
+   "type": "mcq",
+   "client": {
+    "name": "PT Sinergi Holding",
+    "kind": "Badan",
+    "sector": "Holding"
+   },
+   "scenario": "PT Sinergi memisahkan satu divisi menjadi PT baru tanpa likuidasi. PT baru akan menerima tambahan modal dari investor asing.",
+   "question": "Agar pemekaran dapat memakai nilai buku, tambahan modal PMA paling sedikit…",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp500 miliar",
+     "quality": "best",
+     "feedback": "PMK 81/2024 Pasal 392 ayat (6) huruf d s.t.d.d. PMK 1/2026."
+    },
+    {
+     "id": "b",
+     "text": "Rp50 miliar",
+     "quality": "wrong",
+     "feedback": "Terlalu kecil."
+    },
+    {
+     "id": "c",
+     "text": "Rp100 miliar",
+     "quality": "wrong",
+     "feedback": "Bukan ambang yang diatur."
+    },
+    {
+     "id": "d",
+     "text": "Tidak ada syarat modal",
+     "quality": "wrong",
+     "feedback": "Pemekaran nilai buku dibatasi pada kondisi tertentu."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Salah satu kondisi pemekaran dengan nilai buku adalah badan usaha hasil pemekaran mendapat tambahan modal dari penanam modal asing paling sedikit Rp500 miliar.",
+   "legalBasis": [
+    "PMK 81/2024 Pasal 392 ayat (6) s.t.d.d. PMK 1/2026"
+   ],
+   "regs": [
+    "PMK-81-2024",
+    "PMK-1-2026"
+   ],
+   "tags": [
+    "pemekaran"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "ins-101",
+   "version": 1,
+   "topic": "pph_badan",
+   "ukpLevel": "C",
+   "tier": 5,
+   "difficulty": 3,
+   "type": "calc",
+   "client": {
+    "name": "PT Garmen Padat",
+    "kind": "Badan",
+    "sector": "Tekstil"
+   },
+   "scenario": "Industri padat karya dengan 500 tenaga kerja Indonesia berinvestasi aktiva tetap Rp100 miliar dan memenuhi syarat fasilitas.",
+   "question": "Berapa pengurangan penghasilan neto setiap tahun?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp10 miliar selama 6 tahun",
+     "quality": "best",
+     "feedback": "60% × Rp100 miliar dibagi 6 tahun."
+    },
+    {
+     "id": "b",
+     "text": "Rp60 miliar sekaligus",
+     "quality": "wrong",
+     "feedback": "Dibebankan 10% per tahun."
+    },
+    {
+     "id": "c",
+     "text": "Rp5 miliar selama 6 tahun",
+     "quality": "wrong",
+     "feedback": "Ini skema tax allowance 5%."
+    },
+    {
+     "id": "d",
+     "text": "Rp30 miliar selama 2 tahun",
+     "quality": "wrong",
+     "feedback": "Tidak sesuai aturan."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Pengurangan neto 60% dari investasi aktiva tetap berwujud, dibebankan 6 tahun masing-masing 10% per tahun: 10% × Rp100 miliar = Rp10 miliar per tahun.",
+   "legalBasis": [
+    "PMK 81/2024 Pasal 423"
+   ],
+   "regs": [
+    "PMK-81-2024"
+   ],
+   "tags": [
+    "insentif"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "ins-102",
+   "version": 1,
+   "topic": "pph_badan",
+   "ukpLevel": "C",
+   "tier": 5,
+   "difficulty": 3,
+   "type": "mcq",
+   "client": {
+    "name": "PT Riset Hijau",
+    "kind": "Badan",
+    "sector": "Bioteknologi"
+   },
+   "scenario": "PT Riset Hijau menghabiskan Rp2 miliar untuk penelitian dan pengembangan tertentu di Indonesia.",
+   "question": "Berapa batas maksimal pengurangan penghasilan bruto yang bisa diperoleh?",
+   "options": [
+    {
+     "id": "a",
+     "text": "300% dari biaya litbang",
+     "quality": "best",
+     "feedback": "100% biaya + tambahan maks. 200%."
+    },
+    {
+     "id": "b",
+     "text": "200%",
+     "quality": "wrong",
+     "feedback": "200% adalah batas tambahannya."
+    },
+    {
+     "id": "c",
+     "text": "100%",
+     "quality": "wrong",
+     "feedback": "Belum termasuk tambahan."
+    },
+    {
+     "id": "d",
+     "text": "150%",
+     "quality": "wrong",
+     "feedback": "Bukan angka yang diatur."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Pengurangan penghasilan bruto paling tinggi 300%: 100% dari biaya litbang ditambah tambahan pengurangan paling tinggi 200% dari akumulasi biaya dalam jangka waktu tertentu.",
+   "legalBasis": [
+    "PMK 81/2024 Pasal 432"
+   ],
+   "regs": [
+    "PMK-81-2024"
+   ],
+   "tags": [
+    "super deduction"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "tnh-101",
+   "version": 1,
+   "topic": "pph_op",
+   "ukpLevel": "A",
+   "tier": 2,
+   "difficulty": 2,
+   "type": "calc",
+   "client": {
+    "name": "PT Griya Rakyat",
+    "kind": "Badan",
+    "sector": "Properti"
+   },
+   "scenario": "Developer PT Griya Rakyat menjual rumah sederhana seharga Rp300.000.000.",
+   "question": "Berapa PPh final pengalihannya?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp3.000.000",
+     "quality": "best",
+     "feedback": "1% untuk rumah sederhana oleh developer."
+    },
+    {
+     "id": "b",
+     "text": "Rp7.500.000",
+     "quality": "wrong",
+     "feedback": "2,5% untuk pengalihan lain."
+    },
+    {
+     "id": "c",
+     "text": "Rp0",
+     "quality": "wrong",
+     "feedback": "0% untuk pengalihan ke pemerintah untuk kepentingan umum."
+    },
+    {
+     "id": "d",
+     "text": "Rp15.000.000",
+     "quality": "wrong",
+     "feedback": "Bukan 5%."
+    }
+   ],
+   "correct": "a",
+   "explanation": "PPh final 1% dikenakan atas pengalihan rumah sederhana dan rumah susun sederhana oleh WP yang usaha pokoknya mengalihkan tanah/bangunan; selain itu 2,5%.",
+   "legalBasis": [
+    "PMK 81/2024 Pasal 192 ayat (1)"
+   ],
+   "regs": [
+    "PMK-81-2024"
+   ],
+   "tags": [
+    "PPh 4(2)",
+    "properti"
+   ],
+   "reviewStatus": "reviewed"
+  },
+  {
+   "id": "dire-101",
+   "version": 1,
+   "topic": "pph_badan",
+   "ukpLevel": "C",
+   "tier": 5,
+   "difficulty": 3,
+   "type": "calc",
+   "client": {
+    "name": "PT Gedung Kota",
+    "kind": "Badan",
+    "sector": "Properti"
+   },
+   "scenario": "PT Gedung Kota mengalihkan gedung perkantoran senilai Rp10 miliar ke KIK dalam skema DIRE (tidak ada hubungan istimewa).",
+   "question": "Berapa PPh final atas pengalihan itu?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rp50 juta",
+     "quality": "best",
+     "feedback": "0,5% × Rp10 miliar."
+    },
+    {
+     "id": "b",
+     "text": "Rp250 juta",
+     "quality": "wrong",
+     "feedback": "2,5% untuk pengalihan biasa."
+    },
+    {
+     "id": "c",
+     "text": "Rp100 juta",
+     "quality": "wrong",
+     "feedback": "Bukan 1%."
+    },
+    {
+     "id": "d",
+     "text": "Rp0",
+     "quality": "wrong",
+     "feedback": "Tetap dikenai 0,5%."
+    }
+   ],
+   "correct": "a",
+   "explanation": "Pengalihan real estat ke SPC atau KIK dalam skema KIK tertentu dikenai PPh final 0,5% dari jumlah bruto nilai pengalihan.",
+   "legalBasis": [
+    "PMK 81/2024 Pasal 202 ayat (1)"
+   ],
+   "regs": [
+    "PMK-81-2024"
+   ],
+   "tags": [
+    "DIRE"
+   ],
+   "reviewStatus": "reviewed"
+  }
+ ],
+ "codex": [
+  {
+   "id": "cx-coretax",
+   "topic": "kup_pp",
+   "title": "Jatuh tempo era Coretax",
+   "body": "Setor PPh potput & PPh 25: tanggal 15 bulan berikutnya. Lapor SPT Masa PPh 21/26 & Unifikasi: 20 hari setelah masa. PPN: setor dan lapor paling lambat akhir bulan berikutnya, setoran sebelum SPT. Bea Meterai pemungut: lapor 15 hari. SPT Tahunan OP 3 bulan, Badan 4 bulan. STP/SKPKB dilunasi 1 bulan; SPPT PBB 6 bulan.",
+   "refs": [
+    "PMK-81-2024"
+   ]
+  },
+  {
+   "id": "cx-ter",
+   "topic": "pph_potput",
+   "title": "PPh 21 skema TER",
+   "body": "Pegawai tetap: TER bulanan (A: TK/0, TK/1, K/0; B: TK/2, TK/3, K/1, K/2; C: K/3), masa terakhir Pasal 17 setahun. Tidak tetap: harian ≤ Rp450 ribu 0%, s.d. Rp2,5 juta 0,5%, di atasnya Pasal 17 × 50%. Bukan pegawai: Pasal 17 × 50% bruto. PPh 26 20% final. Biaya jabatan maks Rp500 ribu/bulan; biaya pensiun maks Rp200 ribu/bulan.",
+   "refs": [
+    "PMK-168-2023"
+   ]
+  },
+  {
+   "id": "cx-natura",
+   "topic": "pph_badan",
+   "title": "Natura yang dikecualikan",
+   "body": "Makanan di tempat kerja untuk seluruh pegawai; kupon makan pegawai lapangan s.d. Rp2 juta/bulan; bingkisan hari raya; bingkisan lain s.d. Rp3 juta/tahun; laptop, ponsel, pulsa kerja; olahraga non-golf s.d. Rp1,5 juta/tahun; mes komunal; rumah individual s.d. Rp2 juta/bulan; kendaraan bagi pegawai non-pemegang saham dengan bruto ≤ Rp100 juta/bulan; seragam & alat keselamatan.",
+   "refs": [
+    "PMK-66-2023"
+   ]
+  },
+  {
+   "id": "cx-ppnbebas",
+   "topic": "ppn",
+   "title": "PPN dibebaskan (PP 49/2022)",
+   "body": "Bahan kebutuhan pokok, air bersih (bukan isi ulang), listrik kecuali rumah tangga > 6.600 VA, buku pelajaran dan kitab suci, mesin pabrik (SKB). JKP strategis: kesehatan medis, sosial, keuangan, asuransi, pendidikan, angkutan umum darat dan air, tenaga kerja, persewaan rusun umum.",
+   "refs": [
+    "PP-49-2022"
+   ]
+  },
+  {
+   "id": "cx-restruktur",
+   "topic": "pph_badan",
+   "title": "Nilai buku restrukturisasi",
+   "body": "Dasarnya nilai pasar. Nilai buku butuh persetujuan DJP; permohonan ≤ 6 bulan setelah tanggal efektif; business purpose test (sinergi, bukan penghindaran pajak; usaha berlanjut minimal 4 tahun). Pemekaran nilai buku untuk IPO, spin-off syariah, modal PMA ≥ Rp500 miliar, atau holding BUMN.",
+   "refs": [
+    "PMK-81-2024",
+    "PMK-1-2026"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "f-kup-setor",
+   "topic": "kup_pp",
+   "g": "C",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PMK 81/2024 Pasal 94 ayat (2)",
+   "f": "PPh Pasal 4(2), 15, 21, 22, 23, 25, dan 26 wajib disetor paling lambat tanggal 15 bulan berikutnya setelah Masa Pajak berakhir.",
+   "q": "PPh Pasal 23 Masa Juli wajib disetor paling lambat…",
+   "o": [
+    "15 Agustus",
+    "20 Agustus",
+    "31 Agustus",
+    "10 Agustus"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-kup-lapor-unif",
+   "topic": "kup_pp",
+   "g": "C",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PMK 81/2024 Pasal 171 ayat (1)-(2)",
+   "f": "SPT Masa PPh 21/26 dan SPT Masa PPh Unifikasi disampaikan paling lama 20 hari setelah Masa Pajak berakhir.",
+   "q": "Batas lapor SPT Masa PPh Unifikasi Masa Maret adalah…",
+   "o": [
+    "20 April",
+    "15 April",
+    "30 April",
+    "31 Maret"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-kup-ppn-setor",
+   "topic": "ppn",
+   "g": "C",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PMK 81/2024 Pasal 94 ayat (3) huruf e & Pasal 171 ayat (13)",
+   "f": "PPN terutang satu Masa Pajak disetor paling lambat akhir bulan berikutnya dan sebelum SPT Masa PPN disampaikan; SPT Masa PPN dilaporkan paling lambat akhir bulan berikutnya.",
+   "q": "PPN Masa Mei harus disetor paling lambat…",
+   "o": [
+    "30 Juni, sebelum SPT Masa PPN dilaporkan",
+    "15 Juni",
+    "20 Juni",
+    "31 Mei"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-kup-bm",
+   "topic": "bea_meterai",
+   "g": "B",
+   "tags": [
+    "ukpA"
+   ],
+   "src": "PMK 81/2024 Pasal 171 ayat (18) & Pasal 94",
+   "f": "Pemungut Bea Meterai menyetor paling lambat tanggal 15 bulan berikutnya dan melaporkan SPT Masa Bea Meterai paling lama 15 hari setelah Masa Pajak berakhir.",
+   "q": "SPT Masa Bea Meterai pemungut dilaporkan paling lama…",
+   "o": [
+    "15 hari setelah Masa Pajak berakhir",
+    "20 hari setelah Masa Pajak berakhir",
+    "akhir bulan berikutnya",
+    "10 hari setelah Masa Pajak berakhir"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-kup-spt-tahunan",
+   "topic": "kup_pp",
+   "g": "C",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PMK 81/2024 Pasal 169",
+   "f": "SPT Tahunan PPh orang pribadi paling lama 3 bulan, dan SPT Tahunan PPh Badan paling lama 4 bulan setelah akhir Tahun Pajak.",
+   "q": "Batas SPT Tahunan PPh Badan tahun buku Januari–Desember 2025 adalah…",
+   "o": [
+    "30 April 2026",
+    "31 Maret 2026",
+    "31 Mei 2026",
+    "30 Juni 2026"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-kup-nik",
+   "topic": "kup_pp",
+   "g": "C",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PMK 81/2024 Pasal 16 ayat (2)",
+   "f": "NPWP orang pribadi penduduk berupa NIK yang telah diaktivasi; orang pribadi bukan penduduk diberi NPWP format 16 digit.",
+   "q": "NPWP orang pribadi yang merupakan penduduk berupa…",
+   "o": [
+    "NIK yang telah diaktivasi sebagai NPWP",
+    "NPWP 15 digit lama",
+    "nomor paspor",
+    "NITKU"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-kup-npwp-badan",
+   "topic": "kup_pp",
+   "g": "C",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PMK 81/2024 Pasal 40 & Pasal 41 ayat (3)",
+   "f": "Wajib Pajak badan wajib mendaftarkan diri untuk memperoleh NPWP paling lama 1 bulan setelah didirikan atau bertempat kedudukan di Indonesia; NPWP terbit paling lama 1 hari kerja setelah permohonan lengkap.",
+   "q": "Badan yang baru didirikan wajib mendaftar NPWP paling lama…",
+   "o": [
+    "1 bulan setelah didirikan",
+    "3 bulan setelah didirikan",
+    "saat pertama kali memperoleh penghasilan",
+    "akhir tahun pajak pendirian"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-kup-daftar-op",
+   "topic": "kup_pp",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PMK 81/2024 Pasal 17 & Pasal 18 ayat (1)",
+   "f": "OP yang berusaha/pekerjaan bebas wajib mendaftar paling lama 1 bulan setelah usaha dimulai; OP lainnya paling lambat akhir bulan berikutnya setelah penghasilan kumulatif setahun mencapai PTKP. Penduduk yang penghasilannya belum melebihi PTKP memakai NIK tervalidasi sebagai identitas perpajakan.",
+   "q": "Pegawai penduduk yang penghasilannya belum melebihi PTKP memakai identitas perpajakan berupa…",
+   "o": [
+    "NIK yang tervalidasi",
+    "NPWP format 15 digit",
+    "nomor paspor",
+    "tidak perlu identitas apa pun"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-21-nik",
+   "topic": "pph_potput",
+   "g": "C",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PMK 168/2023; PMK 81/2024 Pasal 16 ayat (2)",
+   "f": "PMK 168/2023 tidak mengatur tarif PPh 21 lebih tinggi bagi penerima tanpa NPWP. Penerima orang pribadi penduduk diidentifikasi dengan NIK, yang sekaligus menjadi NPWP-nya, sehingga PPh 21 dihitung dengan tarif normal.",
+   "q": "Pegawai baru (penduduk) belum pernah mengurus kartu NPWP, tetapi punya NIK. PPh 21-nya…",
+   "o": [
+    "dihitung normal, NIK sebagai identitas perpajakan",
+    "dinaikkan 20%",
+    "dinaikkan 100%",
+    "tidak dipotong sampai punya kartu NPWP"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-kup-nitku",
+   "topic": "kup_pp",
+   "g": "C",
+   "tags": [
+    "ukpA"
+   ],
+   "src": "PMK 81/2024 Pasal 1 angka 64",
+   "f": "NITKU adalah nomor identitas untuk setiap tempat kegiatan usaha WP, termasuk tempat tinggal atau tempat kedudukan.",
+   "q": "Nomor identitas untuk tiap tempat kegiatan usaha disebut…",
+   "o": [
+    "NITKU",
+    "NPWP cabang",
+    "NIB",
+    "NOP"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-kup-deposit",
+   "topic": "kup_pp",
+   "g": "C",
+   "tags": [
+    "ukpA"
+   ],
+   "src": "PMK 81/2024 Pasal 1 angka 112",
+   "f": "Deposit Pajak adalah pembayaran pajak yang belum merujuk pada kewajiban pajak tertentu.",
+   "q": "Pembayaran pajak yang belum merujuk pada kewajiban tertentu disebut…",
+   "o": [
+    "Deposit Pajak",
+    "Pemindahbukuan",
+    "Kode billing",
+    "SKPLB"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-kup-pembetulan",
+   "topic": "kup_pp",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "kuasa"
+   ],
+   "src": "UU KUP Pasal 8 ayat (2a)-(2b)",
+   "f": "Pembetulan sendiri SPT Masa yang membuat utang pajak lebih besar dikenai bunga per bulan (suku bunga acuan + 5%) ÷ 12, paling lama 24 bulan.",
+   "q": "Tarif bunga per bulan atas pembetulan sendiri SPT Masa yang kurang bayar adalah…",
+   "o": [
+    "(suku bunga acuan + 5%) ÷ 12",
+    "(suku bunga acuan + 15%) ÷ 12",
+    "2% per bulan tetap",
+    "suku bunga acuan ÷ 12"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-kup-telat-bayar",
+   "topic": "kup_pp",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "kuasa"
+   ],
+   "src": "UU KUP Pasal 9 ayat (2a)-(2c)",
+   "f": "Pembayaran pajak setelah jatuh tempo dikenai bunga per bulan (suku bunga acuan + 5%) ÷ 12, paling lama 24 bulan, bagian bulan dihitung penuh.",
+   "q": "Bunga atas pembayaran pajak yang terlambat dihitung dengan tarif…",
+   "o": [
+    "(suku bunga acuan + 5%) ÷ 12 per bulan",
+    "(suku bunga acuan + 15%) ÷ 12 per bulan",
+    "2% per bulan tanpa batas",
+    "10% sekaligus"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-kup-imbalan",
+   "topic": "kup_pp",
+   "g": "A",
+   "tags": [
+    "ukpB",
+    "kuasa"
+   ],
+   "src": "UU KUP Pasal 11 ayat (3)",
+   "f": "Bila pengembalian kelebihan pembayaran lewat 1 bulan, pemerintah memberi imbalan bunga sebesar tarif bunga per bulan (suku bunga acuan ÷ 12), paling lama 24 bulan.",
+   "q": "Imbalan bunga atas keterlambatan pengembalian kelebihan pembayaran pajak dihitung dengan tarif…",
+   "o": [
+    "suku bunga acuan ÷ 12 per bulan",
+    "(suku bunga acuan + 5%) ÷ 12",
+    "(suku bunga acuan + 15%) ÷ 12",
+    "2% per bulan"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-kup-skpkb-bunga",
+   "topic": "kup_pp",
+   "g": "A",
+   "tags": [
+    "ukpB",
+    "kuasa"
+   ],
+   "src": "UU KUP Pasal 13 ayat (2)-(2a)",
+   "f": "PPh kurang bayar dalam SKPKB hasil pemeriksaan dikenai bunga per bulan (suku bunga acuan + 15%) ÷ 12, paling lama 24 bulan.",
+   "q": "Bunga SKPKB atas PPh yang kurang dibayar hasil pemeriksaan memakai tarif…",
+   "o": [
+    "(suku bunga acuan + 15%) ÷ 12",
+    "(suku bunga acuan + 5%) ÷ 12",
+    "suku bunga acuan ÷ 12",
+    "kenaikan 75%"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-kup-75",
+   "topic": "kup_pp",
+   "g": "A",
+   "tags": [
+    "ukpB",
+    "kuasa"
+   ],
+   "src": "UU KUP Pasal 13 ayat (3) huruf c-d",
+   "f": "SKPKB atas PPN yang tidak/kurang dibayar dan PPh potput yang dipotong tetapi tidak disetor dikenai kenaikan 75%.",
+   "q": "PPh Pasal 23 sudah dipotong tetapi tidak disetor, ditemukan saat pemeriksaan. Sanksinya…",
+   "o": [
+    "kenaikan 75%",
+    "bunga (acuan + 5%) ÷ 12",
+    "denda 30%",
+    "kenaikan 100%"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-kup-denda-spt",
+   "topic": "kup_pp",
+   "g": "C",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "UU KUP Pasal 7 ayat (1)",
+   "f": "Denda telat SPT: Rp500 ribu SPT Masa PPN, Rp100 ribu SPT Masa lainnya, Rp1 juta SPT Tahunan Badan, Rp100 ribu SPT Tahunan OP.",
+   "q": "Denda keterlambatan SPT Masa PPN adalah…",
+   "o": [
+    "Rp500.000",
+    "Rp100.000",
+    "Rp1.000.000",
+    "Rp250.000"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-kup-keberatan",
+   "topic": "kup_pp",
+   "g": "A",
+   "tags": [
+    "ukpB",
+    "kuasa"
+   ],
+   "src": "UU KUP Pasal 25 ayat (3)",
+   "f": "Keberatan diajukan paling lama 3 bulan sejak tanggal dikirim surat ketetapan pajak atau sejak tanggal pemotongan/pemungutan.",
+   "q": "Batas waktu mengajukan keberatan atas SKPKB adalah…",
+   "o": [
+    "3 bulan sejak tanggal dikirim SKP",
+    "1 bulan sejak SKP diterima",
+    "6 bulan sejak SKP diterbitkan",
+    "12 bulan sejak SKP diterima"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-kup-putusan-kbr",
+   "topic": "kup_pp",
+   "g": "A",
+   "tags": [
+    "ukpB",
+    "kuasa"
+   ],
+   "src": "UU KUP Pasal 26 ayat (1)",
+   "f": "DJP wajib memberi keputusan keberatan paling lama 12 bulan sejak surat keberatan diterima.",
+   "q": "Jangka waktu DJP memutus keberatan adalah…",
+   "o": [
+    "12 bulan sejak surat keberatan diterima",
+    "6 bulan",
+    "3 bulan",
+    "24 bulan"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-kup-denda-kbr",
+   "topic": "kup_pp",
+   "g": "A",
+   "tags": [
+    "ukpB",
+    "kuasa"
+   ],
+   "src": "UU KUP Pasal 25 ayat (9)",
+   "f": "Keberatan ditolak atau dikabulkan sebagian: denda 30% dari pajak berdasarkan keputusan keberatan dikurangi pajak yang telah dibayar sebelum keberatan (tidak dikenakan bila mengajukan banding).",
+   "q": "Keberatan ditolak dan WP tidak banding. Sanksi dendanya…",
+   "o": [
+    "30% dari pajak menurut keputusan dikurangi yang sudah dibayar",
+    "60% dari pajak menurut keputusan",
+    "50% dari seluruh pajak",
+    "tidak ada denda"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-kup-banding",
+   "topic": "kup_pp",
+   "g": "A",
+   "tags": [
+    "ukpB",
+    "kuasa"
+   ],
+   "src": "UU KUP Pasal 27 ayat (3)",
+   "f": "Banding diajukan tertulis dalam bahasa Indonesia paling lama 3 bulan sejak Surat Keputusan Keberatan diterima.",
+   "q": "Batas waktu mengajukan banding adalah…",
+   "o": [
+    "3 bulan sejak SK Keberatan diterima",
+    "1 bulan sejak SK Keberatan diterima",
+    "6 bulan",
+    "14 hari"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-kup-denda-bdg",
+   "topic": "kup_pp",
+   "g": "A",
+   "tags": [
+    "ukpB",
+    "kuasa"
+   ],
+   "src": "UU KUP Pasal 27 ayat (5d)",
+   "f": "Banding ditolak atau dikabulkan sebagian: denda 60% dari pajak berdasarkan Putusan Banding dikurangi pembayaran sebelum keberatan.",
+   "q": "Banding ditolak. Denda yang dikenakan sebesar…",
+   "o": [
+    "60%",
+    "30%",
+    "75%",
+    "100%"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-kup-lunas1bln",
+   "topic": "kup_pp",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "kuasa"
+   ],
+   "src": "PMK 81/2024 Pasal 98 ayat (1)",
+   "f": "STP, SKPKB, SKPKBT, SK Keberatan, dan Putusan Banding yang menambah pajak wajib dilunasi paling lama 1 bulan sejak diterbitkan.",
+   "q": "SKPKB yang tidak diajukan keberatan wajib dilunasi paling lama…",
+   "o": [
+    "1 bulan sejak diterbitkan",
+    "2 bulan",
+    "3 bulan",
+    "14 hari"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-kup-sppt",
+   "topic": "pbb_p5l",
+   "g": "B",
+   "tags": [
+    "ukpB"
+   ],
+   "src": "PMK 81/2024 Pasal 97",
+   "f": "Pajak dalam SPPT PBB dilunasi paling lama 6 bulan sejak SPPT diterima; SKP PBB dan STP PBB paling lama 1 bulan.",
+   "q": "Pajak terutang dalam SPPT PBB harus dilunasi paling lama…",
+   "o": [
+    "6 bulan sejak SPPT diterima",
+    "1 bulan",
+    "3 bulan",
+    "akhir tahun pajak"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-kup-ungkap",
+   "topic": "kup_pp",
+   "g": "S",
+   "tags": [
+    "kuasa",
+    "s2"
+   ],
+   "src": "UU KUP Pasal 8 ayat (3)-(3a)",
+   "f": "Saat pemeriksaan bukti permulaan, WP dapat mengungkapkan ketidakbenaran perbuatannya disertai pelunasan pokok dan denda 100%.",
+   "q": "Pengungkapan ketidakbenaran perbuatan saat pemeriksaan bukti permulaan disertai denda…",
+   "o": [
+    "100% dari pajak kurang dibayar",
+    "75%",
+    "30%",
+    "200%"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-kup-pkp-pilih",
+   "topic": "ppn",
+   "g": "C",
+   "tags": [
+    "ukpA"
+   ],
+   "src": "PMK 81/2024 Pasal 60 ayat (2)-(3)",
+   "f": "Pengusaha kecil tidak wajib dikukuhkan PKP, tetapi boleh memilih dikukuhkan sebagai PKP.",
+   "q": "Pengusaha kecil yang belum wajib PKP…",
+   "o": [
+    "boleh memilih dikukuhkan sebagai PKP",
+    "dilarang menjadi PKP",
+    "otomatis PKP sejak terdaftar",
+    "wajib PKP setelah 1 tahun"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-kup-pph25-optt",
+   "topic": "pph_op",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PMK 81/2024 Pasal 234",
+   "f": "Angsuran PPh 25 WP OP Pengusaha Tertentu = 0,75% dari peredaran bruto bulanan tiap tempat usaha.",
+   "q": "Angsuran PPh 25 bagi WP OP Pengusaha Tertentu sebesar…",
+   "o": [
+    "0,75% dari peredaran bruto tiap tempat usaha",
+    "0,5% dari peredaran bruto",
+    "1/12 PPh tahun lalu",
+    "2% dari laba"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-kup-perpanjang",
+   "topic": "kup_pp",
+   "g": "A",
+   "tags": [
+    "ukpB"
+   ],
+   "src": "PMK 81/2024 (perpanjangan pelunasan WP usaha kecil)",
+   "f": "WP usaha kecil (omzet ≤ Rp4,8 miliar, bukan pekerjaan bebas) dapat diberi perpanjangan pelunasan ketetapan menjadi paling lama 2 bulan; permohonan paling lama 9 hari kerja sebelum jatuh tempo.",
+   "q": "Permohonan perpanjangan pelunasan bagi WP usaha kecil diajukan paling lama…",
+   "o": [
+    "9 hari kerja sebelum jatuh tempo",
+    "1 hari sebelum jatuh tempo",
+    "30 hari setelah jatuh tempo",
+    "bersamaan dengan keberatan"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-kup-masa-akhir",
+   "topic": "pph_potput",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PMK 81/2024 Pasal 171 ayat (6)",
+   "f": "Masa Pajak terakhir PPh 21 adalah Masa Desember, atau masa saat pegawai tetap berhenti bekerja atau pensiunan berhenti menerima uang pensiun.",
+   "q": "Masa Pajak terakhir PPh 21 bagi pegawai yang resign bulan Juni adalah…",
+   "o": [
+    "Masa Juni",
+    "Masa Desember",
+    "Masa Juli",
+    "Masa Januari tahun berikutnya"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-21-jabatan",
+   "topic": "pph_potput",
+   "g": "C",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PMK 168/2023 Pasal 10 ayat (2)",
+   "f": "Biaya jabatan 5% dari penghasilan bruto, paling banyak Rp500 ribu sebulan atau Rp6 juta setahun.",
+   "q": "Batas biaya jabatan sebulan adalah…",
+   "o": [
+    "Rp500.000",
+    "Rp200.000",
+    "Rp1.000.000",
+    "Rp6.000.000"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-21-pensiun",
+   "topic": "pph_potput",
+   "g": "C",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PMK 168/2023 Pasal 11 ayat (2)",
+   "f": "Biaya pensiun 5% dari bruto, paling banyak Rp200 ribu sebulan atau Rp2,4 juta setahun.",
+   "q": "Batas biaya pensiun setahun adalah…",
+   "o": [
+    "Rp2.400.000",
+    "Rp6.000.000",
+    "Rp1.200.000",
+    "Rp3.000.000"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-21-ter-masa",
+   "topic": "pph_potput",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PMK 168/2023 Pasal 15 ayat (1)",
+   "f": "Pegawai tetap: masa selain masa terakhir memakai TER bulanan × bruto; masa terakhir = PPh setahun tarif Pasal 17 dikurangi PPh yang telah dipotong.",
+   "q": "PPh 21 pegawai tetap pada Masa Pajak terakhir dihitung dengan…",
+   "o": [
+    "PPh setahun tarif Pasal 17 dikurangi yang sudah dipotong",
+    "TER bulanan seperti masa lain",
+    "tarif 5% flat",
+    "TER harian"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-21-kategori",
+   "topic": "pph_potput",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PMK 168/2023 Lampiran (contoh) & PP 58/2023",
+   "f": "Kategori TER: TK/0, TK/1, K/0 memakai kategori A; TK/2, TK/3, K/1, K/2 kategori B; K/3 kategori C.",
+   "q": "Pegawai berstatus K/2 dipotong dengan TER kategori…",
+   "o": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-21-harian0",
+   "topic": "pph_potput",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PMK 168/2023 Lampiran IV.1.2",
+   "f": "Pegawai tidak tetap dengan rata-rata bruto sehari sampai Rp450 ribu dikenai TER harian 0%; tetap wajib dibuatkan bukti potong.",
+   "q": "Pekerja borongan menerima Rp4,5 juta untuk 10 hari. PPh 21 per harinya…",
+   "o": [
+    "Rp0 (TER harian 0%)",
+    "Rp2.250",
+    "Rp22.500",
+    "Rp45.000"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-21-harian05",
+   "topic": "pph_potput",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PMK 168/2023 Lampiran IV.1.1",
+   "f": "Bruto sehari di atas Rp450 ribu sampai Rp2,5 juta dikenai TER harian 0,5%, contoh Rp500 ribu → Rp2.500 per hari.",
+   "q": "Upah harian Rp500.000. PPh 21 per hari adalah…",
+   "o": [
+    "Rp2.500",
+    "Rp0",
+    "Rp25.000",
+    "Rp5.000"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-21-harian-besar",
+   "topic": "pph_potput",
+   "g": "A",
+   "tags": [
+    "ukpB"
+   ],
+   "src": "PMK 168/2023 Pasal 12 ayat (2) huruf b",
+   "f": "Pegawai tidak tetap (tidak bulanan) dengan bruto sehari di atas Rp2,5 juta: DPP 50% dari bruto dikali tarif Pasal 17.",
+   "q": "Bruto sehari Rp3 juta (pegawai tidak tetap). DPP PPh 21-nya…",
+   "o": [
+    "50% × bruto, tarif Pasal 17",
+    "100% × bruto, TER harian 0,5%",
+    "bruto dikurangi Rp450 ribu",
+    "TER bulanan kategori A"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-21-bukanpeg",
+   "topic": "pph_potput",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PMK 168/2023 Pasal 12 ayat (3) & Pasal 16 ayat (3)",
+   "f": "Bukan pegawai (mis. pengacara, dokter, narasumber): DPP 50% dari bruto dikali tarif Pasal 17.",
+   "q": "DPP PPh 21 atas honor bukan pegawai adalah…",
+   "o": [
+    "50% dari penghasilan bruto",
+    "100% dari bruto",
+    "bruto dikurangi PTKP",
+    "75% dari bruto"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-21-dokter",
+   "topic": "pph_potput",
+   "g": "A",
+   "tags": [
+    "ukpB"
+   ],
+   "src": "PMK 168/2023 Lampiran V.2",
+   "f": "Jasa dokter di rumah sakit: bruto adalah jasa dokter yang dibayar pasien sebelum bagi hasil rumah sakit; PPh 21 = Pasal 17 × 50% bruto.",
+   "q": "Pasien membayar jasa dokter Rp45 juta; RS mengambil 20%. Bruto untuk PPh 21 dokter…",
+   "o": [
+    "Rp45 juta",
+    "Rp36 juta",
+    "Rp9 juta",
+    "Rp22,5 juta"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-21-pph26",
+   "topic": "pph_potput",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "brevetAB",
+    "adit"
+   ],
+   "src": "PMK 168/2023 Pasal 14 ayat (1)",
+   "f": "PPh 26 atas imbalan pekerjaan/jasa WP orang pribadi luar negeri 20% final dari bruto, atau sesuai P3B.",
+   "q": "Tarif PPh 26 atas jasa tenaga ahli WPLN (tanpa P3B) adalah…",
+   "o": [
+    "20% dari bruto, final",
+    "15% dari bruto",
+    "2% dari bruto",
+    "tarif Pasal 17"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-21-26jadi21",
+   "topic": "pph_potput",
+   "g": "A",
+   "tags": [
+    "ukpB",
+    "adit"
+   ],
+   "src": "PMK 168/2023 Pasal 14 ayat (3)",
+   "f": "Jika WP OP luar negeri berubah menjadi WP dalam negeri, PPh 26 yang telah dipotong tidak final dan dapat dikreditkan di SPT Tahunan.",
+   "q": "Ekspatriat berubah status menjadi WPDN. PPh 26 yang sudah dipotong…",
+   "o": [
+    "tidak final dan dapat dikreditkan",
+    "tetap final",
+    "dikembalikan otomatis",
+    "dianggap PPh 25"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-21-bruto-bp",
+   "topic": "pph_potput",
+   "g": "A",
+   "tags": [
+    "ukpB"
+   ],
+   "src": "PMK 168/2023 Pasal 12 ayat (4)-(5)",
+   "f": "Bruto bukan pegawai (selain katering) tidak termasuk gaji tenaga kerjanya, pembelian material terkait, dan pembayaran ke pihak ketiga, sepanjang dibuktikan kontrak dan faktur.",
+   "q": "Bukan pegawai menagih Rp50 juta termasuk material Rp20 juta berfaktur. Bruto PPh 21-nya…",
+   "o": [
+    "Rp30 juta",
+    "Rp50 juta",
+    "Rp20 juta",
+    "Rp25 juta"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-21-komisaris",
+   "topic": "pph_potput",
+   "g": "A",
+   "tags": [
+    "ukpB"
+   ],
+   "src": "PMK 168/2023 Pasal 16 ayat (1)",
+   "f": "Anggota dewan komisaris yang menerima penghasilan tidak teratur dipotong TER bulanan × bruto.",
+   "q": "Honor komisaris yang diterima tidak teratur dipotong dengan…",
+   "o": [
+    "TER bulanan × bruto",
+    "Pasal 17 × 50% bruto",
+    "TER harian",
+    "PPh final 15%"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-21-mantan",
+   "topic": "pph_potput",
+   "g": "A",
+   "tags": [
+    "ukpB"
+   ],
+   "src": "PMK 168/2023 Pasal 16 ayat (4)-(6)",
+   "f": "Peserta kegiatan, mantan pegawai, dan pegawai yang menarik dana pensiun dipotong tarif Pasal 17 × bruto.",
+   "q": "Bonus yang dibayar kepada mantan pegawai dipotong dengan…",
+   "o": [
+    "tarif Pasal 17 × bruto",
+    "TER bulanan",
+    "Pasal 17 × 50% bruto",
+    "tidak dipotong"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-nat-makan",
+   "topic": "pph_badan",
+   "g": "B",
+   "tags": [
+    "ukpB",
+    "ca"
+   ],
+   "src": "PMK 66/2023 Pasal 4 huruf a & Pasal 5",
+   "f": "Makanan/minuman yang disediakan pemberi kerja di tempat kerja bagi seluruh pegawai dikecualikan dari objek PPh.",
+   "q": "Makan siang di kantin kantor untuk seluruh pegawai bagi pegawai merupakan…",
+   "o": [
+    "bukan objek PPh (dikecualikan)",
+    "objek PPh penuh",
+    "objek PPh di atas Rp2 juta",
+    "objek PPh final"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-nat-kupon",
+   "topic": "pph_badan",
+   "g": "B",
+   "tags": [
+    "ukpB",
+    "ca"
+   ],
+   "src": "PMK 66/2023 Pasal 5 ayat (4)",
+   "f": "Kupon makan bagi pegawai pemasaran, transportasi, dan dinas luar dikecualikan s.d. Rp2 juta per pegawai per bulan; kelebihannya objek PPh.",
+   "q": "Kupon makan pegawai pemasaran Rp2,3 juta sebulan. Bagian yang menjadi objek PPh…",
+   "o": [
+    "Rp300.000",
+    "Rp0",
+    "Rp2.300.000",
+    "Rp1.300.000"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-nat-bingkisan",
+   "topic": "pph_badan",
+   "g": "B",
+   "tags": [
+    "ukpB",
+    "ca"
+   ],
+   "src": "Lampiran PMK 66/2023 angka 1-2",
+   "f": "Bingkisan hari raya keagamaan untuk seluruh pegawai dikecualikan; bingkisan selain hari raya dikecualikan bila total ≤ Rp3 juta per pegawai per tahun.",
+   "q": "Bingkisan non-hari raya senilai total Rp5 juta setahun. Objek PPh pegawai…",
+   "o": [
+    "Rp2 juta",
+    "Rp5 juta",
+    "Rp0",
+    "Rp3 juta"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-nat-laptop",
+   "topic": "pph_badan",
+   "g": "B",
+   "tags": [
+    "ukpB",
+    "ca"
+   ],
+   "src": "Lampiran PMK 66/2023 angka 3",
+   "f": "Komputer, laptop, ponsel, serta pulsa/internet penunjang pekerjaan dikecualikan dari objek PPh.",
+   "q": "Laptop kerja dan paket internet dari kantor bagi pegawai…",
+   "o": [
+    "dikecualikan dari objek PPh",
+    "objek PPh penuh",
+    "objek PPh di atas Rp3 juta",
+    "dipotong PPh 23"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-nat-olahraga",
+   "topic": "pph_badan",
+   "g": "B",
+   "tags": [
+    "ukpB",
+    "ca"
+   ],
+   "src": "Lampiran PMK 66/2023 angka 5",
+   "f": "Fasilitas olahraga dikecualikan s.d. Rp1,5 juta per pegawai per tahun, kecuali golf, pacuan kuda, balap perahu bermotor, terbang layang, dan otomotif.",
+   "q": "Keanggotaan klub golf dari kantor bagi direktur…",
+   "o": [
+    "objek PPh (golf tidak dikecualikan)",
+    "dikecualikan s.d. Rp1,5 juta",
+    "dikecualikan penuh",
+    "objek PPh final"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-nat-rumah",
+   "topic": "pph_badan",
+   "g": "A",
+   "tags": [
+    "ukpB",
+    "ca"
+   ],
+   "src": "Lampiran PMK 66/2023 angka 6-7",
+   "f": "Tempat tinggal komunal (mes, asrama, barak) dikecualikan; tempat tinggal individual (apartemen/rumah) dikecualikan s.d. Rp2 juta per pegawai per bulan.",
+   "q": "Batas pengecualian fasilitas apartemen individual bagi pegawai…",
+   "o": [
+    "Rp2 juta per bulan",
+    "tanpa batas",
+    "Rp3 juta per tahun",
+    "Rp1,5 juta per tahun"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-nat-mobil",
+   "topic": "pph_badan",
+   "g": "A",
+   "tags": [
+    "ukpB",
+    "ca"
+   ],
+   "src": "Lampiran PMK 66/2023 angka 8",
+   "f": "Fasilitas kendaraan dikecualikan bagi pegawai tanpa penyertaan modal dengan rata-rata bruto 12 bulan terakhir ≤ Rp100 juta per bulan.",
+   "q": "Fasilitas mobil dinas dikecualikan bila pegawai rata-rata berpenghasilan bruto…",
+   "o": [
+    "≤ Rp100 juta per bulan dan tidak punya saham",
+    "≤ Rp50 juta per bulan",
+    "berapa pun",
+    "≤ Rp100 juta per tahun"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-nat-seragam",
+   "topic": "pph_badan",
+   "g": "B",
+   "tags": [
+    "ukpB"
+   ],
+   "src": "PMK 66/2023 Pasal 6",
+   "f": "Pakaian seragam dan peralatan keselamatan kerja yang diwajibkan kementerian/lembaga dikecualikan dari objek PPh natura.",
+   "q": "Helm dan sepatu keselamatan wajib K3 bagi pegawai pabrik…",
+   "o": [
+    "dikecualikan dari objek PPh",
+    "objek PPh penuh",
+    "objek s.d. Rp1,5 juta",
+    "dikenai PPh final"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-nat-daerah",
+   "topic": "pph_badan",
+   "g": "A",
+   "tags": [
+    "ukpB"
+   ],
+   "src": "PMK 66/2023 Pasal 8",
+   "f": "Fasilitas di daerah tertentu (tempat tinggal, kesehatan, pendidikan, peribadatan, pengangkutan, olahraga non-golf) dikecualikan bila lokasi usaha ditetapkan DJP sebagai daerah tertentu.",
+   "q": "Agar fasilitas sekolah di lokasi tambang terpencil dikecualikan dari objek PPh, lokasi usaha harus…",
+   "o": [
+    "mendapat penetapan daerah tertentu dari DJP",
+    "berjarak 100 km dari kota",
+    "berada di kawasan berikat",
+    "memiliki izin Kemendikbud"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-23-tarif",
+   "topic": "pph_potput",
+   "g": "C",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PMK 141/2015 Pasal 1 ayat (1)",
+   "f": "Jasa lain objek PPh 23 dipotong 2% dari jumlah bruto tidak termasuk PPN.",
+   "q": "PPh 23 atas jasa desain Rp10 juta (belum PPN) adalah…",
+   "o": [
+    "Rp200.000",
+    "Rp1.000.000",
+    "Rp220.000",
+    "Rp1.500.000"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-23-bruto",
+   "topic": "pph_potput",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PMK 141/2015 Pasal 1 ayat (3)-(4)",
+   "f": "Bruto jasa selain katering tidak termasuk gaji tenaga kerja penyedia, material terkait jasa, pembayaran ke pihak ketiga, dan reimbursement yang dapat dibuktikan.",
+   "q": "Outsourcing menagih Rp100 juta, berisi gaji pekerja Rp80 juta (ada kontrak & daftar gaji). Bruto PPh 23…",
+   "o": [
+    "Rp20 juta",
+    "Rp100 juta",
+    "Rp80 juta",
+    "Rp50 juta"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-23-katering",
+   "topic": "pph_potput",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PMK 141/2015 Pasal 1 ayat (3) huruf a",
+   "f": "Untuk jasa katering, bruto PPh 23 adalah seluruh jumlah yang dibayarkan; bahan makanan tidak dikurangkan.",
+   "q": "Jasa katering Rp30 juta (bahan makanan Rp20 juta). Bruto PPh 23…",
+   "o": [
+    "Rp30 juta",
+    "Rp10 juta",
+    "Rp20 juta",
+    "Rp25 juta"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-23-final",
+   "topic": "pph_potput",
+   "g": "B",
+   "tags": [
+    "ukpA"
+   ],
+   "src": "PMK 141/2015 Pasal 1 ayat (2)",
+   "f": "Imbalan jasa yang sudah dikenai PPh final berdasarkan peraturan tersendiri tidak dipotong PPh 23.",
+   "q": "Jasa yang penghasilannya sudah dikenai PPh final…",
+   "o": [
+    "tidak dipotong PPh 23 lagi",
+    "tetap dipotong PPh 23 2%",
+    "dipotong PPh 23 4%",
+    "dipotong PPh 21"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-23-npwp",
+   "topic": "pph_potput",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PMK 81/2024 Pasal 16 ayat (2) & Pasal 40; UU PPh Pasal 23 ayat (1) huruf c",
+   "f": "Badan wajib ber-NPWP paling lama 1 bulan setelah didirikan, dan NPWP orang pribadi penduduk adalah NIK yang diaktivasi. Jadi yang perlu dilakukan pemotong adalah memvalidasi identitas vendor, lalu memotong PPh 23 jasa dengan tarif normal 2% dari bruto.",
+   "q": "Staf ingin memotong PPh 23 jasa 4% karena NPWP vendor badan tidak ada di arsip lama. Yang tepat…",
+   "o": [
+    "Validasi identitas vendor, lalu potong 2% dari bruto",
+    "Potong 4% karena NPWP tidak ada di arsip",
+    "Potong 2,4% (ditambah 20%)",
+    "Tunda pemotongan sampai vendor mengirim kartu NPWP"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-23-daftar",
+   "topic": "pph_potput",
+   "g": "C",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PMK 141/2015 Pasal 1 ayat (6)",
+   "f": "Contoh jasa lain PPh 23: penilai, aktuaris, hukum, desain, event organizer, kebersihan, katering, penerjemahan, logistik, sertifikasi, survei, dan tester.",
+   "q": "Manakah yang termasuk jasa lain objek PPh 23 menurut PMK 141/2015?",
+   "o": [
+    "Jasa penerjemahan",
+    "Pembelian alat tulis",
+    "Pembayaran listrik PLN",
+    "Sewa tanah"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-23-konstruksi",
+   "topic": "pph_potput",
+   "g": "A",
+   "tags": [
+    "ukpB"
+   ],
+   "src": "PMK 141/2015 Pasal 1 ayat (6) huruf y-z",
+   "f": "Jasa instalasi atau perawatan mesin/listrik/AC/bangunan oleh WP konstruksi berizin dikecualikan dari daftar jasa lain PPh 23.",
+   "q": "Instalasi listrik gedung oleh kontraktor bersertifikat konstruksi…",
+   "o": [
+    "tidak termasuk jasa lain PPh 23",
+    "jasa lain PPh 23 2%",
+    "jasa lain PPh 23 4%",
+    "objek PPh 26"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-23-ksei",
+   "topic": "pph_potput",
+   "g": "S",
+   "tags": [
+    "ukpC",
+    "cfa"
+   ],
+   "src": "PMK 141/2015 Pasal 1 ayat (6) huruf p-q",
+   "f": "Jasa perdagangan efek oleh Bursa Efek, KSEI, KPEI dan jasa kustodian oleh KSEI dikecualikan dari jasa lain PPh 23.",
+   "q": "Jasa kustodian yang dilakukan KSEI…",
+   "o": [
+    "dikecualikan dari jasa lain PPh 23",
+    "dipotong PPh 23 2%",
+    "dipotong PPh 4(2)",
+    "dipotong PPh 26"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-ppn-tarif",
+   "topic": "ppn",
+   "g": "C",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "UU PPN Pasal 7 ayat (1)",
+   "f": "Tarif PPN 11% berlaku sejak 1 April 2022 dan 12% paling lambat 1 Januari 2025; ekspor 0%.",
+   "q": "Tarif PPN menurut UU PPN sejak 1 Januari 2025 adalah…",
+   "o": [
+    "12%",
+    "11%",
+    "10%",
+    "15%"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-ppn-1112",
+   "topic": "ppn",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PMK 131/2024",
+   "f": "Sejak 2025, BKP/JKP non-mewah memakai DPP nilai lain 11/12 dari harga jual, sehingga PPN efektif 11%; barang mewah objek PPnBM memakai 12% × harga jual.",
+   "q": "PPN atas penyerahan BKP non-mewah Rp100 juta adalah…",
+   "o": [
+    "Rp11 juta",
+    "Rp12 juta",
+    "Rp10 juta",
+    "Rp11,9 juta"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-ppn-jasa",
+   "topic": "ppn",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PP 49/2022 Pasal 10",
+   "f": "Jasa pelayanan kesehatan medis, sosial, keuangan, asuransi, pendidikan, angkutan umum darat dan air, serta tenaga kerja adalah JKP strategis yang dibebaskan dari PPN.",
+   "q": "Jasa pendidikan oleh sekolah swasta, perlakuan PPN-nya…",
+   "o": [
+    "JKP yang dibebaskan dari PPN",
+    "bukan JKP sama sekali",
+    "PPN 12%",
+    "PPN 0%"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-ppn-pokok",
+   "topic": "ppn",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PP 49/2022 Pasal 7",
+   "f": "Barang kebutuhan pokok yang dibebaskan PPN: beras, gabah, jagung, sagu, kedelai, garam, daging, telur, susu, buah-buahan, dan sayur-sayuran.",
+   "q": "Manakah yang termasuk barang kebutuhan pokok yang dibebaskan PPN?",
+   "o": [
+    "Telur",
+    "Mi instan",
+    "Gula kemasan bermerek",
+    "Minyak goreng kemasan"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-ppn-listrik",
+   "topic": "ppn",
+   "g": "B",
+   "tags": [
+    "ukpA"
+   ],
+   "src": "PP 49/2022 Pasal 6 ayat (2)",
+   "f": "Listrik (termasuk biaya sambung dan beban) dibebaskan PPN, kecuali untuk rumah tangga dengan daya di atas 6.600 VA.",
+   "q": "Tagihan listrik rumah tangga 7.700 VA…",
+   "o": [
+    "terutang PPN",
+    "dibebaskan PPN",
+    "PPN 0%",
+    "bukan objek PPN"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-ppn-air",
+   "topic": "ppn",
+   "g": "B",
+   "tags": [
+    "ukpA"
+   ],
+   "src": "PP 49/2022 Pasal 8 ayat (4)",
+   "f": "Air bersih yang dibebaskan PPN tidak termasuk air minum yang diolah khusus dan dikemas (air minum isi ulang/kemasan).",
+   "q": "Penjualan air minum isi ulang…",
+   "o": [
+    "tidak termasuk air bersih yang dibebaskan",
+    "dibebaskan PPN",
+    "bukan objek PPN",
+    "PPN 0%"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-ppn-buku",
+   "topic": "ppn",
+   "g": "C",
+   "tags": [
+    "ukpA"
+   ],
+   "src": "PP 49/2022 Pasal 3 & 5",
+   "f": "Buku pelajaran umum, kitab suci, dan buku pelajaran agama dibebaskan PPN tanpa surat keterangan bebas.",
+   "q": "Pembebasan PPN atas kitab suci…",
+   "o": [
+    "tidak memerlukan SKB",
+    "memerlukan SKB dari KPP",
+    "harus diajukan tiap tahun",
+    "hanya untuk impor"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-ppn-mesin",
+   "topic": "ppn",
+   "g": "A",
+   "tags": [
+    "ukpB"
+   ],
+   "src": "PP 49/2022 Pasal 6 ayat (1) huruf a & Pasal 9",
+   "f": "Impor mesin dan peralatan pabrik (tanpa suku cadang) yang dipakai langsung menghasilkan BKP dibebaskan PPN dengan surat keterangan bebas.",
+   "q": "Pembebasan PPN impor mesin pabrik…",
+   "o": [
+    "memakai SKB dan tidak mencakup suku cadang",
+    "otomatis tanpa SKB termasuk suku cadang",
+    "hanya untuk eksportir",
+    "berupa tarif 0%"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-ppn-ibadah",
+   "topic": "ppn",
+   "g": "C",
+   "tags": [
+    "ukpA"
+   ],
+   "src": "PP 49/2022 Pasal 4 huruf a",
+   "f": "Jasa konstruksi untuk pembangunan tempat yang hanya untuk keperluan ibadah dibebaskan dari PPN.",
+   "q": "Kontraktor membangun masjid. PPN atas jasa konstruksinya…",
+   "o": [
+    "dibebaskan",
+    "12% normal",
+    "11% efektif",
+    "bukan JKP"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-ppn-retur",
+   "topic": "ppn",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PMK 81/2024 Pasal 286-288",
+   "f": "Retur BKP mengurangi Pajak Keluaran penjual dan Pajak Masukan pembeli; nota retur elektronik dibuat lewat Portal WP dan memperoleh persetujuan DJP.",
+   "q": "Nota retur di era Coretax dibuat…",
+   "o": [
+    "elektronik lewat Portal WP dan disetujui DJP",
+    "manual di kertas bermeterai",
+    "oleh penjual",
+    "cukup dengan email"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-ppn-retur-sama",
+   "topic": "ppn",
+   "g": "A",
+   "tags": [
+    "ukpB"
+   ],
+   "src": "PMK 81/2024 Pasal 286 ayat (4)",
+   "f": "Pengembalian BKP yang diganti dengan BKP sama (jumlah fisik, jenis, dan harga) dianggap tidak terjadi retur.",
+   "q": "BKP cacat ditukar barang identik dengan harga sama. Secara PPN…",
+   "o": [
+    "dianggap tidak terjadi pengembalian",
+    "wajib nota retur",
+    "wajib faktur baru",
+    "PM pembeli dibatalkan"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-ppn-ekspor-jasa",
+   "topic": "ppn",
+   "g": "A",
+   "tags": [
+    "ukpB"
+   ],
+   "src": "PMK 81/2024 Pasal 283-284",
+   "f": "Saat terutang PPN ekspor JKP adalah saat penggantian dicatat/diakui sebagai piutang atau penghasilan; dokumen ekspor JKP disamakan dengan Faktur Pajak.",
+   "q": "Saat terutang PPN atas ekspor jasa adalah saat…",
+   "o": [
+    "penggantian diakui sebagai piutang/penghasilan",
+    "uang diterima",
+    "kontrak ditandatangani",
+    "SPT dilaporkan"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-ppn-kripto",
+   "topic": "ppn",
+   "g": "A",
+   "tags": [
+    "ukpB",
+    "cfa"
+   ],
+   "src": "PMK 54/2025 Pasal I",
+   "f": "PMK 54/2025 menghapus ketentuan PPN dan PPh atas perdagangan aset kripto dari PMK 81/2024; pengaturannya kini berdiri sendiri (PMK 50/2025).",
+   "q": "Aturan pajak transaksi aset kripto di PMK 81/2024 kini…",
+   "o": [
+    "dihapus dan diatur dalam PMK tersendiri",
+    "tetap berlaku penuh",
+    "digabung ke PP 55/2022",
+    "diatur di PMK 141/2015"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-pph22-dihapus",
+   "topic": "pph_potput",
+   "g": "S",
+   "tags": [
+    "ukpC"
+   ],
+   "src": "PMK 54/2025 Pasal I angka 2-11",
+   "f": "PMK 54/2025 menghapus Bagian Kelima BAB VI PMK 81/2024 (Pasal 217-225 tentang pemungutan PPh 22).",
+   "q": "Pasal 217-225 PMK 81/2024 tentang PPh 22…",
+   "o": [
+    "dihapus oleh PMK 54/2025",
+    "diubah oleh PMK 1/2026",
+    "masih berlaku tanpa perubahan",
+    "dipindah ke PMK 168/2023"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-pph-ptkp",
+   "topic": "pph_op",
+   "g": "C",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "UU PPh Pasal 7 ayat (1)",
+   "f": "PTKP: diri Rp54 juta; kawin +Rp4,5 juta; istri yang penghasilannya digabung +Rp54 juta; tiap tanggungan +Rp4,5 juta (maks. 3).",
+   "q": "PTKP setahun untuk status K/1 adalah…",
+   "o": [
+    "Rp63.000.000",
+    "Rp58.500.000",
+    "Rp67.500.000",
+    "Rp54.000.000"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-pph-500jt",
+   "topic": "pph_op",
+   "g": "C",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "UU PPh Pasal 7 ayat (2a)",
+   "f": "WP OP dengan peredaran bruto tertentu tidak dikenai PPh atas bagian peredaran bruto sampai Rp500 juta setahun.",
+   "q": "Warung OP beromzet Rp480 juta setahun (PPh final UMKM). PPh-nya…",
+   "o": [
+    "Rp0",
+    "Rp2.400.000",
+    "Rp4.800.000",
+    "Rp1.200.000"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-pph-17",
+   "topic": "pph_op",
+   "g": "C",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "UU PPh Pasal 17 ayat (1) huruf a",
+   "f": "Lapisan tarif OP: 5% s.d. Rp60 juta; 15% >60–250 juta; 25% >250–500 juta; 30% >500 juta–5 miliar; 35% >5 miliar.",
+   "q": "Tarif untuk lapisan PKP di atas Rp250 juta s.d. Rp500 juta adalah…",
+   "o": [
+    "25%",
+    "15%",
+    "30%",
+    "35%"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-pph-badan",
+   "topic": "pph_badan",
+   "g": "C",
+   "tags": [
+    "ukpB",
+    "brevetC"
+   ],
+   "src": "UU PPh Pasal 17 ayat (1) huruf b",
+   "f": "Tarif PPh WP badan dalam negeri dan BUT adalah 22%.",
+   "q": "Tarif PPh badan umum adalah…",
+   "o": [
+    "22%",
+    "25%",
+    "20%",
+    "11%"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-pph-tanah",
+   "topic": "pph_op",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PMK 81/2024 Pasal 192 ayat (1)",
+   "f": "PPh final pengalihan tanah/bangunan: 0% ke pemerintah/BUMN penugasan untuk kepentingan umum; 1% rumah/rusun sederhana oleh developer; 2,5% selain itu.",
+   "q": "Developer menjual rumah sederhana. Tarif PPh final pengalihannya…",
+   "o": [
+    "1%",
+    "2,5%",
+    "0%",
+    "5%"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-pph-dire",
+   "topic": "pph_badan",
+   "g": "A",
+   "tags": [
+    "ukpC",
+    "cfa"
+   ],
+   "src": "PMK 81/2024 Pasal 202 ayat (1)",
+   "f": "Pengalihan real estat ke SPC atau KIK dalam skema KIK tertentu (DIRE) dikenai PPh final 0,5% dari bruto.",
+   "q": "PPh final atas pengalihan real estat ke KIK dalam skema DIRE…",
+   "o": [
+    "0,5%",
+    "2,5%",
+    "1%",
+    "5%"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-m-pasar",
+   "topic": "pph_badan",
+   "g": "S",
+   "tags": [
+    "ukpC",
+    "ca",
+    "acca"
+   ],
+   "src": "PMK 81/2024 Pasal 392 s.t.d.d. PMK 1/2026",
+   "f": "Pengalihan harta dalam penggabungan, peleburan, pemekaran, atau pengambilalihan pada dasarnya memakai nilai pasar; nilai buku boleh dipakai setelah persetujuan DJP.",
+   "q": "Merger dua PT dalam negeri ingin memakai nilai buku. Syarat utamanya…",
+   "o": [
+    "persetujuan Direktur Jenderal Pajak",
+    "cukup notulen RUPS",
+    "otomatis tanpa permohonan",
+    "izin OJK"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-m-6bln",
+   "topic": "pph_badan",
+   "g": "S",
+   "tags": [
+    "ukpC",
+    "ca",
+    "acca"
+   ],
+   "src": "PMK 81/2024 Pasal 393 ayat (1) s.t.d.d. PMK 1/2026",
+   "f": "Permohonan nilai buku diajukan paling lama 6 bulan setelah tanggal efektif penggabungan/peleburan/pemekaran/pengambilalihan, dilampiri alasan dan tujuan.",
+   "q": "Batas permohonan penggunaan nilai buku atas merger…",
+   "o": [
+    "6 bulan setelah tanggal efektif",
+    "sebelum akta ditandatangani",
+    "1 tahun setelah tanggal efektif",
+    "bersamaan SPT Tahunan"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-m-bpt",
+   "topic": "pph_badan",
+   "g": "S",
+   "tags": [
+    "ukpC",
+    "acca"
+   ],
+   "src": "PMK 81/2024 Pasal 393 ayat (2) s.t.d.d. PMK 1/2026",
+   "f": "Business purpose test: tujuan utama sinergi dan memperkuat permodalan, bukan penghindaran pajak; kegiatan usaha penerima harta tetap berlangsung minimal 4 tahun setelah tanggal efektif.",
+   "q": "Dalam business purpose test, usaha penerima harta harus berlangsung minimal…",
+   "o": [
+    "4 tahun setelah tanggal efektif",
+    "1 tahun",
+    "2 tahun",
+    "10 tahun"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-m-pemekaran",
+   "topic": "pph_badan",
+   "g": "SS",
+   "tags": [
+    "ukpC",
+    "acca",
+    "s2"
+   ],
+   "src": "PMK 81/2024 Pasal 392 ayat (6) s.t.d.d. PMK 1/2026",
+   "f": "Pemekaran dengan nilai buku antara lain untuk rencana IPO, pemisahan unit usaha syariah, tambahan modal PMA minimal Rp500 miliar, atau pembentukan holding BUMN.",
+   "q": "Pemekaran usaha bisa memakai nilai buku bila entitas hasil pemekaran mendapat tambahan modal PMA minimal…",
+   "o": [
+    "Rp500 miliar",
+    "Rp50 miliar",
+    "Rp100 miliar",
+    "Rp1 triliun"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-insentif-litbang",
+   "topic": "pph_badan",
+   "g": "S",
+   "tags": [
+    "ukpC",
+    "acca",
+    "s2"
+   ],
+   "src": "PMK 81/2024 Pasal 432",
+   "f": "Super deduction litbang: pengurangan penghasilan bruto paling tinggi 300%, terdiri dari 100% biaya ditambah tambahan paling tinggi 200%.",
+   "q": "Batas maksimal pengurangan bruto untuk kegiatan litbang tertentu adalah…",
+   "o": [
+    "300% dari biaya litbang",
+    "200%",
+    "150%",
+    "100%"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-insentif-padat",
+   "topic": "pph_badan",
+   "g": "S",
+   "tags": [
+    "ukpC",
+    "acca"
+   ],
+   "src": "PMK 81/2024 Pasal 423",
+   "f": "Investment allowance industri padat karya: pengurangan neto 60% dari investasi aktiva tetap (termasuk tanah), 10% per tahun selama 6 tahun, dengan minimal 300 tenaga kerja Indonesia.",
+   "q": "Industri padat karya berinvestasi Rp100 miliar. Pengurangan neto per tahun…",
+   "o": [
+    "Rp10 miliar selama 6 tahun",
+    "Rp60 miliar sekaligus",
+    "Rp30 miliar selama 2 tahun",
+    "Rp5 miliar selama 12 tahun"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-pbb-sektor",
+   "topic": "pbb_p5l",
+   "g": "A",
+   "tags": [
+    "ukpB"
+   ],
+   "src": "PMK 186/2019 Pasal 2",
+   "f": "Objek PBB diklasifikasikan: sektor perkebunan, perhutanan, pertambangan migas, pertambangan panas bumi, pertambangan minerba, dan sektor lainnya.",
+   "q": "Manakah yang termasuk klasifikasi objek PBB P5L?",
+   "o": [
+    "Sektor pertambangan untuk pengusahaan panas bumi",
+    "Sektor perdagangan eceran",
+    "Sektor perhotelan",
+    "Sektor perkotaan"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-pbb-njop",
+   "topic": "pbb_p5l",
+   "g": "A",
+   "tags": [
+    "ukpB"
+   ],
+   "src": "PMK 186/2019 Pasal 10-12",
+   "f": "NJOP adalah dasar pengenaan PBB, merupakan penjumlahan NJOP bumi dan NJOP bangunan; penilaian dilakukan oleh Penilai Pajak.",
+   "q": "NJOP PBB terdiri atas…",
+   "o": [
+    "NJOP bumi + NJOP bangunan",
+    "NJOP bumi saja",
+    "harga transaksi terakhir",
+    "nilai buku aset"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-pbb-areal",
+   "topic": "pbb_p5l",
+   "g": "A",
+   "tags": [
+    "ukpB"
+   ],
+   "src": "PMK 186/2019 Pasal 14 ayat (1)",
+   "f": "Bumi PBB perkebunan dibagi menjadi areal produktif, belum produktif, tidak produktif, pengaman, dan emplasemen.",
+   "q": "Areal yang dipakai untuk bangunan dan fasilitas penunjang di perkebunan disebut areal…",
+   "o": [
+    "emplasemen",
+    "pengaman",
+    "belum produktif",
+    "tidak produktif"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-pbb-lainnya",
+   "topic": "pbb_p5l",
+   "g": "S",
+   "tags": [
+    "ukpB",
+    "ukpC"
+   ],
+   "src": "PMK 186/2019 Pasal 8 s.t.d.d. PMK 234/2022",
+   "f": "Bumi PBB sektor lainnya mencakup perairan untuk perikanan tangkap, budidaya ikan, jaringan pipa, jaringan kabel, serta fasilitas terapung seperti FSO, FPSO, dan FSRU.",
+   "q": "Perairan yang dipakai untuk FPSO termasuk objek PBB sektor…",
+   "o": [
+    "lainnya",
+    "pertambangan migas",
+    "perkotaan",
+    "perhutanan"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-pbb-kebun",
+   "topic": "pbb_p5l",
+   "g": "A",
+   "tags": [
+    "ukpB"
+   ],
+   "src": "PMK 186/2019 Pasal 3 ayat (2)",
+   "f": "Kawasan perkebunan meliputi areal izin usaha perkebunan/HGU dan areal di luarnya yang merupakan satu kesatuan dan secara fisik tidak terpisahkan.",
+   "q": "Areal di luar HGU yang terhubung jalan dan dipakai untuk usaha kebun yang sama…",
+   "o": [
+    "termasuk kawasan perkebunan",
+    "objek PBB-P2",
+    "bukan objek PBB",
+    "objek PBB sektor lainnya"
+   ],
+   "a": 0
+  }
+ ],
+ "compliance": [
+  {
+   "template": "unifikasi",
+   "t": "Jasa outsourcing satpam dari PT {V} (fee manajemen saja)",
+   "c": "p23",
+   "min": 5000000,
+   "max": 40000000,
+   "why": "Jasa penyedia tenaga kerja: PPh 23 2% atas fee; gaji pekerja yang dibuktikan dikeluarkan dari bruto (PMK 141/2015)."
+  },
+  {
+   "template": "unifikasi",
+   "t": "Jasa event organizer gathering dari CV {V}",
+   "c": "p23",
+   "min": 10000000,
+   "max": 80000000,
+   "why": "Jasa penyelenggara kegiatan (event organizer) termasuk jasa lain PPh 23 2% (PMK 141/2015)."
+  },
+  {
+   "template": "unifikasi",
+   "t": "Jasa penerjemahan kontrak oleh PT {V}",
+   "c": "p23",
+   "min": 2000000,
+   "max": 20000000,
+   "why": "Jasa penerjemahan termasuk jasa lain PPh 23 2% (PMK 141/2015)."
+  },
+  {
+   "template": "unifikasi",
+   "t": "Sewa gudang dari PT {V}",
+   "c": "p42",
+   "min": 30000000,
+   "max": 300000000,
+   "why": "Sewa tanah/bangunan: PPh 4(2) final 10% dari bruto."
+  },
+  {
+   "template": "unifikasi",
+   "t": "Fee tenaga ahli dari {F} (tanpa SKD)",
+   "c": "p26",
+   "min": 20000000,
+   "max": 200000000,
+   "why": "Imbalan jasa kepada WP luar negeri tanpa SKD: PPh 26 20% dari bruto."
+  },
+  {
+   "template": "unifikasi",
+   "t": "Pembelian alat tulis dari toko {V}",
+   "c": "no",
+   "min": 1000000,
+   "max": 10000000,
+   "why": "Pembelian barang bukan objek PPh 23 jasa lain."
+  },
+  {
+   "template": "unifikasi",
+   "t": "Jasa sertifikasi ISO oleh PT {V}",
+   "c": "p23",
+   "min": 10000000,
+   "max": 60000000,
+   "why": "Jasa sertifikasi termasuk jasa lain PPh 23 2% (PMK 141/2015)."
+  },
+  {
+   "template": "ppn",
+   "t": "Ekspor jasa konsultansi ke klien di {F}",
+   "c": "pk0",
+   "min": 100000000,
+   "max": 800000000,
+   "why": "Ekspor JKP dikenai PPN 0%; saat terutang saat penggantian diakui sebagai piutang/penghasilan (PMK 81/2024 Pasal 283)."
+  },
+  {
+   "template": "ppn",
+   "t": "PM atas jamuan makan klien di restoran {V}",
+   "c": "pmx",
+   "min": 2000000,
+   "max": 20000000,
+   "why": "PM atas pengeluaran yang tidak berhubungan langsung dengan kegiatan usaha tidak dapat dikreditkan (UU PPN Pasal 9 ayat (8))."
+  },
+  {
+   "template": "ppn",
+   "t": "Penyerahan barang dagangan non-mewah ke PT {V}",
+   "c": "pk",
+   "min": 50000000,
+   "max": 500000000,
+   "why": "BKP non-mewah: 12% × DPP 11/12 = efektif 11% (PMK 131/2024)."
+  },
+  {
+   "template": "ppn",
+   "t": "PM atas bahan baku dari PT {V}",
+   "c": "pmk",
+   "min": 50000000,
+   "max": 400000000,
+   "why": "PM atas perolehan bahan baku untuk penyerahan terutang dapat dikreditkan."
+  },
+  {
+   "template": "op",
+   "t": "Fasilitas keanggotaan golf dari kantor",
+   "c": "net",
+   "why": "Golf tidak termasuk natura olahraga yang dikecualikan, sehingga objek PPh tarif umum (PMK 66/2023)."
+  },
+  {
+   "template": "op",
+   "t": "Laptop dan pulsa kerja dari kantor",
+   "c": "no",
+   "why": "Peralatan dan fasilitas kerja dikecualikan dari objek PPh (Lampiran PMK 66/2023)."
+  },
+  {
+   "template": "op",
+   "t": "Bingkisan Lebaran dari kantor untuk semua pegawai",
+   "c": "no",
+   "why": "Bingkisan hari raya keagamaan bagi seluruh pegawai dikecualikan dari objek PPh (Lampiran PMK 66/2023)."
+  },
+  {
+   "template": "op",
+   "t": "Penjualan rumah pribadi kepada {P}",
+   "c": "fin",
+   "why": "Pengalihan hak atas tanah/bangunan dikenai PPh final 2,5% (PMK 81/2024 Pasal 192)."
+  },
+  {
+   "template": "badan",
+   "t": "Biaya makan siang di kantor untuk seluruh pegawai",
+   "c": "nil",
+   "why": "Natura makanan bagi seluruh pegawai dapat dibiayakan pemberi kerja; tidak perlu koreksi."
+  },
+  {
+   "template": "badan",
+   "t": "Penghasilan bunga deposito (sudah PPh final)",
+   "c": "neg",
+   "why": "Penghasilan yang dikenai PPh final dikeluarkan dari penghitungan PPh tarif umum (penyesuaian fiskal negatif)."
+  },
+  {
+   "template": "badan",
+   "t": "Tambahan pengurangan bruto super deduction litbang",
+   "c": "neg",
+   "why": "Tambahan pengurangan penghasilan bruto litbang (s.d. 200%) diberikan melalui penyesuaian fiskal negatif (PMK 81/2024 Pasal 432)."
+  },
+  {
+   "template": "badan",
+   "t": "Sanksi bunga STP PPh Pasal 25",
+   "c": "pos",
+   "why": "Sanksi administrasi pajak tidak dapat dibiayakan (UU PPh Pasal 9 ayat (1) huruf k)."
+  }
+ ],
+ "ics": [
+  {
+   "id": "raka",
+   "n": "Raka Pradipta",
+   "role": "Konsultan PPh 21 & payroll",
+   "spec": [
+    "pph_potput",
+    "pph_op"
+   ],
+   "grade": "B",
+   "stats": {
+    "ANL": 30,
+    "TEL": 34,
+    "KOM": 28,
+    "KAR": 24,
+    "INT": 30,
+    "NET": 26,
+    "STA": 30
+   },
+   "comm": 0.2,
+   "loc": "kafe",
+   "days": [
+    0,
+    2,
+    4
+   ],
+   "likes": [
+    "g_kopi",
+    "g_kue"
+   ],
+   "look": {
+    "g": "m",
+    "hair": "spiky",
+    "hc": "#2b1d14",
+    "skin": "#c99872",
+    "eye": "#3b2a1a",
+    "suit": "#3f6e8c",
+    "tie": "#e8b04a"
+   },
+   "bio": "Teman satu angkatan Brevet. Hafal tabel TER di luar kepala dan selalu memesan kopi tubruk.",
+   "lines": {
+    "meet": "Eh, kamu juga ngopi di sini? Duduk sini, aku lagi pusing hitung PPh 21 klien.",
+    "r20": "Enak ngobrol sama kamu. Lain kali kalau ada kasus payroll, kabari aku ya.",
+    "r50": "Kalau suatu hari kamu bikin firma, ajak aku. Aku serius.",
+    "r80": "Aku bawa klien grup ritel besar. Mereka mau kita pegang semua payroll-nya.",
+    "r100": "Ini jam tangan kakekku. Dia akuntan pajak pertama di keluarga kami. Sekarang punyamu."
+   },
+   "gift100": "jam_partner"
+  },
+  {
+   "id": "nadia",
+   "n": "Nadia Halim",
+   "role": "Eks Account Representative, spesialis PPN",
+   "spec": [
+    "ppn",
+    "kup_pp"
+   ],
+   "grade": "A",
+   "stats": {
+    "ANL": 40,
+    "TEL": 46,
+    "KOM": 32,
+    "KAR": 28,
+    "INT": 44,
+    "NET": 30,
+    "STA": 28
+   },
+   "comm": 0.25,
+   "loc": "tokobuku",
+   "days": [
+    1,
+    3,
+    5
+   ],
+   "likes": [
+    "g_buku",
+    "g_teh"
+   ],
+   "look": {
+    "g": "f",
+    "hair": "hijab",
+    "hc": "#000000",
+    "skin": "#e2b48c",
+    "eye": "#3b2a1a",
+    "suit": "#5a4a7a",
+    "tie": "#c9a227",
+    "hij": "#2f6f73",
+    "glasses": true
+   },
+   "bio": "Lima tahun jadi AR di KPP Madya sebelum pindah ke konsultan. Rajin membaca PMK baru di toko buku tiap pekan.",
+   "lines": {
+    "meet": "Kamu cari buku PPN juga? Yang ini sudah usang, pakai yang edisi Coretax.",
+    "r20": "Kamu cepat paham. Aku suka diskusi seperti ini.",
+    "r50": "Aku bosan di firma lama. Kalau kamu buka firma sendiri, aku mau jadi partner PPN-mu.",
+    "r80": "Ada grup manufaktur yang restitusinya macet tiga tahun. Mereka percaya pada kita.",
+    "r100": "Pena ini kupakai menandatangani SPT pertamaku sebagai AR. Kurasa kamu yang pantas memakainya sekarang."
+   },
+   "gift100": "pena_ttd"
+  },
+  {
+   "id": "bima",
+   "n": "Bima Santoso",
+   "role": "Kuasa hukum Pengadilan Pajak",
+   "spec": [
+    "kup_pp",
+    "etika"
+   ],
+   "grade": "A",
+   "stats": {
+    "ANL": 38,
+    "TEL": 30,
+    "KOM": 46,
+    "KAR": 42,
+    "INT": 40,
+    "NET": 34,
+    "STA": 44
+   },
+   "comm": 0.25,
+   "loc": "gym",
+   "days": [
+    0,
+    3,
+    5
+   ],
+   "likes": [
+    "g_tiket",
+    "g_kopi"
+   ],
+   "look": {
+    "g": "m",
+    "hair": "short",
+    "hc": "#1a1a1a",
+    "skin": "#a87452",
+    "eye": "#2a1a0a",
+    "suit": "#2b2b2b",
+    "tie": "#b03a2e",
+    "beard": true
+   },
+   "bio": "Petinju amatir yang jadi kuasa hukum. Menurutnya sidang pajak dan ring tinju sama: siapa siap, dia menang.",
+   "lines": {
+    "meet": "Mau sparring? Atau mau dengar cerita sidang banding minggu lalu?",
+    "r20": "Kamu punya naluri litigator. Latih terus.",
+    "r50": "Firma butuh orang yang berani di ruang sidang. Itu aku.",
+    "r80": "Klien BUMN minta kita tangani PK mereka. Ini perkara besar.",
+    "r100": "Dasi ini selalu kupakai saat menang. Sekarang giliranmu."
+   },
+   "gift100": "dasi_hakim"
+  },
+  {
+   "id": "clara",
+   "n": "Clara Wijaya",
+   "role": "Ekonom transfer pricing",
+   "spec": [
+    "pph_badan_intl"
+   ],
+   "grade": "S",
+   "stats": {
+    "ANL": 58,
+    "TEL": 52,
+    "KOM": 44,
+    "KAR": 50,
+    "INT": 46,
+    "NET": 48,
+    "STA": 34
+   },
+   "comm": 0.3,
+   "loc": "jazz",
+   "days": [
+    2,
+    4,
+    5
+   ],
+   "likes": [
+    "g_tiket",
+    "g_batik"
+   ],
+   "look": {
+    "g": "f",
+    "hair": "long",
+    "hc": "#3a2416",
+    "skin": "#e9c2a0",
+    "eye": "#4b2e1f",
+    "suit": "#7a2e3a",
+    "tie": "#e0b84f"
+   },
+   "bio": "Lulusan ekonomi luar negeri, penggemar jazz. Mengerjakan benchmarking sambil mendengarkan saksofon.",
+   "lines": {
+    "meet": "Musiknya bagus, kan? Duduklah. Kamu konsultan juga?",
+    "r20": "Analisismu rapi. Jarang ada yang paham arm's length secepat itu.",
+    "r50": "Aku mau membangun praktik TP yang serius. Bersamamu, mungkin.",
+    "r80": "Grup multinasional Eropa mau kita siapkan Master File dan APA mereka.",
+    "r100": "Ini setelan pertamaku saat presentasi ke otoritas pajak asing. Kamu pantas memakainya."
+   },
+   "gift100": "jas_bigfour"
+  },
+  {
+   "id": "ayu",
+   "n": "Ayu Lestari, ADIT",
+   "role": "Pakar pajak internasional",
+   "spec": [
+    "pajak_intl",
+    "adv_global"
+   ],
+   "grade": "S",
+   "stats": {
+    "ANL": 56,
+    "TEL": 46,
+    "KOM": 54,
+    "KAR": 48,
+    "INT": 50,
+    "NET": 60,
+    "STA": 36
+   },
+   "comm": 0.3,
+   "loc": "lounge",
+   "days": [
+    1,
+    4
+   ],
+   "likes": [
+    "g_batik",
+    "g_bunga"
+   ],
+   "look": {
+    "g": "f",
+    "hair": "bun",
+    "hc": "#1a120c",
+    "skin": "#d9a77d",
+    "eye": "#2a1a0a",
+    "suit": "#14213d",
+    "tie": "#e0b84f",
+    "glasses": true
+   },
+   "bio": "Pemegang ADIT yang sering bolak-balik Jakarta–Singapura. Paham P3B seperti membaca peta.",
+   "lines": {
+    "meet": "Delay lagi penerbangannya. Kamu yang tadi presentasi soal P3B, bukan?",
+    "r20": "Pertanyaanmu tajam. Kita perlu lebih sering bertukar pikiran.",
+    "r50": "Jaringan internasionalku butuh rumah. Firmamu bisa jadi rumah itu.",
+    "r80": "Ada sengketa MAP antar tiga negara. Kliennya mau kita yang memimpin.",
+    "r100": "Pena ini hadiah dari delegasi perundingan P3B. Kurasa ia ingin berpindah tangan."
+   },
+   "gift100": "pena_diplomat"
+  },
+  {
+   "id": "yusuf",
+   "n": "Yusuf Hakim, CA, CPA",
+   "role": "Auditor & akuntan pajak",
+   "spec": [
+    "akuntansi",
+    "pph_badan"
+   ],
+   "grade": "A",
+   "stats": {
+    "ANL": 48,
+    "TEL": 50,
+    "KOM": 30,
+    "KAR": 26,
+    "INT": 48,
+    "NET": 28,
+    "STA": 30
+   },
+   "comm": 0.22,
+   "loc": "catur",
+   "days": [
+    0,
+    2,
+    5
+   ],
+   "likes": [
+    "g_catur",
+    "g_teh"
+   ],
+   "look": {
+    "g": "m",
+    "hair": "side",
+    "hc": "#2b2b2b",
+    "skin": "#d6a07a",
+    "eye": "#3b2a1a",
+    "suit": "#3a4a5e",
+    "tie": "#2f6f73",
+    "glasses": true,
+    "age": "o"
+   },
+   "bio": "Partner KAP kecil yang lebih sering terlihat di klub catur. Selalu berpikir tiga langkah ke depan.",
+   "lines": {
+    "meet": "Skak. Ah, maaf, kamu mau main? Atau mau tanya soal penyesuaian fiskal?",
+    "r20": "Langkahmu bagus. Dalam akuntansi pun begitu: rapi dan terukur.",
+    "r50": "KAP-ku terlalu kecil. Kalau kamu bentuk firma, aku bawa klien audit.",
+    "r80": "Konglomerat keluarga butuh tax due diligence sebelum IPO. Kita yang pegang.",
+    "r100": "Laptop ini menyimpan template kertas kerja 20 tahun. Pakailah."
+   },
+   "gift100": "laptop_coretax"
+  },
+  {
+   "id": "dewi",
+   "n": "Dewi Anggraini",
+   "role": "Spesialis PBB P5L & sektor SDA",
+   "spec": [
+    "pbb_p5l",
+    "pph_badan"
+   ],
+   "grade": "B",
+   "stats": {
+    "ANL": 34,
+    "TEL": 40,
+    "KOM": 30,
+    "KAR": 28,
+    "INT": 36,
+    "NET": 30,
+    "STA": 46
+   },
+   "comm": 0.2,
+   "loc": "kebun",
+   "days": [
+    3,
+    5
+   ],
+   "likes": [
+    "g_bunga",
+    "g_kue"
+   ],
+   "look": {
+    "g": "f",
+    "hair": "pony",
+    "hc": "#4a2a14",
+    "skin": "#c58b62",
+    "eye": "#3b2a1a",
+    "suit": "#3d6b4a",
+    "tie": "#e8b04a"
+   },
+   "bio": "Tumbuh di keluarga pekebun sawit. Paham beda areal emplasemen dan areal pengaman dari pengalaman lapangan.",
+   "lines": {
+    "meet": "Kamu juga suka pasar tani? Aku baru pulang dari survei kebun.",
+    "r20": "Kamu mau dengar cerita soal NJOP kebun? Banyak yang tak terduga.",
+    "r50": "Klien tambang dan kebun butuh firma yang paham lapangan. Ayo kita bangun.",
+    "r80": "Grup tambang nikel minta kita tangani PBB P5L dan sengketanya.",
+    "r100": "Sepatu lapanganku sudah menempuh ribuan hektar. Sekarang untukmu."
+   },
+   "gift100": "sepatu_lari"
+  },
+  {
+   "id": "hendra",
+   "n": "Hendra Gunawan",
+   "role": "Eks pemeriksa pajak senior",
+   "spec": [
+    "kup_pp",
+    "pph_badan"
+   ],
+   "grade": "S",
+   "stats": {
+    "ANL": 54,
+    "TEL": 56,
+    "KOM": 40,
+    "KAR": 36,
+    "INT": 58,
+    "NET": 44,
+    "STA": 30
+   },
+   "comm": 0.28,
+   "loc": "golf",
+   "days": [
+    1,
+    5
+   ],
+   "likes": [
+    "g_kopi",
+    "g_catur"
+   ],
+   "look": {
+    "g": "m",
+    "hair": "slick",
+    "hc": "#8a8a8a",
+    "skin": "#d6a07a",
+    "eye": "#3b2a1a",
+    "suit": "#2b2b2b",
+    "tie": "#5a4a7a",
+    "age": "o"
+   },
+   "bio": "Tiga puluh tahun sebagai pemeriksa. Kini pensiun dan berlatih golf, tapi tetap hafal pola koreksi.",
+   "lines": {
+    "meet": "Ayunanmu kaku. Santai saja, seperti menyusun tanggapan SPHP.",
+    "r20": "Kamu mengingatkanku pada pemeriksa muda yang jujur. Itu langka.",
+    "r50": "Aku belum mau pensiun total. Firmamu butuh orang yang tahu cara berpikir pemeriksa.",
+    "r80": "Grup properti menghadapi pemeriksaan lima tahun pajak. Mereka minta kita.",
+    "r100": "Kacamata ini menemaniku membaca ribuan berkas. Semoga jeli juga di matamu."
+   },
+   "gift100": "kac_hakim_agung"
+  }
+ ],
+ "specials": [
+  {
+   "id": "darto",
+   "n": "Pak Darto",
+   "job": "satpam",
+   "grade": "C",
+   "trait": "Mata Elang: peluang konsekuensi tertunda turun",
+   "loc": "pasar",
+   "cond": {
+    "quest": "q-satpam"
+   },
+   "challenge": null,
+   "look": {
+    "g": "m",
+    "hair": "short",
+    "hc": "#1a1a1a",
+    "skin": "#a87452",
+    "eye": "#2a1a0a",
+    "suit": "#2d3b55",
+    "tie": "#2d3b55",
+    "beard": true
+   },
+   "bio": "Satpam kompleks yang penasaran kenapa gajinya dipotong PPh 21."
+  },
+  {
+   "id": "sri",
+   "n": "Bu Sri",
+   "job": "kantin",
+   "grade": "C",
+   "trait": "Masakan Rumah: jam kerja +0,5 di kantor",
+   "loc": "pasar",
+   "cond": {
+    "quest": "q-kantin"
+   },
+   "challenge": null,
+   "look": {
+    "g": "f",
+    "hair": "hijab",
+    "hc": "#000000",
+    "skin": "#c58b62",
+    "eye": "#3b2a1a",
+    "suit": "#b5651d",
+    "tie": "#e8b04a",
+    "hij": "#b03a2e",
+    "age": "o"
+   },
+   "bio": "Pemilik warung nasi yang bon-bonnya selalu rapi."
+  },
+  {
+   "id": "ujang",
+   "n": "Mas Ujang",
+   "job": "ob",
+   "grade": "C",
+   "trait": "Kopi Racikan: hati +1 di sidang",
+   "loc": "kafe",
+   "cond": {
+    "mini": "blitz",
+    "score": 6
+   },
+   "challenge": null,
+   "look": {
+    "g": "m",
+    "hair": "spiky",
+    "hc": "#1a1a1a",
+    "skin": "#a87452",
+    "eye": "#2a1a0a",
+    "suit": "#5a5a5a",
+    "tie": "#5a5a5a"
+   },
+   "bio": "Barista kafe yang ingin kerja kantoran."
+  },
+  {
+   "id": "wati",
+   "n": "Bu Wati",
+   "job": "kebersihan",
+   "grade": "C",
+   "trait": "Kinclong: prestise kantor naik",
+   "loc": "pasar",
+   "cond": {
+    "level": 5
+   },
+   "challenge": {
+    "facts": [
+     "f-ppn-pokok",
+     "f-ppn-air"
+    ]
+   },
+   "look": {
+    "g": "f",
+    "hair": "bun",
+    "hc": "#3a2a1a",
+    "skin": "#c58b62",
+    "eye": "#3b2a1a",
+    "suit": "#2f6f73",
+    "tie": "#2f6f73",
+    "age": "o"
+   },
+   "bio": "Petugas kebersihan pasar yang hafal barang apa saja yang bebas PPN."
+  },
+  {
+   "id": "slamet",
+   "n": "Pak Slamet",
+   "job": "sopir",
+   "grade": "C",
+   "trait": "Jalan Tikus: jam kerja +0,5",
+   "loc": "mall",
+   "cond": {
+    "vehicle": 3
+   },
+   "challenge": {
+    "facts": [
+     "f-kup-setor"
+    ]
+   },
+   "look": {
+    "g": "m",
+    "hair": "side",
+    "hc": "#2b2b2b",
+    "skin": "#a87452",
+    "eye": "#2a1a0a",
+    "suit": "#3a3a3a",
+    "tie": "#3a3a3a",
+    "age": "o"
+   },
+   "bio": "Sopir taksi daring yang hafal setiap jalan pintas Jakarta."
+  },
+  {
+   "id": "lina",
+   "n": "Mbak Lina",
+   "job": "resepsionis",
+   "grade": "B",
+   "trait": "Senyum Ramah: +1 klien per hari",
+   "loc": "mall",
+   "cond": {
+    "rep": 40
+   },
+   "challenge": {
+    "facts": [
+     "f-kup-nik",
+     "f-kup-nitku"
+    ]
+   },
+   "look": {
+    "g": "f",
+    "hair": "long",
+    "hc": "#2b1d14",
+    "skin": "#e2b48c",
+    "eye": "#3b2a1a",
+    "suit": "#c94f6d",
+    "tie": "#e0b84f"
+   },
+   "bio": "Pramuniaga butik yang ingat nama setiap pelanggan."
+  },
+  {
+   "id": "dina",
+   "n": "Dina Rahma",
+   "job": "admin",
+   "grade": "B",
+   "trait": "Rapi Jali: +1 cek ulang di kepatuhan",
+   "loc": "kampus",
+   "cond": {
+    "mini": "sortir",
+    "score": 80
+   },
+   "challenge": null,
+   "look": {
+    "g": "f",
+    "hair": "bob",
+    "hc": "#1a1a1a",
+    "skin": "#e2b48c",
+    "eye": "#3b2a1a",
+    "suit": "#3f6e8c",
+    "tie": "#c9a227",
+    "glasses": true
+   },
+   "bio": "Mahasiswi akuntansi yang tak tahan melihat berkas berantakan."
+  },
+  {
+   "id": "sinta",
+   "n": "Sinta Maharani",
+   "job": "marketing",
+   "grade": "A",
+   "trait": "Proposal Emas: kualitas proposal & fee naik",
+   "loc": "lounge",
+   "cond": {
+    "quest": "q-arisan"
+   },
+   "challenge": null,
+   "look": {
+    "g": "f",
+    "hair": "long",
+    "hc": "#5a2a14",
+    "skin": "#e9c2a0",
+    "eye": "#4b2e1f",
+    "suit": "#7a2e3a",
+    "tie": "#e0b84f"
+   },
+   "bio": "Pemasar yang bisa mengubah daftar klien jadi daftar tunggu."
+  },
+  {
+   "id": "bayu",
+   "n": "Bayu Pratama",
+   "job": "it",
+   "grade": "B",
+   "trait": "Coretax Whisperer: kepatuhan −0,5 jam",
+   "loc": "kampus",
+   "cond": {
+    "quest": "q-coretax"
+   },
+   "challenge": null,
+   "look": {
+    "g": "m",
+    "hair": "spiky",
+    "hc": "#1a1a1a",
+    "skin": "#c99872",
+    "eye": "#3b2a1a",
+    "suit": "#2b2b2b",
+    "tie": "#3f6e8c",
+    "glasses": true
+   },
+   "bio": "Programmer yang menulis skrip rekonsiliasi faktur untuk hobi."
+  },
+  {
+   "id": "rina",
+   "n": "Rina Kusuma, S.H.",
+   "job": "legal",
+   "grade": "A",
+   "trait": "Pasal Hafal: +1 kesabaran pemeriksa & +1 hati sidang",
+   "loc": "kampus",
+   "cond": {
+    "quest": "q-litbang"
+   },
+   "challenge": null,
+   "look": {
+    "g": "f",
+    "hair": "hijab",
+    "hc": "#000000",
+    "skin": "#d9a77d",
+    "eye": "#2a1a0a",
+    "suit": "#14213d",
+    "tie": "#c9a227",
+    "hij": "#3a4a5e"
+   },
+   "bio": "Lulusan hukum yang hafal nomor pasal UU KUP di luar kepala."
+  },
+  {
+   "id": "hana",
+   "n": "Hana Lim",
+   "job": "hr",
+   "grade": "B",
+   "trait": "Talent Scout: peluang kandidat headhunter grade tinggi naik",
+   "loc": "jazz",
+   "cond": {
+    "specials": 3
+   },
+   "challenge": {
+    "facts": [
+     "f-21-kategori",
+     "f-21-jabatan"
+    ]
+   },
+   "look": {
+    "g": "f",
+    "hair": "bob",
+    "hc": "#1a1a1a",
+    "skin": "#e9c2a0",
+    "eye": "#3b2a1a",
+    "suit": "#5a4a7a",
+    "tie": "#e8b04a"
+   },
+   "bio": "Rekruter yang bisa menilai orang dari cara mereka memesan minuman."
+  },
+  {
+   "id": "oki",
+   "n": "Oki Saputra",
+   "job": "finance",
+   "grade": "B",
+   "trait": "Hemat Pangkal Kaya: biaya bulanan kantor turun",
+   "loc": "arcade",
+   "cond": {
+    "mini": "calc",
+    "score": 5
+   },
+   "challenge": null,
+   "look": {
+    "g": "m",
+    "hair": "short",
+    "hc": "#1a1a1a",
+    "skin": "#c99872",
+    "eye": "#3b2a1a",
+    "suit": "#3d6b4a",
+    "tie": "#e0b84f"
+   },
+   "bio": "Juara lomba hitung cepat yang kini mencari kerja tetap."
+  },
+  {
+   "id": "jo",
+   "n": "Jonathan \"Jo\"",
+   "job": "associate",
+   "grade": "C",
+   "trait": "Semangat Junior: XP tim +50%",
+   "loc": "kampus",
+   "cond": {
+    "quest": "q-klinik"
+   },
+   "challenge": null,
+   "look": {
+    "g": "m",
+    "hair": "spiky",
+    "hc": "#3a2416",
+    "skin": "#e2b48c",
+    "eye": "#3b2a1a",
+    "suit": "#3f6e8c",
+    "tie": "#b03a2e"
+   },
+   "bio": "Relawan klinik pajak kampus yang selalu ingin belajar."
+  },
+  {
+   "id": "maya",
+   "n": "Maya Kartika",
+   "job": "senior",
+   "grade": "B",
+   "trait": "Teliti Ganda: peluang sukses delegasi kepatuhan +10%",
+   "loc": "tokobuku",
+   "cond": {
+    "clues": 15
+   },
+   "challenge": {
+    "facts": [
+     "f-23-bruto",
+     "f-23-katering"
+    ]
+   },
+   "look": {
+    "g": "f",
+    "hair": "pony",
+    "hc": "#1a120c",
+    "skin": "#e2b48c",
+    "eye": "#3b2a1a",
+    "suit": "#2f6f73",
+    "tie": "#c9a227",
+    "glasses": true
+   },
+   "bio": "Senior associate yang meninggalkan Big Four karena lelah lembur."
+  },
+  {
+   "id": "teguh",
+   "n": "Teguh Wibowo",
+   "job": "manager",
+   "grade": "A",
+   "trait": "Negosiator: fee +5%",
+   "loc": "golf",
+   "cond": {
+    "cert": "ukpB"
+   },
+   "challenge": {
+    "facts": [
+     "f-kup-keberatan",
+     "f-kup-denda-kbr",
+     "f-kup-banding"
+    ]
+   },
+   "look": {
+    "g": "m",
+    "hair": "slick",
+    "hc": "#2b2b2b",
+    "skin": "#d6a07a",
+    "eye": "#3b2a1a",
+    "suit": "#2b2b2b",
+    "tie": "#5a4a7a"
+   },
+   "bio": "Manajer pajak yang dikenal sabar menghadapi pemeriksa paling keras."
+  },
+  {
+   "id": "laras",
+   "n": "Larasati Dewi",
+   "job": "director",
+   "grade": "S",
+   "trait": "Visioner: peluang tugas naik satu grade",
+   "loc": "lounge",
+   "cond": {
+    "quest": "q-merger"
+   },
+   "challenge": null,
+   "look": {
+    "g": "f",
+    "hair": "bun",
+    "hc": "#2b1d14",
+    "skin": "#e9c2a0",
+    "eye": "#4b2e1f",
+    "suit": "#14213d",
+    "tie": "#e0b84f",
+    "glasses": true
+   },
+   "bio": "Mantan direktur pajak grup konglomerat yang mencari tantangan baru."
+  },
+  {
+   "id": "kenzo",
+   "n": "Kenzo Pratama",
+   "job": "tp",
+   "grade": "S",
+   "trait": "Benchmark Master: kualitas tugas TP naik",
+   "loc": "jazz",
+   "cond": {
+    "aff": {
+     "clara": 60
+    }
+   },
+   "challenge": {
+    "facts": [
+     "f-m-bpt"
+    ]
+   },
+   "look": {
+    "g": "m",
+    "hair": "side",
+    "hc": "#1a1a1a",
+    "skin": "#e2b48c",
+    "eye": "#3b2a1a",
+    "suit": "#3a4a5e",
+    "tie": "#2f6f73"
+   },
+   "bio": "Analis TP didikan Clara yang terobsesi pada database pembanding."
+  },
+  {
+   "id": "puspa",
+   "n": "Puspa Anindita",
+   "job": "intl",
+   "grade": "SS",
+   "trait": "Jaringan Treaty: fee tugas internasional +10%",
+   "loc": "lounge",
+   "cond": {
+    "quest": "q-konferensi"
+   },
+   "challenge": null,
+   "look": {
+    "g": "f",
+    "hair": "long",
+    "hc": "#1a120c",
+    "skin": "#d9a77d",
+    "eye": "#2a1a0a",
+    "suit": "#7a2e3a",
+    "tie": "#e0b84f"
+   },
+   "bio": "Negosiator P3B muda yang memilih dunia praktik."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "kac_baca",
+   "n": "Kacamata Baca Biasa",
+   "slot": "kacamata",
+   "r": "common",
+   "st": {
+    "ANL": 1
+   },
+   "tr": [],
+   "p": 250000,
+   "d": "Cukup untuk membaca SPT di kereta."
+  },
+  {
+   "id": "dasi_polos",
+   "n": "Dasi Polos",
+   "slot": "dasi",
+   "r": "common",
+   "st": {
+    "KAR": 1
+   },
+   "tr": [],
+   "p": 150000,
+   "d": "Warna navy aman untuk segala suasana."
+  },
+  {
+   "id": "jas_rak",
+   "n": "Blazer Siap Pakai",
+   "slot": "jas",
+   "r": "common",
+   "st": {
+    "KAR": 1,
+    "KOM": 1
+   },
+   "tr": [],
+   "p": 600000,
+   "d": "Agak longgar di bahu, tapi rapi."
+  },
+  {
+   "id": "kemeja_putih",
+   "n": "Kemeja Putih Katun",
+   "slot": "kemeja",
+   "r": "common",
+   "st": {
+    "KOM": 1
+   },
+   "tr": [],
+   "p": 200000,
+   "d": "Wajib punya minimal tiga."
+  },
+  {
+   "id": "jam_digital",
+   "n": "Jam Digital",
+   "slot": "jam",
+   "r": "common",
+   "st": {
+    "TEL": 1
+   },
+   "tr": [],
+   "p": 180000,
+   "d": "Alarm tanggal 15 dan 20 sudah diatur."
+  },
+  {
+   "id": "pena_biru",
+   "n": "Pulpen Biru",
+   "slot": "pena",
+   "r": "common",
+   "st": {
+    "TEL": 1
+   },
+   "tr": [],
+   "p": 20000,
+   "d": "Hilang paling cepat di antara semua barang."
+  },
+  {
+   "id": "hp_bekas",
+   "n": "Ponsel Bekas",
+   "slot": "ponsel",
+   "r": "common",
+   "st": {
+    "NET": 1
+   },
+   "tr": [],
+   "p": 900000,
+   "d": "Baterainya kuat setengah hari."
+  },
+  {
+   "id": "laptop_bekas",
+   "n": "Laptop Bekas",
+   "slot": "laptop",
+   "r": "common",
+   "st": {
+    "ANL": 1,
+    "TEL": 1
+   },
+   "tr": [],
+   "p": 2500000,
+   "d": "Kipasnya berisik saat membuka Coretax."
+  },
+  {
+   "id": "tas_ransel",
+   "n": "Ransel Kanvas",
+   "slot": "tas",
+   "r": "common",
+   "st": {
+    "STA": 1
+   },
+   "tr": [],
+   "p": 250000,
+   "d": "Muat laptop dan bekal."
+  },
+  {
+   "id": "sepatu_sintetis",
+   "n": "Pantofel Sintetis",
+   "slot": "sepatu",
+   "r": "common",
+   "st": {
+    "STA": 1
+   },
+   "tr": [],
+   "p": 300000,
+   "d": "Licin saat hujan."
+  },
+  {
+   "id": "parfum_isi",
+   "n": "Parfum Isi Ulang",
+   "slot": "parfum",
+   "r": "common",
+   "st": {
+    "KAR": 1
+   },
+   "tr": [],
+   "p": 75000,
+   "d": "Wangi samar yang ramah ruang rapat."
+  },
+  {
+   "id": "kac_antibiru",
+   "n": "Kacamata Anti-Radiasi",
+   "slot": "kacamata",
+   "r": "uncommon",
+   "st": {
+    "ANL": 2,
+    "TEL": 1
+   },
+   "tr": [],
+   "p": 1200000,
+   "d": "Mata tidak cepat lelah menatap spreadsheet."
+  },
+  {
+   "id": "dasi_sutra",
+   "n": "Dasi Sutra",
+   "slot": "dasi",
+   "r": "uncommon",
+   "st": {
+    "KAR": 2,
+    "KOM": 1
+   },
+   "tr": [],
+   "p": 1500000,
+   "d": "Halus, berkilau di bawah lampu ruang sidang."
+  },
+  {
+   "id": "jas_jahit",
+   "n": "Jas Jahit Pasar Baru",
+   "slot": "jas",
+   "r": "uncommon",
+   "st": {
+    "KAR": 2,
+    "KOM": 1
+   },
+   "tr": [],
+   "p": 3000000,
+   "d": "Dijahit pas badan oleh penjahit langganan."
+  },
+  {
+   "id": "kemeja_oxford",
+   "n": "Kemeja Oxford Slim",
+   "slot": "kemeja",
+   "r": "uncommon",
+   "st": {
+    "KOM": 2,
+    "KAR": 1
+   },
+   "tr": [],
+   "p": 900000,
+   "d": "Kerah kaku, kepercayaan diri naik."
+  },
+  {
+   "id": "jam_smart",
+   "n": "Smartwatch Kebugaran",
+   "slot": "jam",
+   "r": "uncommon",
+   "st": {
+    "STA": 2,
+    "TEL": 1
+   },
+   "tr": [],
+   "p": 2500000,
+   "d": "Mengingatkan berdiri setiap jam."
+  },
+  {
+   "id": "pena_gel",
+   "n": "Pena Gel Teknik",
+   "slot": "pena",
+   "r": "uncommon",
+   "st": {
+    "TEL": 2,
+    "ANL": 1
+   },
+   "tr": [],
+   "p": 350000,
+   "d": "Garisnya tipis, cocok untuk mencoret koreksi."
+  },
+  {
+   "id": "hp_mid",
+   "n": "Ponsel Kelas Menengah",
+   "slot": "ponsel",
+   "r": "uncommon",
+   "st": {
+    "NET": 2,
+    "KOM": 1
+   },
+   "tr": [],
+   "p": 4000000,
+   "d": "Kamera cukup untuk memotret faktur."
+  },
+  {
+   "id": "tas_kerja",
+   "n": "Tas Kerja Sintetis",
+   "slot": "tas",
+   "r": "uncommon",
+   "st": {
+    "STA": 1,
+    "KAR": 2
+   },
+   "tr": [],
+   "p": 1800000,
+   "d": "Ada slot khusus map SPT."
+  },
+  {
+   "id": "sepatu_kulit",
+   "n": "Sepatu Kulit Asli",
+   "slot": "sepatu",
+   "r": "uncommon",
+   "st": {
+    "STA": 2,
+    "KAR": 1
+   },
+   "tr": [],
+   "p": 2000000,
+   "d": "Makin nyaman setelah sebulan."
+  },
+  {
+   "id": "laptop_ultra",
+   "n": "Laptop Ultrabook",
+   "slot": "laptop",
+   "r": "uncommon",
+   "st": {
+    "ANL": 2,
+    "TEL": 1
+   },
+   "tr": [],
+   "p": 12000000,
+   "d": "Ringan dibawa ke kantor klien."
+  },
+  {
+   "id": "parfum_edt",
+   "n": "Parfum EDT",
+   "slot": "parfum",
+   "r": "uncommon",
+   "st": {
+    "KAR": 2,
+    "KOM": 1
+   },
+   "tr": [],
+   "p": 1200000,
+   "d": "Aroma kayu yang tenang."
+  },
+  {
+   "id": "cincin_perak",
+   "n": "Cincin Perak",
+   "slot": "cincin",
+   "r": "uncommon",
+   "st": {
+    "INT": 2,
+    "KAR": 1
+   },
+   "tr": [],
+   "p": 1500000,
+   "d": "Pengingat janji untuk jujur."
+  },
+  {
+   "id": "kac_titan",
+   "n": "Kacamata Bingkai Titanium",
+   "slot": "kacamata",
+   "r": "rare",
+   "st": {
+    "ANL": 3,
+    "TEL": 2
+   },
+   "tr": [],
+   "p": 9000000,
+   "d": "Ringan dan nyaris tak terasa."
+  },
+  {
+   "id": "dasi_desainer",
+   "n": "Dasi Desainer",
+   "slot": "dasi",
+   "r": "rare",
+   "st": {
+    "KAR": 3,
+    "KOM": 2
+   },
+   "tr": [],
+   "p": 8000000,
+   "d": "Motif halus yang jadi bahan obrolan."
+  },
+  {
+   "id": "jas_wol",
+   "n": "Setelan Wol Italia",
+   "slot": "jas",
+   "r": "rare",
+   "st": {
+    "KAR": 3,
+    "KOM": 2
+   },
+   "tr": [],
+   "p": 35000000,
+   "d": "Jatuhnya sempurna saat berdiri di podium."
+  },
+  {
+   "id": "jam_otomatis",
+   "n": "Jam Otomatis Swiss",
+   "slot": "jam",
+   "r": "rare",
+   "st": {
+    "TEL": 3,
+    "KAR": 2
+   },
+   "tr": [],
+   "p": 25000000,
+   "d": "Detaknya mengingatkan tenggat."
+  },
+  {
+   "id": "hp_flagship",
+   "n": "Ponsel Flagship",
+   "slot": "ponsel",
+   "r": "rare",
+   "st": {
+    "NET": 3,
+    "KOM": 2
+   },
+   "tr": [],
+   "p": 22000000,
+   "d": "Kontak 2.000 klien tersimpan rapi."
+  },
+  {
+   "id": "laptop_pro",
+   "n": "Laptop Pro 16 inci",
+   "slot": "laptop",
+   "r": "rare",
+   "st": {
+    "ANL": 3,
+    "TEL": 2
+   },
+   "tr": [],
+   "p": 40000000,
+   "d": "Bisa membuka 40 kertas kerja sekaligus."
+  },
+  {
+   "id": "pena_celup",
+   "n": "Pulpen Tinta Celup",
+   "slot": "pena",
+   "r": "rare",
+   "st": {
+    "TEL": 3,
+    "INT": 2
+   },
+   "tr": [],
+   "p": 6000000,
+   "d": "Tanda tangan jadi terasa berbobot."
+  },
+  {
+   "id": "sepatu_oxford",
+   "n": "Oxford Handmade",
+   "slot": "sepatu",
+   "r": "rare",
+   "st": {
+    "STA": 3,
+    "KAR": 2
+   },
+   "tr": [],
+   "p": 12000000,
+   "d": "Dijahit tangan di Bandung."
+  },
+  {
+   "id": "tas_briefcase",
+   "n": "Briefcase Kulit Sapi",
+   "slot": "tas",
+   "r": "rare",
+   "st": {
+    "STA": 2,
+    "KAR": 3
+   },
+   "tr": [],
+   "p": 15000000,
+   "d": "Bunyi kuncinya membuat klien tenang."
+  },
+  {
+   "id": "cincin_emas",
+   "n": "Cincin Emas",
+   "slot": "cincin",
+   "r": "rare",
+   "st": {
+    "INT": 3,
+    "KAR": 2
+   },
+   "tr": [],
+   "p": 18000000,
+   "d": "Hadiah dari diri sendiri untuk kerja keras."
+  },
+  {
+   "id": "parfum_niche",
+   "n": "Parfum Niche",
+   "slot": "parfum",
+   "r": "rare",
+   "st": {
+    "KAR": 3,
+    "KOM": 2
+   },
+   "tr": [],
+   "p": 5000000,
+   "d": "Wangi yang diingat orang setelah rapat."
+  },
+  {
+   "id": "jam_kalk",
+   "n": "Smartwatch Kalkulator Pajak",
+   "slot": "jam",
+   "r": "rare",
+   "st": {
+    "TEL": 3,
+    "ANL": 2
+   },
+   "tr": [],
+   "p": 0,
+   "d": "Hadiah lomba hitung cepat. Ada aplikasi tarif PPh di dalamnya."
+  },
+  {
+   "id": "pena_klinik",
+   "n": "Pena Relawan Klinik Pajak",
+   "slot": "pena",
+   "r": "uncommon",
+   "st": {
+    "KOM": 2,
+    "INT": 1
+   },
+   "tr": [],
+   "p": 0,
+   "d": "Kenang-kenangan klinik pajak kampus."
+  },
+  {
+   "id": "kac_fokus",
+   "n": "Kacamata Fokus Analis",
+   "slot": "kacamata",
+   "r": "epic",
+   "st": {
+    "ANL": 5,
+    "TEL": 3
+   },
+   "tr": [
+    "hint"
+   ],
+   "p": 0,
+   "d": "Lensa yang seolah menyorot angka janggal."
+  },
+  {
+   "id": "jas_gala",
+   "n": "Jas Malam Gala",
+   "slot": "jas",
+   "r": "epic",
+   "st": {
+    "KAR": 5,
+    "KOM": 3
+   },
+   "tr": [
+    "fee5"
+   ],
+   "p": 0,
+   "d": "Dipakai sekali, dibicarakan setahun."
+  },
+  {
+   "id": "laptop_audit",
+   "n": "Laptop Auditor",
+   "slot": "laptop",
+   "r": "epic",
+   "st": {
+    "TEL": 5,
+    "ANL": 3
+   },
+   "tr": [
+    "check"
+   ],
+   "p": 0,
+   "d": "Berisi skrip uji ekualisasi otomatis."
+  },
+  {
+   "id": "pena_ttd",
+   "n": "Pena Penandatangan SPT",
+   "slot": "pena",
+   "r": "epic",
+   "st": {
+    "TEL": 4,
+    "INT": 4
+   },
+   "tr": [
+    "clue"
+   ],
+   "p": 0,
+   "d": "Pernah menandatangani ribuan SPT tanpa satu pun koreksi."
+  },
+  {
+   "id": "sepatu_lari",
+   "n": "Sepatu Lapangan Ribuan Hektar",
+   "slot": "sepatu",
+   "r": "epic",
+   "st": {
+    "STA": 6,
+    "TEL": 2
+   },
+   "tr": [
+    "hours"
+   ],
+   "p": 0,
+   "d": "Sudah menapaki kebun, tambang, dan tangga KPP."
+  },
+  {
+   "id": "pusaka_tubruk",
+   "n": "Gelas Kopi Tubruk Legendaris",
+   "slot": "pusaka",
+   "r": "epic",
+   "st": {
+    "STA": 4,
+    "KOM": 4
+   },
+   "tr": [
+    "time"
+   ],
+   "p": 0,
+   "d": "Kopi di dalamnya tidak pernah dingin."
+  },
+  {
+   "id": "dasi_hakim",
+   "n": "Dasi Ruang Sidang",
+   "slot": "dasi",
+   "r": "epic",
+   "st": {
+    "KOM": 5,
+    "INT": 3
+   },
+   "tr": [
+    "heart"
+   ],
+   "p": 0,
+   "d": "Simpulnya selalu kencang saat dalil diuji."
+  },
+  {
+   "id": "cincin_merger",
+   "n": "Cincin Kesepakatan",
+   "slot": "cincin",
+   "r": "unique",
+   "st": {
+    "KAR": 6,
+    "NET": 5
+   },
+   "tr": [
+    "fee5",
+    "aff"
+   ],
+   "p": 0,
+   "d": "Diberikan saat penandatanganan merger yang mulus."
+  },
+  {
+   "id": "jam_partner",
+   "n": "Jam Saku Partner",
+   "slot": "jam",
+   "r": "unique",
+   "st": {
+    "TEL": 6,
+    "ANL": 5
+   },
+   "tr": [
+    "hours",
+    "check"
+   ],
+   "p": 0,
+   "d": "Warisan tiga generasi akuntan pajak."
+  },
+  {
+   "id": "hp_emas",
+   "n": "Ponsel Relasi Emas",
+   "slot": "ponsel",
+   "r": "unique",
+   "st": {
+    "NET": 7,
+    "KOM": 4
+   },
+   "tr": [
+    "aff",
+    "shop"
+   ],
+   "p": 0,
+   "d": "Setiap kontak di dalamnya membalas pesan dalam lima menit."
+  },
+  {
+   "id": "tas_notaris",
+   "n": "Tas Dokumen Notaris",
+   "slot": "tas",
+   "r": "unique",
+   "st": {
+    "STA": 5,
+    "INT": 6
+   },
+   "tr": [
+    "risk",
+    "patience"
+   ],
+   "p": 0,
+   "d": "Tidak pernah ada dokumen yang tercecer darinya."
+  },
+  {
+   "id": "pena_diplomat",
+   "n": "Pena Diplomat P3B",
+   "slot": "pena",
+   "r": "legendary",
+   "st": {
+    "ANL": 8,
+    "NET": 7
+   },
+   "tr": [
+    "clue",
+    "km"
+   ],
+   "p": 0,
+   "d": "Dipakai di meja perundingan tiga perjanjian penghindaran pajak berganda."
+  },
+  {
+   "id": "jas_bigfour",
+   "n": "Setelan Managing Partner",
+   "slot": "jas",
+   "r": "legendary",
+   "st": {
+    "KAR": 8,
+    "KOM": 7
+   },
+   "tr": [
+    "fee10",
+    "aff"
+   ],
+   "p": 0,
+   "d": "Jahitan yang membuat ruang rapat hening."
+  },
+  {
+   "id": "kac_hakim_agung",
+   "n": "Kacamata Hakim Agung",
+   "slot": "kacamata",
+   "r": "legendary",
+   "st": {
+    "ANL": 8,
+    "INT": 7
+   },
+   "tr": [
+    "firasat",
+    "heart"
+   ],
+   "p": 0,
+   "d": "Konon pemiliknya tidak pernah salah membaca bukti."
+  },
+  {
+   "id": "laptop_coretax",
+   "n": "Laptop Arsitek Coretax",
+   "slot": "laptop",
+   "r": "legendary",
+   "st": {
+    "TEL": 8,
+    "ANL": 7
+   },
+   "tr": [
+    "check",
+    "hint"
+   ],
+   "p": 0,
+   "d": "Berisi catatan rancangan sistem administrasi pajak."
+  },
+  {
+   "id": "kitab_nusantara",
+   "n": "Kitab Pajak Nusantara",
+   "slot": "pusaka",
+   "r": "mythic",
+   "st": {
+    "ANL": 10,
+    "TEL": 10,
+    "KOM": 5
+   },
+   "tr": [
+    "clue",
+    "km",
+    "xp"
+   ],
+   "p": 0,
+   "d": "Naskah kuno berisi seluruh UU pajak, selalu memperbarui diri sendiri."
+  },
+  {
+   "id": "lencana_dirjen",
+   "n": "Lencana Kehormatan Dirjen",
+   "slot": "pusaka",
+   "r": "mythic",
+   "st": {
+    "INT": 12,
+    "KAR": 8,
+    "NET": 5
+   },
+   "tr": [
+    "risk",
+    "fee10",
+    "aff"
+   ],
+   "p": 0,
+   "d": "Diberikan kepada praktisi yang menjaga integritas sepanjang karier."
+  }
+ ],
+ "consumables": [
+  {
+   "id": "kopi_tubruk",
+   "n": "Kopi Tubruk",
+   "kind": "use",
+   "eff": {
+    "hoursNow": 1
+   },
+   "p": 15000,
+   "d": "+1 jam kerja hari ini (maks. 1 per hari, dipakai saat kerja)."
+  },
+  {
+   "id": "vitamin",
+   "n": "Vitamin C 1000",
+   "kind": "use",
+   "eff": {
+    "hoursNext": 1
+   },
+   "p": 50000,
+   "d": "Besok +1 jam kerja."
+  },
+  {
+   "id": "jamu",
+   "n": "Jamu Beras Kencur",
+   "kind": "use",
+   "eff": {
+    "patience": 1
+   },
+   "p": 30000,
+   "d": "+1 kesabaran di pendampingan berikutnya."
+  },
+  {
+   "id": "permen",
+   "n": "Permen Mint Fokus",
+   "kind": "use",
+   "eff": {
+    "heart": 1
+   },
+   "p": 20000,
+   "d": "+1 hati di sidang berikutnya."
+  },
+  {
+   "id": "energi",
+   "n": "Minuman Energi",
+   "kind": "use",
+   "eff": {
+    "eveNow": 1
+   },
+   "p": 25000,
+   "d": "+1 slot malam ini (sekali per hari), besok −1 jam kerja."
+  },
+  {
+   "id": "teh_hijau",
+   "n": "Teh Hijau Premium",
+   "kind": "use",
+   "eff": {
+    "tempKOM": 3
+   },
+   "p": 80000,
+   "d": "KOM +3 sampai akhir hari."
+  },
+  {
+   "id": "protein",
+   "n": "Susu Protein",
+   "kind": "use",
+   "eff": {
+    "permSTA": 0.4
+   },
+   "p": 350000,
+   "d": "40% peluang STA +1 permanen (maks. 1 per minggu)."
+  },
+  {
+   "id": "omega",
+   "n": "Suplemen Omega-3",
+   "kind": "use",
+   "eff": {
+    "permANL": 0.35
+   },
+   "p": 400000,
+   "d": "35% peluang ANL +1 permanen (maks. 1 per minggu)."
+  },
+  {
+   "id": "g_kopi",
+   "n": "Biji Kopi Single Origin",
+   "kind": "gift",
+   "eff": {},
+   "p": 250000,
+   "d": "Hadiah untuk pencinta kopi."
+  },
+  {
+   "id": "g_buku",
+   "n": "Novel Detektif",
+   "kind": "gift",
+   "eff": {},
+   "p": 120000,
+   "d": "Hadiah untuk kutu buku."
+  },
+  {
+   "id": "g_bunga",
+   "n": "Buket Bunga",
+   "kind": "gift",
+   "eff": {},
+   "p": 300000,
+   "d": "Hadiah manis untuk siapa saja."
+  },
+  {
+   "id": "g_kue",
+   "n": "Kue Lapis Legit",
+   "kind": "gift",
+   "eff": {},
+   "p": 400000,
+   "d": "Hadiah yang selalu disambut."
+  },
+  {
+   "id": "g_tiket",
+   "n": "Tiket Konser Jazz",
+   "kind": "gift",
+   "eff": {},
+   "p": 1500000,
+   "d": "Hadiah untuk pencinta musik."
+  },
+  {
+   "id": "g_batik",
+   "n": "Kain Batik Tulis",
+   "kind": "gift",
+   "eff": {},
+   "p": 2500000,
+   "d": "Hadiah istimewa."
+  },
+  {
+   "id": "g_catur",
+   "n": "Set Catur Kayu",
+   "kind": "gift",
+   "eff": {},
+   "p": 900000,
+   "d": "Hadiah untuk pemikir strategis."
+  },
+  {
+   "id": "g_teh",
+   "n": "Teh Oolong Premium",
+   "kind": "gift",
+   "eff": {},
+   "p": 350000,
+   "d": "Hadiah untuk penikmat teh."
+  }
+ ],
+ "books": [
+  {
+   "id": "b_kup",
+   "n": "Saku KUP & Coretax",
+   "p": 150000,
+   "st": {
+    "TEL": 1
+   },
+   "ch": [
+    "f-kup-setor",
+    "f-kup-lapor-unif",
+    "f-kup-ppn-setor",
+    "f-kup-spt-tahunan",
+    "f-kup-nik",
+    "f-kup-npwp-badan",
+    "f-kup-daftar-op",
+    "f-kup-nitku",
+    "f-kup-deposit",
+    "f-kup-denda-spt"
+   ]
+  },
+  {
+   "id": "b_pph21",
+   "n": "Panduan PPh 21 Skema TER",
+   "p": 175000,
+   "st": {
+    "ANL": 1
+   },
+   "ch": [
+    "f-21-jabatan",
+    "f-21-pensiun",
+    "f-21-ter-masa",
+    "f-21-kategori",
+    "f-21-harian0",
+    "f-21-harian05",
+    "f-21-bukanpeg",
+    "f-21-nik",
+    "f-kup-masa-akhir"
+   ]
+  },
+  {
+   "id": "b_natura",
+   "n": "Natura Tanpa Drama",
+   "p": 160000,
+   "st": {
+    "KOM": 1
+   },
+   "ch": [
+    "f-nat-makan",
+    "f-nat-kupon",
+    "f-nat-bingkisan",
+    "f-nat-laptop",
+    "f-nat-olahraga",
+    "f-nat-rumah",
+    "f-nat-mobil",
+    "f-nat-seragam"
+   ]
+  },
+  {
+   "id": "b_pph23",
+   "n": "62 Jasa Lain PPh 23",
+   "p": 140000,
+   "st": {
+    "TEL": 1
+   },
+   "ch": [
+    "f-23-tarif",
+    "f-23-bruto",
+    "f-23-katering",
+    "f-23-final",
+    "f-23-npwp",
+    "f-23-daftar",
+    "f-23-konstruksi"
+   ]
+  },
+  {
+   "id": "b_ppn",
+   "n": "PPN Dibebaskan & Tarif Baru",
+   "p": 180000,
+   "st": {
+    "ANL": 1
+   },
+   "ch": [
+    "f-ppn-tarif",
+    "f-ppn-1112",
+    "f-ppn-jasa",
+    "f-ppn-pokok",
+    "f-ppn-listrik",
+    "f-ppn-air",
+    "f-ppn-buku",
+    "f-ppn-ibadah"
+   ]
+  },
+  {
+   "id": "b_sengketa",
+   "n": "Jalan Panjang Sengketa Pajak",
+   "p": 250000,
+   "st": {
+    "KOM": 1,
+    "INT": 1
+   },
+   "ch": [
+    "f-kup-keberatan",
+    "f-kup-putusan-kbr",
+    "f-kup-denda-kbr",
+    "f-kup-banding",
+    "f-kup-denda-bdg",
+    "f-kup-lunas1bln",
+    "f-kup-skpkb-bunga",
+    "f-kup-75"
+   ]
+  },
+  {
+   "id": "b_pbb",
+   "n": "PBB P5L untuk Praktisi",
+   "p": 220000,
+   "st": {
+    "TEL": 1
+   },
+   "ch": [
+    "f-pbb-sektor",
+    "f-pbb-njop",
+    "f-pbb-areal",
+    "f-pbb-lainnya",
+    "f-pbb-kebun",
+    "f-kup-sppt"
+   ]
+  },
+  {
+   "id": "b_korporasi",
+   "n": "Restrukturisasi & Insentif Korporasi",
+   "p": 400000,
+   "st": {
+    "ANL": 2
+   },
+   "ch": [
+    "f-m-pasar",
+    "f-m-6bln",
+    "f-m-bpt",
+    "f-m-pemekaran",
+    "f-insentif-litbang",
+    "f-insentif-padat",
+    "f-pph-dire"
+   ]
+  }
+ ],
+ "locations": [
+  {
+   "id": "kafe",
+   "n": "Kafe Kopi Konsultan",
+   "ic": "☕",
+   "d": "Tempat nongkrong praktisi muda. Ada kuis kilat tiap malam.",
+   "acts": [
+    "blitz",
+    "net"
+   ]
+  },
+  {
+   "id": "tokobuku",
+   "n": "Toko Buku Pena",
+   "ic": "📚",
+   "d": "Rak PMK terbaru dan sudut baca yang tenang.",
+   "acts": [
+    "books"
+   ]
+  },
+  {
+   "id": "gym",
+   "n": "Sasana Tinju Garuda",
+   "ic": "🥊",
+   "d": "Latihan stamina keras.",
+   "acts": [
+    "train_STA"
+   ]
+  },
+  {
+   "id": "jazz",
+   "n": "Jazz Bar Menteng",
+   "ic": "🎷",
+   "d": "Musik, obrolan, dan karisma.",
+   "acts": [
+    "train_KAR"
+   ]
+  },
+  {
+   "id": "lounge",
+   "n": "Lounge Hotel Bundaran",
+   "ic": "🍸",
+   "d": "Para eksekutif dan diplomat berkumpul.",
+   "acts": [
+    "net_vip"
+   ]
+  },
+  {
+   "id": "catur",
+   "n": "Klub Catur Cikini",
+   "ic": "♟️",
+   "d": "Asah analisis lewat papan catur.",
+   "acts": [
+    "train_ANL"
+   ]
+  },
+  {
+   "id": "kebun",
+   "n": "Pasar Tani & Kebun Raya",
+   "ic": "🌿",
+   "d": "Udara segar dan obrolan lapangan.",
+   "acts": [
+    "train_TEL"
+   ]
+  },
+  {
+   "id": "golf",
+   "n": "Driving Range Senayan",
+   "ic": "⛳",
+   "d": "Lobi-lobi santai para senior.",
+   "acts": [
+    "train_INT"
+   ],
+   "req": {
+    "rep": 30
+   }
+  },
+  {
+   "id": "arcade",
+   "n": "Arena Kuis Blok M",
+   "ic": "🕹️",
+   "d": "Mini-game pajak dan konter hadiah tiket.",
+   "acts": [
+    "arcade"
+   ]
+  },
+  {
+   "id": "kampus",
+   "n": "Kampus & Balai Seminar",
+   "ic": "🏛️",
+   "d": "Papan quest, klinik pajak, mengajar, dan seminar.",
+   "acts": [
+    "side"
+   ]
+  },
+  {
+   "id": "pasar",
+   "n": "Pasar & Warung",
+   "ic": "🏪",
+   "d": "Pedagang kecil dengan segudang pertanyaan pajak.",
+   "acts": []
+  },
+  {
+   "id": "mall",
+   "n": "Mal Kota",
+   "ic": "🛍️",
+   "d": "Belanja perlengkapan dan hadiah.",
+   "acts": [
+    "shop"
+   ]
+  }
+ ],
+ "quests": [
+  {
+   "id": "q-klinik",
+   "title": "Klinik Pajak Kampus",
+   "grade": "C",
+   "stars": 1,
+   "loc": "kampus",
+   "giver": "dosen_f",
+   "intro": [
+    "Klinik pajak kampus kebanjiran pertanyaan SPT. Bantu jawab tiga pertanyaan warga, ya."
+   ],
+   "steps": [
+    {
+     "type": "quiz",
+     "facts": [
+      "f-pph-ptkp",
+      "f-kup-spt-tahunan",
+      "f-kup-nik"
+     ]
+    }
+   ],
+   "reward": {
+    "money": 500000,
+    "stats": {
+     "KOM": 1
+    },
+    "item": "pena_klinik",
+    "recruit": "jo"
+   },
+   "req": {},
+   "outro": "Terima kasih! Jo, relawan kami, ingin belajar langsung darimu."
+  },
+  {
+   "id": "q-kantin",
+   "title": "Bon Warung Bu Sri",
+   "grade": "C",
+   "stars": 2,
+   "loc": "pasar",
+   "giver": "sasha",
+   "intro": [
+    "Bu Sri bingung memilah bon belanjanya untuk laporan. Bantu sortir cepat!"
+   ],
+   "steps": [
+    {
+     "type": "mini",
+     "game": "sortir",
+     "min": 60
+    }
+   ],
+   "reward": {
+    "money": 300000,
+    "item": "jamu",
+    "recruit": "sri"
+   },
+   "req": {},
+   "outro": "Bu Sri menawarkan diri memasak untuk kantormu kelak."
+  },
+  {
+   "id": "q-satpam",
+   "title": "Slip Gaji Pak Darto",
+   "grade": "C",
+   "stars": 2,
+   "loc": "pasar",
+   "giver": "sasha",
+   "intro": [
+    "Pak Darto heran gajinya dipotong PPh 21 dengan cara baru. Jelaskan TER kepadanya."
+   ],
+   "steps": [
+    {
+     "type": "quiz",
+     "facts": [
+      "f-21-kategori",
+      "f-21-ter-masa",
+      "f-21-jabatan"
+     ]
+    }
+   ],
+   "reward": {
+    "money": 300000,
+    "stats": {
+     "KOM": 1
+    },
+    "recruit": "darto"
+   },
+   "req": {},
+   "outro": "Pak Darto lega dan siap menjaga kantormu kapan pun."
+  },
+  {
+   "id": "q-hitung",
+   "title": "Lomba Hitung Cepat Kafe",
+   "grade": "B",
+   "stars": 1,
+   "loc": "kafe",
+   "giver": "raka",
+   "intro": [
+    "Kafe mengadakan lomba hitung cepat PPh. Hadiahnya smartwatch!"
+   ],
+   "steps": [
+    {
+     "type": "mini",
+     "game": "calc",
+     "min": 5
+    }
+   ],
+   "reward": {
+    "money": 1000000,
+    "item": "jam_kalk",
+    "aff": {
+     "raka": 5
+    }
+   },
+   "req": {
+    "level": 3
+   },
+   "outro": "Juara! Raka bertepuk tangan paling keras."
+  },
+  {
+   "id": "q-gala",
+   "title": "Gathering Natura",
+   "grade": "B",
+   "stars": 2,
+   "loc": "lounge",
+   "giver": "sasha",
+   "intro": [
+    "HR sebuah grup hotel menggelar gathering dan ingin tahu natura mana yang dikecualikan."
+   ],
+   "steps": [
+    {
+     "type": "quiz",
+     "facts": [
+      "f-nat-makan",
+      "f-nat-bingkisan",
+      "f-nat-olahraga",
+      "f-nat-laptop"
+     ]
+    }
+   ],
+   "reward": {
+    "money": 2000000,
+    "item": "jas_gala",
+    "aff": {
+     "raka": 3
+    }
+   },
+   "req": {
+    "level": 4
+   },
+   "outro": "Penampilanmu malam ini jadi buah bibir. HR memberimu jas gala."
+  },
+  {
+   "id": "q-coretax",
+   "title": "Rumor Coretax Down",
+   "grade": "B",
+   "stars": 3,
+   "loc": "kampus",
+   "giver": "kevin",
+   "intro": [
+    "Hackathon pajak di kampus: tim butuh orang yang hafal jatuh tempo untuk menguji fitur pengingat."
+   ],
+   "steps": [
+    {
+     "type": "mini",
+     "game": "memory",
+     "min": 5
+    }
+   ],
+   "reward": {
+    "money": 1500000,
+    "stats": {
+     "TEL": 1
+    },
+    "recruit": "bayu"
+   },
+   "req": {
+    "level": 5
+   },
+   "outro": "Bayu, programmer tim, ingin bergabung denganmu."
+  },
+  {
+   "id": "q-arisan",
+   "title": "Arisan Pengusaha",
+   "grade": "B",
+   "stars": 2,
+   "loc": "lounge",
+   "giver": "sasha",
+   "intro": [
+    "Arisan pengusaha butik penasaran soal PKP, PPh final, dan angsuran PPh 25."
+   ],
+   "steps": [
+    {
+     "type": "quiz",
+     "facts": [
+      "f-kup-pkp-pilih",
+      "f-pph-500jt",
+      "f-kup-pph25-optt"
+     ]
+    }
+   ],
+   "reward": {
+    "money": 2000000,
+    "stats": {
+     "NET": 1
+    },
+    "recruit": "sinta"
+   },
+   "req": {
+    "rep": 20
+   },
+   "outro": "Sinta, pemasar yang hadir, terkesan dan ingin bekerja denganmu."
+  },
+  {
+   "id": "q-pbb",
+   "title": "Sengketa SPPT Tetangga",
+   "grade": "C",
+   "stars": 3,
+   "loc": "pasar",
+   "giver": "sasha",
+   "intro": [
+    "Tetanggamu menerima SPPT PBB dan STP sekaligus. Mana yang harus dilunasi lebih dulu?"
+   ],
+   "steps": [
+    {
+     "type": "quiz",
+     "facts": [
+      "f-kup-sppt",
+      "f-kup-lunas1bln"
+     ]
+    }
+   ],
+   "reward": {
+    "money": 500000,
+    "rep": 2
+   },
+   "req": {},
+   "outro": "Tetangga berterima kasih dan memberimu kue."
+  },
+  {
+   "id": "q-audit",
+   "title": "Simulasi Audit KAP",
+   "grade": "A",
+   "stars": 2,
+   "loc": "catur",
+   "giver": "yusuf",
+   "intro": [
+    "Yusuf menantangmu simulasi audit fiskal: koreksi natura dan biaya."
+   ],
+   "steps": [
+    {
+     "type": "quiz",
+     "facts": [
+      "f-nat-kupon",
+      "f-nat-rumah",
+      "f-nat-mobil",
+      "f-23-bruto"
+     ]
+    }
+   ],
+   "reward": {
+    "money": 5000000,
+    "item": "laptop_audit",
+    "aff": {
+     "yusuf": 8
+    }
+   },
+   "req": {
+    "grade": "B"
+   },
+   "outro": "Yusuf mengangguk puas dan menghadiahkan laptop auditnya."
+  },
+  {
+   "id": "q-moot",
+   "title": "Malam Moot Court",
+   "grade": "A",
+   "stars": 4,
+   "loc": "kampus",
+   "giver": "bima",
+   "intro": [
+    "Kompetisi peradilan semu pajak. Kamu jadi hakim tamu, uji para finalis."
+   ],
+   "steps": [
+    {
+     "type": "quiz",
+     "facts": [
+      "f-kup-keberatan",
+      "f-kup-denda-kbr",
+      "f-kup-banding",
+      "f-kup-denda-bdg",
+      "f-kup-putusan-kbr"
+     ]
+    }
+   ],
+   "reward": {
+    "money": 8000000,
+    "item": "dasi_hakim",
+    "aff": {
+     "bima": 8
+    }
+   },
+   "req": {
+    "grade": "B"
+   },
+   "outro": "Bima menyerahkan dasi sidangnya sebagai tanda hormat."
+  },
+  {
+   "id": "q-litbang",
+   "title": "Startup Litbang",
+   "grade": "A",
+   "stars": 3,
+   "loc": "kampus",
+   "giver": "dosen_m",
+   "intro": [
+    "Startup bioteknologi kampus butuh nasihat insentif pajak dan restrukturisasi."
+   ],
+   "steps": [
+    {
+     "type": "quiz",
+     "facts": [
+      "f-insentif-litbang",
+      "f-insentif-padat",
+      "f-pph-dire"
+     ]
+    }
+   ],
+   "reward": {
+    "money": 6000000,
+    "stats": {
+     "ANL": 1
+    },
+    "recruit": "rina"
+   },
+   "req": {
+    "grade": "A"
+   },
+   "outro": "Rina, penasihat hukum startup, ingin bergabung dengan firmamu."
+  },
+  {
+   "id": "q-merger",
+   "title": "Akhir Pekan Merger",
+   "grade": "S",
+   "stars": 2,
+   "loc": "lounge",
+   "giver": "hendra",
+   "intro": [
+    "Dua konglomerat ingin merger dalam 6 bulan. Mereka butuh nasihat nilai buku malam ini juga."
+   ],
+   "steps": [
+    {
+     "type": "quiz",
+     "facts": [
+      "f-m-pasar",
+      "f-m-6bln",
+      "f-m-bpt",
+      "f-m-pemekaran"
+     ]
+    }
+   ],
+   "reward": {
+    "money": 30000000,
+    "item": "cincin_merger",
+    "recruit": "laras"
+   },
+   "req": {
+    "grade": "A"
+   },
+   "outro": "Kesepakatan tercapai. Larasati, direktur pajak grup, ingin bekerja denganmu."
+  },
+  {
+   "id": "q-konferensi",
+   "title": "Konferensi Pajak Internasional",
+   "grade": "S",
+   "stars": 3,
+   "loc": "lounge",
+   "giver": "ayu",
+   "intro": [
+    "Ayu mengajakmu menjadi panelis konferensi. Pertanyaan audiens akan tajam."
+   ],
+   "steps": [
+    {
+     "type": "quiz",
+     "facts": [
+      "f-21-pph26",
+      "f-21-26jadi21",
+      "f-ppn-ekspor-jasa",
+      "f-23-ksei",
+      "f-pph22-dihapus"
+     ]
+    }
+   ],
+   "reward": {
+    "money": 25000000,
+    "item": "hp_emas",
+    "aff": {
+     "ayu": 10
+    },
+    "recruit": "puspa"
+   },
+   "req": {
+    "grade": "S"
+   },
+   "outro": "Puspa, negosiator muda, ingin belajar langsung darimu."
+  },
+  {
+   "id": "q-kitab",
+   "title": "Kitab Pajak Nusantara",
+   "grade": "SS",
+   "stars": 5,
+   "loc": "tokobuku",
+   "giver": "nadia",
+   "intro": [
+    "Di gudang toko buku ada naskah kuno yang hanya terbuka bagi yang menguasai seluruh materi."
+   ],
+   "steps": [
+    {
+     "type": "quiz",
+     "topicMix": 10
+    }
+   ],
+   "reward": {
+    "money": 50000000,
+    "item": "kitab_nusantara"
+   },
+   "req": {
+    "clues": 40,
+    "grade": "S"
+   },
+   "outro": "Halaman-halaman kitab bersinar. Kitab itu memilihmu."
+  }
+ ],
+ "events": [
+  {
+   "id": "e-retur",
+   "when": "work",
+   "title": "Telepon darurat klien",
+   "who": "client",
+   "lines": [
+    "Halo? Pembeli kami mengembalikan barang. Apa kami harus buat nota retur kertas?"
+   ],
+   "act": {
+    "facts": [
+     "f-ppn-retur"
+    ]
+   },
+   "reward": {
+    "rep": 1,
+    "money": 300000
+   },
+   "req": {}
+  },
+  {
+   "id": "e-ar",
+   "when": "work",
+   "title": "AR menelepon",
+   "who": "ar",
+   "lines": [
+    "Selamat pagi. Saya mau konfirmasi: PPN Masa lalu kapan disetor?"
+   ],
+   "act": {
+    "facts": [
+     "f-kup-ppn-setor"
+    ]
+   },
+   "reward": {
+    "rep": 1
+   },
+   "req": {}
+  },
+  {
+   "id": "e-ter",
+   "when": "work",
+   "title": "Karyawan baru minta penjelasan",
+   "who": "sasha",
+   "lines": [
+    "Aku baru menikah dan punya satu anak. Kategori TER-ku apa ya?"
+   ],
+   "act": {
+    "facts": [
+     "f-21-kategori"
+    ]
+   },
+   "reward": {
+    "aff": {
+     "raka": 2
+    },
+    "money": 200000
+   },
+   "req": {}
+  },
+  {
+   "id": "e-paket",
+   "when": "work",
+   "title": "Kurir mengantar paket misterius",
+   "who": "narr",
+   "lines": [
+    "Paket tanpa nama pengirim tiba di mejamu. Isinya…"
+   ],
+   "act": {
+    "loot": "mid"
+   },
+   "reward": {},
+   "req": {}
+  },
+  {
+   "id": "e-vip",
+   "when": "work",
+   "title": "Klien VIP datang mendadak",
+   "who": "client",
+   "lines": [
+    "Kami butuh pendapat Anda hari ini juga. Fee bukan masalah."
+   ],
+   "act": {
+    "vip": true
+   },
+   "reward": {},
+   "req": {}
+  },
+  {
+   "id": "e-hujan",
+   "when": "work",
+   "title": "Hujan deras, kerja dari rumah",
+   "who": "narr",
+   "lines": [
+    "Banjir di jalan protokol. Kantor mengizinkan kerja dari rumah."
+   ],
+   "act": {
+    "hours": 1
+   },
+   "reward": {},
+   "req": {}
+  },
+  {
+   "id": "e-inspeksi",
+   "when": "work",
+   "title": "Inspeksi mendadak partner senior",
+   "who": "hartono",
+   "lines": [
+    "Coba jawab: sanksi untuk PPh potong yang tidak disetor apa?"
+   ],
+   "act": {
+    "facts": [
+     "f-kup-75"
+    ]
+   },
+   "reward": {
+    "money": 500000,
+    "rep": 2
+   },
+   "req": {}
+  },
+  {
+   "id": "e-kuis",
+   "when": "work",
+   "title": "Kuis kilat kantor",
+   "who": "sasha",
+   "lines": [
+    "Ada kuis pajak di pantry. Hadiahnya lumayan!"
+   ],
+   "act": {
+    "mini": "blitz",
+    "min": 5
+   },
+   "reward": {
+    "loot": "low"
+   },
+   "req": {}
+  },
+  {
+   "id": "e-diskon",
+   "when": "morning",
+   "title": "Promo marketplace",
+   "who": "narr",
+   "lines": [
+    "Notifikasi ponselmu: diskon 20% semua perlengkapan hari ini!"
+   ],
+   "act": {
+    "discount": 0.2
+   },
+   "reward": {},
+   "req": {}
+  },
+  {
+   "id": "e-ketemu",
+   "when": "eve",
+   "title": "Pertemuan tak terduga",
+   "who": "ic",
+   "lines": [
+    "Eh, kebetulan sekali ketemu di sini!"
+   ],
+   "act": {
+    "icMeet": true
+   },
+   "reward": {},
+   "req": {}
+  },
+  {
+   "id": "e-ojol",
+   "when": "eve",
+   "title": "Pengemudi ojek bertanya",
+   "who": "narr",
+   "lines": [
+    "Pengemudi ojek bertanya: \"Mas/Mbak, kalau upah harian Rp400 ribu, kena PPh 21 nggak?\""
+   ],
+   "act": {
+    "facts": [
+     "f-21-harian0"
+    ]
+   },
+   "reward": {
+    "rep": 1
+   },
+   "req": {}
+  },
+  {
+   "id": "e-dompet",
+   "when": "eve",
+   "title": "Dompet tertinggal",
+   "who": "narr",
+   "lines": [
+    "Kamu menemukan dompet berisi kartu nama seorang direktur. Kamu mengembalikannya."
+   ],
+   "act": {
+    "integrity": true
+   },
+   "reward": {
+    "stats": {
+     "INT": 1
+    },
+    "rep": 2
+   },
+   "req": {}
+  }
+ ],
+ "achievements": [
+  {
+   "id": "a-ukpa",
+   "n": "Lulus UKP A",
+   "cond": {
+    "cert": "ukpA"
+   },
+   "item": "kac_fokus"
+  },
+  {
+   "id": "a-ukpb",
+   "n": "Lulus UKP B",
+   "cond": {
+    "cert": "ukpB"
+   },
+   "item": "pena_ttd"
+  },
+  {
+   "id": "a-ukpc",
+   "n": "Lulus UKP C",
+   "cond": {
+    "cert": "ukpC"
+   },
+   "item": "tas_notaris"
+  },
+  {
+   "id": "a-firma",
+   "n": "Mendirikan firma bersama partner",
+   "cond": {
+    "firm": true
+   },
+   "item": "pusaka_tubruk"
+  },
+  {
+   "id": "a-bintang5",
+   "n": "Merekrut 5 Bintang Firma",
+   "cond": {
+    "specials": 5
+   },
+   "item": "sepatu_lari"
+  },
+  {
+   "id": "a-bintang12",
+   "n": "Merekrut 12 Bintang Firma",
+   "cond": {
+    "specials": 12
+   },
+   "item": "laptop_coretax"
+  },
+  {
+   "id": "a-clue50",
+   "n": "Mengumpulkan 50 catatan clue",
+   "cond": {
+    "clues": 50
+   },
+   "item": "pena_diplomat"
+  },
+  {
+   "id": "a-tugas100",
+   "n": "Menyelesaikan 100 tugas",
+   "cond": {
+    "tasks": 100
+   },
+   "item": "jas_bigfour"
+  },
+  {
+   "id": "a-integritas",
+   "n": "Integritas 100",
+   "cond": {
+    "stat": {
+     "INT": 100
+    }
+   },
+   "item": "lencana_dirjen"
+  }
+ ],
+ "pairs": [
+  [
+   "Batas setor PPh 23",
+   "Tgl 15 bulan berikutnya"
+  ],
+  [
+   "Lapor SPT Masa Unifikasi",
+   "20 hari setelah masa"
+  ],
+  [
+   "Setor & lapor PPN",
+   "Akhir bulan berikutnya"
+  ],
+  [
+   "SPT Tahunan Badan",
+   "4 bulan"
+  ],
+  [
+   "SPT Tahunan OP",
+   "3 bulan"
+  ],
+  [
+   "Biaya jabatan maks/bulan",
+   "Rp500 ribu"
+  ],
+  [
+   "Biaya pensiun maks/bulan",
+   "Rp200 ribu"
+  ],
+  [
+   "Kupon makan bebas/bulan",
+   "Rp2 juta"
+  ],
+  [
+   "Bingkisan non-hari raya/tahun",
+   "Rp3 juta"
+  ],
+  [
+   "Fasilitas olahraga/tahun",
+   "Rp1,5 juta"
+  ],
+  [
+   "PTKP diri",
+   "Rp54 juta"
+  ],
+  [
+   "PPh 23 jasa lain",
+   "2%"
+  ],
+  [
+   "PPh 26 jasa WPLN",
+   "20%"
+  ],
+  [
+   "Denda banding ditolak",
+   "60%"
+  ],
+  [
+   "Denda keberatan ditolak",
+   "30%"
+  ],
+  [
+   "Batas keberatan",
+   "3 bulan"
+  ],
+  [
+   "Putusan keberatan",
+   "12 bulan"
+  ],
+  [
+   "Angsuran OP pengusaha tertentu",
+   "0,75%"
+  ],
+  [
+   "PPh final tanah umum",
+   "2,5%"
+  ],
+  [
+   "Pengalihan ke KIK DIRE",
+   "0,5%"
+  ],
+  [
+   "TER harian s.d. Rp450 ribu",
+   "0%"
+  ],
+  [
+   "Tarif PPh badan",
+   "22%"
+  ],
+  [
+   "SPT Masa Bea Meterai",
+   "15 hari"
+  ],
+  [
+   "Listrik bebas PPN maks",
+   "6.600 VA"
+  ]
+ ],
+ "calcs": [
+  {
+   "t": "Jasa desain Rp{X} juta (belum PPN). PPh 23 yang dipotong?",
+   "f": "X*1e6*0.02",
+   "v": {
+    "X": [
+     5,
+     90,
+     1
+    ]
+   }
+  },
+  {
+   "t": "Sewa ruko Rp{X} juta. PPh 4(2) final?",
+   "f": "X*1e6*0.1",
+   "v": {
+    "X": [
+     20,
+     200,
+     5
+    ]
+   }
+  },
+  {
+   "t": "Honor narasumber bukan pegawai Rp{X} juta. PPh 21 (DPP 50%, tarif 5%)?",
+   "f": "X*1e6*0.5*0.05",
+   "v": {
+    "X": [
+     2,
+     40,
+     1
+    ]
+   }
+  },
+  {
+   "t": "Tenaga ahli luar negeri tanpa P3B dibayar Rp{X} juta. PPh 26?",
+   "f": "X*1e6*0.2",
+   "v": {
+    "X": [
+     10,
+     200,
+     5
+    ]
+   }
+  },
+  {
+   "t": "Harga jual BKP non-mewah Rp{X} juta. PPN (12% × DPP 11/12)?",
+   "f": "X*1e6*0.11",
+   "v": {
+    "X": [
+     10,
+     500,
+     10
+    ]
+   }
+  },
+  {
+   "t": "Gaji bruto Rp{X} juta sebulan. Biaya jabatan sebulan?",
+   "f": "Math.min(X*1e6*0.05,5e5)",
+   "v": {
+    "X": [
+     4,
+     30,
+     1
+    ]
+   }
+  },
+  {
+   "t": "Kupon makan pegawai pemasaran Rp{Y} ribu sebulan. Bagian objek PPh?",
+   "f": "Math.max(0,Y*1e3-2e6)",
+   "v": {
+    "Y": [
+     1500,
+     3500,
+     100
+    ]
+   }
+  },
+  {
+   "t": "Omzet sebulan Rp{X} juta (OP pengusaha tertentu, 1 toko). Angsuran PPh 25?",
+   "f": "X*1e6*0.0075",
+   "v": {
+    "X": [
+     10,
+     200,
+     10
+    ]
+   }
+  },
+  {
+   "t": "Developer menjual rumah sederhana Rp{X} juta. PPh final?",
+   "f": "X*1e6*0.01",
+   "v": {
+    "X": [
+     150,
+     350,
+     10
+    ]
+   }
+  },
+  {
+   "t": "Menjual ruko Rp{X} juta (bukan rumah sederhana). PPh final?",
+   "f": "X*1e6*0.025",
+   "v": {
+    "X": [
+     500,
+     3000,
+     100
+    ]
+   }
+  },
+  {
+   "t": "Upah harian Rp{Y} ribu (pegawai tidak tetap). PPh 21 per hari?",
+   "f": "Y>450?Y*1e3*0.005:0",
+   "v": {
+    "Y": [
+     300,
+     1500,
+     50
+    ]
+   }
+  },
+  {
+   "t": "Banding ditolak. Pajak menurut putusan Rp{X} juta, dibayar sebelum keberatan Rp{Y} juta. Denda?",
+   "f": "(X-Y)*1e6*0.6",
+   "v": {
+    "X": [
+     100,
+     900,
+     50
+    ],
+    "Y": [
+     0,
+     90,
+     10
+    ]
+   }
+  },
+  {
+   "t": "Jasa outsourcing Rp{X} juta, gaji pekerja yang dibuktikan Rp{Z} juta. PPh 23?",
+   "f": "(X-Z)*1e6*0.02",
+   "v": {
+    "X": [
+     60,
+     200,
+     10
+    ],
+    "Z": [
+     20,
+     50,
+     5
+    ]
+   }
+  }
+ ]
+}

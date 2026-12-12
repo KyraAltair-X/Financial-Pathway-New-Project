@@ -1,0 +1,503 @@
+/* ============================================================================
+   AIS-U0 — Penerapan global pertama sistem desain "Neraca Malam".
+   Menimpa gaya dasar mesin (index.html + CSS yang disuntik public/engine) dan
+   gaya A1 (src/layout) dengan token src/ui/tokens.css.
+   Semua selektor diawali #app supaya menang dari CSS mesin yang disuntik belakangan.
+   Hanya tampilan: tidak ada perubahan display/posisi yang memengaruhi logika mesin.
+   ========================================================================== */
+
+html,
+body {
+  background: var(--u-bg-0);
+  color: var(--u-ink-1);
+  font-family: var(--u-font);
+  font-feature-settings: 'cv11', 'ss01';
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body > #app {
+  background: var(--u-bg-1);
+  font-family: var(--u-font);
+}
+
+:is(#app, #ukd) button,
+:is(#app, #ukd) input,
+:is(#app, #ukd) select,
+:is(#app, #ukd) textarea {
+  font-family: inherit;
+}
+
+/* Kanji selalu memakai serif Jepang */
+:lang(ja),
+.u-jp {
+  font-family: var(--u-font-jp);
+}
+
+/* ---------- Judul ---------- */
+:is(#app, #ukd) h1,
+:is(#app, #ukd) h2 {
+  font-family: var(--u-font-display);
+  font-weight: var(--u-fw-heavy);
+  letter-spacing: var(--u-track-display);
+}
+
+:is(#app, #ukd) .box h3,
+:is(#app, #ukd) #mbody h3 {
+  font-family: var(--u-font-display);
+  font-weight: var(--u-fw-bold);
+  letter-spacing: 0.01em;
+  color: var(--u-gold-hi);
+  font-size: calc(var(--u-fs-h4) * var(--ll-ts, 1));
+  line-height: var(--u-lh-tight);
+  padding-bottom: var(--u-s-2);
+  margin: 0 0 var(--u-s-3);
+  border-bottom: 1px solid var(--u-line);
+}
+
+:is(#app, #ukd) .mut {
+  color: var(--u-ink-2);
+}
+
+:is(#app, #ukd) b,
+:is(#app, #ukd) strong {
+  font-weight: var(--u-fw-bold);
+}
+
+/* ---------- Panel/kartu kaca (.box) ---------- */
+:is(#app, #ukd) .box {
+  background:
+    var(--u-hairline-gold) top / 100% 1px no-repeat,
+    linear-gradient(180deg, rgba(22, 33, 58, 0.9), rgba(11, 19, 35, 0.92));
+  border: 1px solid var(--u-line);
+  border-radius: var(--u-rad-m);
+  box-shadow: var(--u-shadow-2), var(--u-inner-hi);
+  backdrop-filter: blur(var(--u-blur));
+  -webkit-backdrop-filter: blur(var(--u-blur));
+}
+
+:is(#app, #ukd) #panel.ll-sheet > .box {
+  background: transparent;
+  box-shadow: none;
+  border: 0;
+  backdrop-filter: none;
+}
+
+:is(#app, #ukd) #panel.ll-sheet {
+  background: var(--u-glass-strong);
+  border-color: var(--u-line-gold);
+  border-top-color: var(--u-gold);
+  border-radius: var(--u-rad-l) var(--u-rad-l) var(--u-rad-m) var(--u-rad-m);
+}
+
+/* ---------- Tombol ---------- */
+:is(#app, #ukd) .btn {
+  border: 1px solid var(--u-line-2);
+  border-radius: var(--u-rad-s);
+  background: linear-gradient(180deg, #24355c 0%, #172442 100%);
+  color: var(--u-ink-1);
+  font-weight: var(--u-fw-bold);
+  letter-spacing: 0.01em;
+  box-shadow: var(--u-inner-hi), 0 2px 0 rgba(0, 0, 0, 0.35);
+  transition:
+    transform var(--u-dur-1) var(--u-ease),
+    border-color var(--u-dur-2) var(--u-ease),
+    background var(--u-dur-2) var(--u-ease),
+    filter var(--u-dur-2) var(--u-ease);
+}
+
+:is(#app, #ukd) .btn:hover:not(:disabled) {
+  border-color: var(--u-line-gold);
+  background: linear-gradient(180deg, #2b3f6c 0%, #1b2a4d 100%);
+}
+
+:is(#app, #ukd) .btn:active:not(:disabled) {
+  transform: translateY(1px) scale(0.985);
+  box-shadow: var(--u-inner-hi);
+}
+
+:is(#app, #ukd) .btn:focus-visible,
+:is(#app, #ukd) .opt:focus-visible,
+:is(#app, #ukd) .pill:focus-visible,
+:is(#app, #ukd) .hub:focus-visible {
+  outline: none;
+  box-shadow: var(--u-focus);
+}
+
+:is(#app, #ukd) .btn:disabled {
+  filter: saturate(0.2) brightness(0.7);
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Utama: emas, sudut terpotong */
+:is(#app, #ukd) .btn.gold {
+  border: 0;
+  background: var(--u-gold-grad);
+  color: var(--u-ink-inv);
+  clip-path: polygon(var(--u-cut) 0, 100% 0, 100% calc(100% - var(--u-cut)), calc(100% - var(--u-cut)) 100%, 0 100%, 0 var(--u-cut));
+  border-radius: 0;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.55), inset 0 -2px 0 rgba(120, 80, 20, 0.35);
+  text-shadow: 0 1px 0 rgba(255, 240, 200, 0.4);
+}
+
+:is(#app, #ukd) .btn.gold:hover:not(:disabled) {
+  background: linear-gradient(180deg, #fff0c8 0%, #f3d185 46%, #d4a64c 100%);
+  filter: drop-shadow(0 0 10px rgba(232, 194, 114, 0.35));
+}
+
+:is(#app, #ukd) .btn.gold:focus-visible {
+  box-shadow: inset 0 0 0 2px var(--u-ink-inv), inset 0 0 0 4px rgba(255, 255, 255, 0.7);
+}
+
+/* Sukses / bahaya / hantu */
+:is(#app, #ukd) .btn.green {
+  background: linear-gradient(180deg, rgba(79, 209, 139, 0.28), rgba(30, 110, 72, 0.32));
+  border-color: rgba(79, 209, 139, 0.6);
+  color: #d7f8e5;
+}
+
+:is(#app, #ukd) .btn.red {
+  background: linear-gradient(180deg, rgba(255, 93, 108, 0.26), rgba(130, 25, 40, 0.34));
+  border-color: rgba(255, 93, 108, 0.6);
+  color: #ffe0e3;
+}
+
+:is(#app, #ukd) .btn.ghost {
+  background: rgba(255, 255, 255, 0.025);
+  border-color: var(--u-line-2);
+  color: var(--u-ink-2);
+  box-shadow: none;
+}
+
+:is(#app, #ukd) .btn.ghost:hover:not(:disabled) {
+  color: var(--u-ink-1);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+:is(#app, #ukd) .btn.big {
+  font-size: calc(var(--u-fs-body-lg) * var(--ll-ts, 1));
+  padding: 12px 20px;
+}
+
+/* ---------- Tab & filter (.pill, .cat) ---------- */
+:is(#app, #ukd) .pill,
+:is(#app, #ukd) .cat {
+  border-radius: var(--u-rad-s);
+  border: 1px solid var(--u-line);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--u-ink-2);
+  font-weight: var(--u-fw-semi);
+  transition: color var(--u-dur-2) var(--u-ease), background var(--u-dur-2) var(--u-ease), border-color var(--u-dur-2) var(--u-ease);
+  cursor: pointer;
+}
+
+:is(#app, #ukd) .pill:hover,
+:is(#app, #ukd) .cat:hover {
+  color: var(--u-ink-1);
+  border-color: var(--u-line-2);
+}
+
+:is(#app, #ukd) .pill.on,
+:is(#app, #ukd) .cat.on {
+  background: linear-gradient(180deg, rgba(232, 194, 114, 0.16), rgba(232, 194, 114, 0.06));
+  border-color: var(--u-line-gold);
+  color: var(--u-gold-hi);
+  box-shadow: inset 0 -2px 0 var(--u-gold);
+}
+
+/* ---------- Chip & tag kecil ---------- */
+:is(#app, #ukd) .chip,
+:is(#app, #ukd) .tag,
+:is(#app, #ukd) .chip5,
+:is(#app, #ukd) .legal span {
+  border-radius: var(--u-rad-pill);
+  border: 1px solid var(--u-line-2);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--u-ink-2);
+  font-weight: var(--u-fw-semi);
+  font-variant-numeric: tabular-nums;
+}
+
+:is(#app, #ukd) .rar {
+  border-radius: var(--u-rad-xs);
+  background: color-mix(in srgb, var(--rc, var(--u-r-common)) 14%, transparent);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 10.5px;
+  padding: 1px 6px;
+}
+
+/* ---------- Pilihan kuis ---------- */
+:is(#app, #ukd) .opt {
+  border-radius: var(--u-rad-m);
+  border: 1px solid var(--u-line-2);
+  background: linear-gradient(180deg, rgba(24, 36, 64, 0.88), rgba(14, 23, 42, 0.9));
+  color: var(--u-ink-1);
+  transition: border-color var(--u-dur-2) var(--u-ease), transform var(--u-dur-2) var(--u-ease), background var(--u-dur-2) var(--u-ease);
+}
+
+:is(#app, #ukd) .opt:hover {
+  border-color: var(--u-line-gold);
+  transform: translateX(2px);
+}
+
+:is(#app, #ukd) .opt b {
+  color: var(--u-gold);
+  font-family: var(--u-font-display);
+}
+
+:is(#app, #ukd) .opt.good {
+  border-color: var(--u-ok);
+  background: linear-gradient(180deg, rgba(79, 209, 139, 0.2), rgba(20, 70, 46, 0.4));
+}
+
+:is(#app, #ukd) .opt.bad {
+  border-color: var(--u-bad);
+  background: linear-gradient(180deg, rgba(255, 93, 108, 0.18), rgba(80, 18, 30, 0.42));
+}
+
+/* ---------- Item daftar & kartu kecil ---------- */
+:is(#app, #ukd) .item,
+:is(#app, #ukd) .task,
+:is(#app, #ukd) .spc,
+:is(#app, #ukd) .pt-card {
+  border-radius: var(--u-rad-m);
+  border: 1px solid var(--u-line);
+  background: linear-gradient(180deg, rgba(26, 38, 67, 0.7), rgba(15, 24, 44, 0.75));
+  box-shadow: var(--u-inner-hi);
+}
+
+:is(#app, #ukd) .task.late {
+  border-color: var(--u-bad);
+  box-shadow: inset 3px 0 0 var(--u-bad);
+}
+
+:is(#app, #ukd) .inv {
+  border-radius: var(--u-rad-m);
+  border: 1px solid color-mix(in srgb, var(--rc, var(--u-line-2)) 55%, transparent);
+  border-left: 3px solid var(--rc, var(--u-line-2));
+  background: linear-gradient(90deg, color-mix(in srgb, var(--rc, #fff) 10%, transparent), rgba(15, 24, 44, 0.8) 40%);
+}
+
+:is(#app, #ukd) .slot {
+  border-radius: var(--u-rad-m);
+  border: 1px solid color-mix(in srgb, var(--rc, var(--u-line-2)) 70%, transparent);
+  background:
+    radial-gradient(120% 70% at 50% 120%, color-mix(in srgb, var(--rc, #fff) 22%, transparent), transparent 70%),
+    linear-gradient(180deg, rgba(26, 38, 67, 0.75), rgba(12, 20, 37, 0.85));
+  box-shadow: var(--u-inner-hi);
+}
+
+:is(#app, #ukd) .slot .si {
+  font-size: 22px;
+  color: var(--u-ink-1);
+}
+
+:is(#app, #ukd) .loc,
+:is(#app, #ukd) .hub:not(.ll-app-tile) {
+  border-radius: var(--u-rad-m);
+  border: 1px solid var(--u-line-2);
+  background: linear-gradient(180deg, rgba(32, 47, 82, 0.85), rgba(16, 26, 48, 0.9));
+  color: var(--u-ink-1);
+  box-shadow: var(--u-inner-hi), 0 2px 0 rgba(0, 0, 0, 0.35);
+  transition: border-color var(--u-dur-2) var(--u-ease), transform var(--u-dur-1) var(--u-ease);
+}
+
+:is(#app, #ukd) .hub:not(.ll-app-tile):hover,
+:is(#app, #ukd) .loc:hover:not(:disabled) {
+  border-color: var(--u-line-gold);
+}
+
+:is(#app, #ukd) .hub b {
+  color: var(--u-gold-hi);
+}
+
+:is(#app, #ukd) .mtile {
+  border-radius: var(--u-rad-s);
+  border: 1px solid var(--u-line-2);
+  background: var(--u-bg-2);
+}
+
+:is(#app, #ukd) .mtile.open {
+  background: var(--u-bg-3);
+  border-color: var(--u-gold);
+}
+
+:is(#app, #ukd) .mtile.done {
+  background: rgba(79, 209, 139, 0.14);
+  border-color: var(--u-ok);
+}
+
+/* ---------- Pernyataan, petunjuk, vonis ---------- */
+:is(#app, #ukd) .stmt {
+  border-left: 3px solid var(--u-gold);
+  border-radius: 0 var(--u-rad-s) var(--u-rad-s) 0;
+  background: rgba(232, 194, 114, 0.06);
+}
+
+:is(#app, #ukd) .stmt.done {
+  border-color: var(--u-ok);
+}
+
+:is(#app, #ukd) .clue {
+  border-radius: var(--u-rad-s);
+  background: rgba(79, 209, 139, 0.1);
+  border: 1px dashed rgba(79, 209, 139, 0.6);
+  color: #d0f5df;
+}
+
+:is(#app, #ukd) .verdict {
+  font-family: var(--u-font-display);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+:is(#app, #ukd) .v-best {
+  color: var(--u-ok);
+}
+:is(#app, #ukd) .v-ok {
+  color: var(--u-gold);
+}
+:is(#app, #ukd) .v-risky {
+  color: var(--u-warn);
+}
+:is(#app, #ukd) .v-wrong {
+  color: var(--u-bad);
+}
+
+:is(#app, #ukd) .stamp {
+  font-family: var(--u-font-display);
+  border-radius: var(--u-rad-s);
+  color: var(--u-ok);
+  border-color: var(--u-ok);
+}
+
+/* ---------- Bar & progres ---------- */
+:is(#app, #ukd) .bar,
+:is(#app, #ukd) .prog {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--u-line);
+  border-radius: var(--u-rad-pill);
+}
+
+:is(#app, #ukd) .bar i {
+  background: linear-gradient(90deg, var(--u-aruna), var(--u-aruna-violet));
+}
+
+:is(#app, #ukd) .prog i {
+  background: linear-gradient(90deg, var(--u-ok), var(--u-aruna));
+}
+
+/* ---------- Baris statistik & tabel ---------- */
+:is(#app, #ukd) .statline {
+  border-bottom: 1px solid var(--u-line);
+  font-variant-numeric: tabular-nums;
+}
+
+:is(#app, #ukd) table.rk td {
+  border-bottom: 1px solid var(--u-line);
+  font-variant-numeric: tabular-nums;
+}
+
+:is(#app, #ukd) table.rk tr.me td {
+  background: rgba(232, 194, 114, 0.12);
+}
+
+/* ---------- Isian ---------- */
+:is(#app, #ukd) input.txt,
+:is(#app, #ukd) input[type='text'],
+:is(#app, #ukd) input[type='number'],
+:is(#app, #ukd) input[type='search'],
+:is(#app, #ukd) select,
+:is(#app, #ukd) textarea {
+  border-radius: var(--u-rad-s);
+  border: 1px solid var(--u-line-2);
+  background: rgba(4, 8, 16, 0.6);
+  color: var(--u-ink-1);
+  transition: border-color var(--u-dur-2) var(--u-ease), box-shadow var(--u-dur-2) var(--u-ease);
+}
+
+:is(#app, #ukd) input.txt:focus,
+:is(#app, #ukd) input[type='text']:focus,
+:is(#app, #ukd) input[type='number']:focus,
+:is(#app, #ukd) input[type='search']:focus,
+:is(#app, #ukd) select:focus,
+:is(#app, #ukd) textarea:focus {
+  outline: none;
+  border-color: var(--u-gold);
+  box-shadow: 0 0 0 3px rgba(232, 194, 114, 0.18);
+}
+
+:is(#app, #ukd) input[type='range'],
+:is(#app, #ukd) input[type='checkbox'],
+:is(#app, #ukd) input[type='radio'] {
+  accent-color: var(--u-gold);
+}
+
+:is(#app, #ukd) details summary {
+  color: var(--u-aruna);
+}
+
+/* ---------- Hadiah & kartu gacha lama ---------- */
+:is(#app, #ukd) .loot {
+  border-radius: var(--u-rad-l);
+  border-width: 1px;
+}
+
+:is(#app, #ukd) .gcard .back {
+  background:
+    repeating-linear-gradient(135deg, rgba(232, 194, 114, 0.09) 0 2px, transparent 2px 12px),
+    linear-gradient(180deg, #17233f, #0c1426);
+  border: 1px solid var(--u-line-gold);
+}
+
+:is(#app, #ukd) .gcard .front {
+  background: var(--u-bg-2);
+  border: 1px solid var(--u-line-2);
+}
+
+/* ---------- Modal & toast mesin ---------- */
+:is(#app, #ukd) #modal {
+  background: rgba(3, 6, 14, 0.7);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+:is(#app, #ukd) #mbody > .box {
+  background:
+    var(--u-hairline-gold) top / 100% 1px no-repeat,
+    linear-gradient(180deg, rgba(20, 31, 56, 0.97), rgba(9, 15, 29, 0.98));
+  border: 1px solid var(--u-line-gold);
+  border-radius: var(--u-rad-l);
+  box-shadow: var(--u-shadow-3);
+}
+
+:is(#app, #ukd) #toast {
+  background: var(--u-glass-strong);
+  border: 1px solid var(--u-line-gold);
+  border-radius: var(--u-rad-m);
+  color: var(--u-ink-1);
+  box-shadow: var(--u-shadow-2);
+  backdrop-filter: blur(var(--u-blur));
+  -webkit-backdrop-filter: blur(var(--u-blur));
+}
+
+/* ---------- Bilah gulir ---------- */
+:is(#app, #ukd) ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+:is(#app, #ukd) ::-webkit-scrollbar-thumb {
+  background: rgba(196, 210, 245, 0.18);
+  border-radius: 8px;
+}
+:is(#app, #ukd) ::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* ---------- Kepala halaman A1: huruf judul baru ---------- */
+:is(#app, #ukd) .ll-page-title {
+  font-family: var(--u-font-display);
+  letter-spacing: 0.01em;
+}

@@ -1,0 +1,3008 @@
+{
+ "manifest": {
+  "packId": "core40",
+  "version": "4.0.0",
+  "title": "本懐: Financial Pathway — Konten Inti v4.0 (sengketa kepabeanan, Tax & Customs Lawyer, perabot rumah, Kitab Aturan)",
+  "author": "BYONDS",
+  "createdAt": "2026-11-24",
+  "minEngineVersion": "4.0.0",
+  "language": "id",
+  "sources": [
+   "UU 10/1995 s.t.d.d. UU 17/2006 (Kepabeanan)",
+   "UU 14/2002 (Pengadilan Pajak)",
+   "PMK 51/PMK.04/2017 s.t.d.d. PMK 136/PMK.04/2022",
+   "PMK 114/2024 & PER-2/BC/2025",
+   "PMK 160/PMK.04/2010 s.t.d.t.d. PMK 62/PMK.04/2018",
+   "PMK 184/PMK.01/2017 & PER-1/PP/2024",
+   "BTKI 2022 & KUMHS",
+   "66 berkas PDF peraturan unggahan pengguna (Kitab Aturan)"
+  ],
+  "notes": "Tidak ada peraturan baru yang dilampirkan untuk v4.0. Materi kepabeanan disusun dari peraturan yang dikenal umum dan ringkasan resmi; batas waktu banding Pasal 95 dan rincian audit PMK 114/2024 perlu diverifikasi terhadap naskah."
+ },
+ "regulations": [
+  {
+   "id": "UU-KEPABEANAN",
+   "title": "UU 10/1995 tentang Kepabeanan s.t.d.d. UU 17/2006",
+   "status": "berlaku",
+   "notes": "Dasar keberatan (Pasal 93/93A), banding (Pasal 95), audit (Pasal 86), penetapan (Pasal 16–17)."
+  },
+  {
+   "id": "PMK-51-2017-BC",
+   "title": "PMK 51/PMK.04/2017 Keberatan di Bidang Kepabeanan dan Cukai s.t.d.d. PMK 136/PMK.04/2022",
+   "status": "berlaku",
+   "notes": "Keberatan 60 hari (cukai 30 hari), jaminan sebesar tagihan, keputusan 60 hari."
+  },
+  {
+   "id": "PMK-114-2024-BC",
+   "title": "PMK 114/2024 Audit Kepabeanan dan Audit Cukai",
+   "status": "berlaku",
+   "notes": "Berlaku 1 Maret 2025; tata laksana PER-2/BC/2025."
+  },
+  {
+   "id": "PMK-160-2010-BC",
+   "title": "PMK 160/PMK.04/2010 Nilai Pabean untuk Penghitungan Bea Masuk s.t.d.t.d. PMK 62/PMK.04/2018",
+   "status": "berlaku",
+   "notes": "INP–DNP, unsur yang ditambahkan/dikurangkan ke nilai transaksi."
+  },
+  {
+   "id": "PMK-184-2017",
+   "title": "PMK 184/PMK.01/2017 Persyaratan untuk Menjadi Kuasa Hukum pada Pengadilan Pajak",
+   "status": "berlaku",
+   "notes": "Izin kuasa hukum bidang perpajakan & bidang kepabeanan dan cukai; permohonan elektronik PER-1/PP/2024."
+  },
+  {
+   "id": "PMK-65-2007-BC",
+   "title": "PMK 65/PMK.04/2007 Pengusaha Pengurusan Jasa Kepabeanan",
+   "status": "diubah",
+   "notes": "Berkas pengguna (berlabel PMK 65/2022). Ketentuan PPJK kini mengacu PMK 219/PMK.04/2019 — perlu verifikasi."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "e_bc_lab",
+   "n": "Hasil uji laboratorium BPIB / lab terakreditasi",
+   "d": "Komposisi, kadar, dan sifat teknis barang per nomor contoh"
+  },
+  {
+   "id": "e_bc_manual",
+   "n": "Katalog, manual teknis & foto barang",
+   "d": "Fungsi utama, spesifikasi, dan cara kerja barang yang diimpor"
+  },
+  {
+   "id": "e_bc_lisensi",
+   "n": "Perjanjian lisensi & bukti pembayaran royalti",
+   "d": "Objek lisensi, dasar perhitungan royalti, dan pihak yang menerima"
+  },
+  {
+   "id": "e_bc_tpdoc",
+   "n": "Dokumen penetapan harga intra-grup & nilai uji",
+   "d": "Analisis keadaan penjualan dan perbandingan dengan nilai uji (test value)"
+  },
+  {
+   "id": "e_bc_invoice",
+   "n": "Kontrak jual beli, invoice & skema diskon",
+   "d": "Diskon kuantitas tercantum sebelum barang diimpor"
+  },
+  {
+   "id": "e_bc_freight",
+   "n": "Freight invoice, B/L & polis asuransi aktual",
+   "d": "Biaya angkut dan asuransi yang benar-benar dibayar sampai pelabuhan impor"
+  },
+  {
+   "id": "e_bc_agency",
+   "n": "Buying agency agreement",
+   "d": "Agen bertindak untuk dan atas nama pembeli; komisi dibayar pembeli"
+  },
+  {
+   "id": "e_bc_pricebrk",
+   "n": "Rincian harga pemasok (cost breakdown)",
+   "d": "Menunjukkan biaya cetakan/tooling sudah termasuk dalam harga barang"
+  },
+  {
+   "id": "e_bc_skaver",
+   "n": "Hasil verifikasi SKA dari otoritas penerbit",
+   "d": "Jawaban retroactive check yang mengonfirmasi keaslian & asal barang"
+  },
+  {
+   "id": "e_bc_konversi",
+   "n": "Laporan konversi KITE & dokumen ekspor (PEB)",
+   "d": "Rekonsiliasi bahan baku impor dengan barang jadi yang telah diekspor"
+  },
+  {
+   "id": "e_bc_scrap",
+   "n": "Berita acara pemusnahan/penilaian sisa produksi",
+   "d": "Disaksikan pejabat bea cukai; nilai sisa (scrap) yang wajar"
+  },
+  {
+   "id": "e_bc_ndpbm",
+   "n": "Penetapan NDPBM mingguan & bukti tanggal pendaftaran PIB",
+   "d": "Kurs yang berlaku pada tanggal pendaftaran pemberitahuan pabean"
+  },
+  {
+   "id": "e_bc_cont",
+   "n": "Bukti pemeriksaan fisik & BAP jalur merah",
+   "d": "Hasil pemeriksaan fisik: jumlah, jenis, dan kondisi barang"
+  },
+  {
+   "id": "e_bc_pl",
+   "n": "Packing list & daftar kemasan",
+   "d": "Jumlah koli, berat, dan merek kemasan"
+  },
+  {
+   "id": "e_bc_sppb",
+   "n": "SPPB & bukti pembayaran bea masuk",
+   "d": "Persetujuan pengeluaran barang dan bukti setor"
+  }
+ ],
+ "disputes": [
+  {
+   "id": "d-bc-hs-komponen",
+   "dom": "bc",
+   "topic": "kepabeanan",
+   "tax": "Bea Masuk (tarif)",
+   "g": "B",
+   "cl": [
+    "badan",
+    "pma"
+   ],
+   "st": [
+    "inpbc",
+    "auditbc",
+    "kbrbc",
+    "banding"
+   ],
+   "weak": "pab",
+   "amt": [
+    80000000,
+    900000000
+   ],
+   "ev": "e_bc_manual",
+   "t": "Pejabat menetapkan \"komponen mesin\" yang diimpor klien sebagai barang jadi belum dirakit (tarif lebih tinggi), dengan kekurangan bea masuk & PDRI {A}.",
+   "a": [
+    "Komponen yang diimpor belum memiliki karakter utama barang jadi (manual teknis menunjukkan fungsi esensial ada di modul yang tidak ikut diimpor), sehingga KUMHS 2(a) tidak berlaku dan klasifikasi mengikuti uraian pos bagian/komponen.",
+    "Kami biasa mengimpor barang ini dengan pos yang sama sejak dulu.",
+    "Tarif pos yang ditetapkan pejabat terlalu memberatkan industri dalam negeri.",
+    "Nama barang di invoice tertulis \"parts\", jadi pasti pos bagian."
+   ],
+   "v": {
+    "p": 0.3,
+    "a": [
+     "Nama di invoice \"parts\" sudah cukup.",
+     "Pengiriman dipecah menjadi beberapa kontainer sehingga tiap kontainer hanya berisi komponen."
+    ],
+    "why": "Bila komponen yang diimpor sudah memiliki karakter utama barang jadi (atau seluruh komponen tiba dalam satu pengapalan untuk dirakit), KUMHS 2(a) mengklasifikasikannya sebagai barang jadi; penetapan pejabat benar."
+   },
+   "why": "Klasifikasi ditentukan oleh uraian pos dan catatan bagian/bab (KUMHS 1) serta KUMHS 2(a) untuk barang tidak lengkap; bukti fungsi teknis menentukan ada-tidaknya karakter utama.",
+   "basis": "UU 10/1995 s.t.d.d. UU 17/2006 tentang Kepabeanan Pasal 14; BTKI 2022 & KUMHS 1–2(a)",
+   "fisk": [
+    "Barang ini tinggal dirakit; karakter utamanya sudah ada.",
+    "Uraian invoice tidak mengikat klasifikasi."
+   ]
+  },
+  {
+   "id": "d-bc-hs-multifungsi",
+   "dom": "bc",
+   "topic": "kepabeanan",
+   "tax": "Bea Masuk (tarif)",
+   "g": "A",
+   "cl": [
+    "badan",
+    "pma"
+   ],
+   "st": [
+    "inpbc",
+    "auditbc",
+    "kbrbc",
+    "banding"
+   ],
+   "weak": "pab",
+   "amt": [
+    200000000,
+    2000000000
+   ],
+   "ev": "e_bc_manual",
+   "t": "Mesin multifungsi milik klien diklasifikasikan pejabat menurut fungsi sekunder (pos bertarif 10%), bukan fungsi utama; tagihan {A}.",
+   "a": [
+    "Barang multifungsi diklasifikasikan menurut fungsi utamanya (catatan Bagian XVI) — spesifikasi & data penggunaan menunjukkan fungsi utama adalah pencetakan industri, bukan pemindaian.",
+    "Fungsi sekunder hanya dipakai sesekali, jadi tidak relevan.",
+    "Pejabat seharusnya memilih pos dengan tarif terendah.",
+    "Kami sudah membayar PPN impor, jadi bea masuk tidak perlu dipersoalkan."
+   ],
+   "why": "Untuk mesin yang dapat melakukan beberapa fungsi, catatan Bagian XVI mengarahkan klasifikasi ke fungsi utama; bila tidak dapat ditentukan, berlaku KUMHS 3.",
+   "basis": "UU 10/1995 s.t.d.d. UU 17/2006 tentang Kepabeanan Pasal 14; Catatan Bagian XVI BTKI 2022; KUMHS 3",
+   "fisk": [
+    "Fungsi pemindaian juga dipasarkan dalam brosur.",
+    "Pos yang kami tetapkan lebih spesifik."
+   ]
+  },
+  {
+   "id": "d-bc-hs-kimia",
+   "dom": "bc",
+   "topic": "kepabeanan",
+   "tax": "Bea Masuk (tarif)",
+   "g": "B",
+   "cl": [
+    "badan",
+    "pma"
+   ],
+   "st": [
+    "inpbc",
+    "auditbc",
+    "kbrbc",
+    "banding"
+   ],
+   "weak": "pab",
+   "amt": [
+    50000000,
+    600000000
+   ],
+   "ev": "e_bc_lab",
+   "t": "Bahan kimia impor klien diklasifikasikan sebagai \"preparat kimia campuran\" (Bab 38), bukan senyawa organik terpisah (Bab 29); kekurangan bayar {A}.",
+   "a": [
+    "Hasil uji laboratorium menunjukkan senyawa terpisah dengan kemurnian yang memenuhi catatan Bab 29 (pengotor hanya dari proses produksi), sehingga klasifikasi Bab 29 sudah benar.",
+    "Pemasok menyatakan barangnya murni.",
+    "Bab 38 hanya untuk barang konsumsi rumah tangga.",
+    "Selisih tarifnya kecil, jadi penetapan tidak perlu."
+   ],
+   "v": {
+    "p": 0.3,
+    "a": [
+     "Pemasok menyatakan barangnya murni.",
+     "Zat tambahan hanya sedikit sehingga bisa diabaikan."
+    ],
+    "why": "Bila lab menemukan zat tambahan yang sengaja dicampurkan untuk tujuan penggunaan tertentu, barang bukan lagi senyawa terpisah menurut catatan Bab 29; penetapan Bab 38 benar."
+   },
+   "why": "Catatan Bab 29 membatasi pos senyawa organik pada senyawa terpisah (termasuk pengotor proses); uji laboratorium adalah bukti kunci.",
+   "basis": "UU 10/1995 s.t.d.d. UU 17/2006 tentang Kepabeanan Pasal 14; Catatan Bab 29 & 38 BTKI 2022",
+   "fisk": [
+    "Label kemasan menyebut \"formulated\".",
+    "Kami punya hasil lab pembanding."
+   ]
+  },
+  {
+   "id": "d-bc-nilai-royalti",
+   "dom": "bc",
+   "topic": "kepabeanan",
+   "tax": "Bea Masuk (nilai pabean)",
+   "g": "A",
+   "cl": [
+    "pma",
+    "badan"
+   ],
+   "st": [
+    "inpbc",
+    "auditbc",
+    "kbrbc",
+    "banding"
+   ],
+   "weak": "pab",
+   "amt": [
+    300000000,
+    4000000000
+   ],
+   "ev": "e_bc_lisensi",
+   "t": "Royalti merek yang dibayar klien kepada {F} ditambahkan ke nilai pabean bahan baku impor; kekurangan bea masuk & PDRI {A}.",
+   "a": [
+    "Royalti dibayar atas hak memakai merek pada produk jadi yang diproduksi di Indonesia; bukan syarat jual beli bahan baku dan tidak terkait barang impor, sehingga tidak ditambahkan ke nilai transaksi.",
+    "Royalti sudah dipotong PPh 26, jadi tidak boleh dikenai bea masuk lagi.",
+    "Perjanjian lisensi dibuat dengan perusahaan berbeda dari pemasok.",
+    "Nilai royalti kecil dibanding nilai impor."
+   ],
+   "v": {
+    "p": 0.35,
+    "a": [
+     "Royalti sudah dipotong PPh 26.",
+     "Perjanjian lisensi dibuat dengan perusahaan berbeda dari pemasok."
+    ],
+    "why": "Bila pembayaran royalti merupakan syarat agar bahan baku dapat dibeli dan terkait dengan barang impor, royalti wajib ditambahkan ke nilai transaksi; penetapan benar."
+   },
+   "why": "Royalti dan biaya lisensi ditambahkan ke harga yang dibayar hanya bila terkait barang impor dan merupakan syarat jual beli.",
+   "basis": "UU 10/1995 s.t.d.d. UU 17/2006 tentang Kepabeanan Pasal 15; PMK 160/PMK.04/2010 s.t.d.t.d. PMK 62/PMK.04/2018",
+   "fisk": [
+    "Tanpa lisensi, pemasok tidak mau menjual.",
+    "Royalti dihitung dari penjualan produk yang memakai bahan impor."
+   ]
+  },
+  {
+   "id": "d-bc-nilai-hubungan",
+   "dom": "bc",
+   "topic": "kepabeanan",
+   "tax": "Bea Masuk (nilai pabean)",
+   "g": "S",
+   "cl": [
+    "pma"
+   ],
+   "st": [
+    "inpbc",
+    "auditbc",
+    "kbrbc",
+    "banding"
+   ],
+   "weak": "pab",
+   "amt": [
+    500000000,
+    8000000000
+   ],
+   "ev": "e_bc_tpdoc",
+   "t": "Pejabat menolak nilai transaksi impor klien dari induk di {F} karena ada hubungan istimewa, lalu memakai metode nilai transaksi barang serupa; tagihan {A}.",
+   "a": [
+    "Hubungan istimewa saja tidak cukup menolak nilai transaksi; analisis keadaan penjualan dan perbandingan dengan nilai uji membuktikan harga tidak dipengaruhi hubungan istimewa.",
+    "Harga transfer sudah disetujui DJP lewat APA, jadi otomatis diterima bea cukai.",
+    "Pejabat wajib memakai metode deduksi, bukan barang serupa.",
+    "Induk perusahaan menjual dengan harga yang sama ke seluruh dunia."
+   ],
+   "why": "Nilai transaksi antara pihak berhubungan diterima bila importir membuktikan hubungan istimewa tidak memengaruhi harga (keadaan penjualan atau nilai uji); dokumen TP perpajakan dapat menjadi pendukung tetapi tidak otomatis mengikat bea cukai.",
+   "basis": "UU 10/1995 s.t.d.d. UU 17/2006 tentang Kepabeanan Pasal 15; PMK 160/PMK.04/2010 s.t.d.t.d. PMK 62/PMK.04/2018 (hubungan istimewa)",
+   "fisk": [
+    "Harga di bawah data pembanding DENISA.",
+    "Induk menentukan harga sepihak."
+   ]
+  },
+  {
+   "id": "d-bc-nilai-diskon",
+   "dom": "bc",
+   "topic": "kepabeanan",
+   "tax": "Bea Masuk (nilai pabean)",
+   "g": "C",
+   "cl": [
+    "badan",
+    "pma"
+   ],
+   "st": [
+    "inpbc",
+    "auditbc",
+    "kbrbc",
+    "banding"
+   ],
+   "weak": "pab",
+   "amt": [
+    20000000,
+    250000000
+   ],
+   "ev": "e_bc_invoice",
+   "t": "Diskon kuantitas di invoice klien tidak diakui; nilai pabean dinaikkan ke harga daftar sehingga timbul kekurangan bayar {A}.",
+   "a": [
+    "Diskon kuantitas tercantum dalam kontrak dan invoice sebelum barang diimpor dan benar-benar mengurangi harga yang dibayar, sehingga menjadi bagian dari nilai transaksi.",
+    "Diskon diberikan karena kami pelanggan lama, jadi wajar.",
+    "Diskon akan dibayar kembali setelah barang dijual.",
+    "Pejabat seharusnya memakai harga terendah di pasar."
+   ],
+   "v": {
+    "p": 0.3,
+    "a": [
+     "Diskon diberikan karena kami pelanggan lama.",
+     "Diskon diterima sebagai kredit nota setelah impor."
+    ],
+    "why": "Diskon yang baru diberikan setelah impor (misalnya rebate di akhir tahun) atau bersyarat penjualan kembali tidak mengurangi nilai transaksi; penetapan benar."
+   },
+   "why": "Potongan harga yang disepakati dan berlaku sebelum impor merupakan bagian dari harga yang sebenarnya dibayar.",
+   "basis": "UU 10/1995 s.t.d.d. UU 17/2006 tentang Kepabeanan Pasal 15; PMK 160/PMK.04/2010 s.t.d.t.d. PMK 62/PMK.04/2018",
+   "fisk": [
+    "Diskon 25% tidak wajar.",
+    "Kami tidak melihat dasar diskon di kontrak."
+   ]
+  },
+  {
+   "id": "d-bc-nilai-freight",
+   "dom": "bc",
+   "topic": "kepabeanan",
+   "tax": "Bea Masuk (nilai pabean)",
+   "g": "C",
+   "cl": [
+    "badan",
+    "pma"
+   ],
+   "st": [
+    "inpbc",
+    "auditbc",
+    "kbrbc",
+    "banding"
+   ],
+   "weak": "pab",
+   "amt": [
+    15000000,
+    180000000
+   ],
+   "ev": "e_bc_freight",
+   "t": "PIB klien memakai harga FOB; pejabat menambahkan biaya angkut dan asuransi estimasi sehingga nilai CIF naik dan timbul tagihan {A}.",
+   "a": [
+    "Biaya angkut dan asuransi memang ditambahkan, tetapi harus memakai biaya aktual yang dibuktikan freight invoice, B/L, dan polis, bukan estimasi; selisih tagihan dihitung ulang.",
+    "Barang dikirim dengan kapal sendiri sehingga tidak ada biaya angkut.",
+    "Asuransi tidak pernah ditambahkan ke nilai pabean.",
+    "Pemasok yang menanggung risiko, jadi biaya angkut bukan urusan importir."
+   ],
+   "why": "Nilai pabean dihitung CIF; biaya angkut dan asuransi yang dipakai adalah biaya yang sebenarnya dibayar bila didukung bukti.",
+   "basis": "UU 10/1995 s.t.d.d. UU 17/2006 tentang Kepabeanan Pasal 15; PMK 160/PMK.04/2010 s.t.d.t.d. PMK 62/PMK.04/2018",
+   "fisk": [
+    "Freight invoice baru diserahkan setelah penetapan.",
+    "Estimasi kami memakai tarif umum."
+   ]
+  },
+  {
+   "id": "d-bc-nilai-komisi",
+   "dom": "bc",
+   "topic": "kepabeanan",
+   "tax": "Bea Masuk (nilai pabean)",
+   "g": "B",
+   "cl": [
+    "badan",
+    "pma"
+   ],
+   "st": [
+    "inpbc",
+    "auditbc",
+    "kbrbc",
+    "banding"
+   ],
+   "weak": "pab",
+   "amt": [
+    40000000,
+    500000000
+   ],
+   "ev": "e_bc_agency",
+   "t": "Komisi yang dibayar klien kepada agen di {F} ditambahkan ke nilai pabean sebagai komisi penjualan; kekurangan bayar {A}.",
+   "a": [
+    "Agen bertindak untuk dan atas nama pembeli (buying agent) dan komisinya dibayar pembeli; komisi pembelian tidak ditambahkan ke nilai transaksi.",
+    "Komisi dibayar lewat rekening berbeda, jadi tidak terkait barang.",
+    "Semua komisi dikecualikan dari nilai pabean.",
+    "Agen tersebut juga mewakili banyak pembeli lain."
+   ],
+   "v": {
+    "p": 0.3,
+    "a": [
+     "Semua komisi dikecualikan.",
+     "Komisi dibayar lewat rekening berbeda."
+    ],
+    "why": "Bila agen sebenarnya bertindak untuk penjual (selling agent) atau dikendalikan penjual, komisinya adalah komisi penjualan yang wajib ditambahkan; penetapan benar."
+   },
+   "why": "Komisi penjualan dan jasa perantara ditambahkan ke harga yang dibayar, kecuali komisi pembelian.",
+   "basis": "UU 10/1995 s.t.d.d. UU 17/2006 tentang Kepabeanan Pasal 15; PMK 160/PMK.04/2010 s.t.d.t.d. PMK 62/PMK.04/2018",
+   "fisk": [
+    "Agen menerima bonus dari pemasok.",
+    "Perjanjian agen tidak menyebut kewenangan pembeli."
+   ]
+  },
+  {
+   "id": "d-bc-nilai-tooling",
+   "dom": "bc",
+   "topic": "kepabeanan",
+   "tax": "Bea Masuk (nilai pabean)",
+   "g": "B",
+   "cl": [
+    "badan",
+    "pma"
+   ],
+   "st": [
+    "auditbc",
+    "kbrbc",
+    "banding"
+   ],
+   "weak": "pab",
+   "amt": [
+    60000000,
+    700000000
+   ],
+   "ev": "e_bc_pricebrk",
+   "t": "Auditor menemukan cetakan (mold) yang dipasok klien kepada pemasok di {F} secara cuma-cuma; nilai mold ditambahkan ke nilai pabean (assist), tagihan {A}.",
+   "a": [
+    "Rincian harga pemasok menunjukkan biaya mold sudah dibebankan dan termasuk dalam harga barang per unit, sehingga menambahkannya lagi berarti menghitung dua kali.",
+    "Mold dibuat di Indonesia, jadi tidak terkena bea masuk.",
+    "Mold sudah disusutkan habis di pembukuan.",
+    "Assist hanya berlaku untuk bahan baku, bukan alat."
+   ],
+   "v": {
+    "p": 0.45,
+    "a": [
+     "Mold dibuat di Indonesia.",
+     "Mold sudah disusutkan habis."
+    ],
+    "why": "Bila mold/tooling dipasok pembeli tanpa biaya dan belum termasuk dalam harga, nilainya (dialokasikan secara wajar) wajib ditambahkan sebagai assist; penetapan benar."
+   },
+   "why": "Barang/jasa yang dipasok pembeli secara cuma-cuma (assist) ditambahkan hanya bila belum termasuk dalam harga yang dibayar.",
+   "basis": "UU 10/1995 s.t.d.d. UU 17/2006 tentang Kepabeanan Pasal 15; PMK 160/PMK.04/2010 s.t.d.t.d. PMK 62/PMK.04/2018",
+   "fisk": [
+    "Mold dikirim ke pemasok tanpa tagihan.",
+    "Harga unit tidak berubah setelah mold dikirim."
+   ]
+  },
+  {
+   "id": "d-bc-ska",
+   "dom": "bc",
+   "topic": "kepabeanan",
+   "tax": "Bea Masuk (tarif preferensi)",
+   "g": "A",
+   "cl": [
+    "badan",
+    "pma"
+   ],
+   "st": [
+    "inpbc",
+    "auditbc",
+    "kbrbc",
+    "banding"
+   ],
+   "weak": "pab",
+   "amt": [
+    100000000,
+    1500000000
+   ],
+   "ev": "e_bc_skaver",
+   "t": "Tarif preferensi FTA atas impor klien dari {F} dibatalkan karena keraguan atas Surat Keterangan Asal (SKA); bea masuk tarif umum ditagih {A}.",
+   "a": [
+    "Pejabat telah meminta verifikasi (retroactive check) ke otoritas penerbit dan jawabannya mengonfirmasi keaslian SKA dan asal barang; kesalahan ketik minor tidak menggugurkan preferensi.",
+    "SKA dari negara anggota FTA selalu diterima tanpa pemeriksaan.",
+    "Pemasok berjanji mengganti selisih bea masuk.",
+    "Tarif umum seharusnya tidak berlaku untuk barang dari negara FTA."
+   ],
+   "v": {
+    "p": 0.3,
+    "a": [
+     "SKA selalu diterima tanpa pemeriksaan.",
+     "Barang hanya transit sebentar di negara ketiga."
+    ],
+    "why": "Bila hasil verifikasi menyatakan asal tidak terpenuhi, SKA tidak sah, atau ketentuan pengiriman langsung dilanggar tanpa dokumen yang sah, tarif preferensi tidak dapat diberikan; penetapan benar."
+   },
+   "why": "Tarif preferensi bergantung pada pemenuhan ketentuan asal barang dan SKA yang sah; verifikasi ke otoritas penerbit adalah bukti utama.",
+   "basis": "UU 10/1995 s.t.d.d. UU 17/2006 tentang Kepabeanan Pasal 13; ketentuan tarif preferensi & Rules of Origin perjanjian perdagangan",
+   "fisk": [
+    "Tanda tangan SKA tidak sesuai spesimen.",
+    "Barang singgah di negara ketiga."
+   ]
+  },
+  {
+   "id": "d-bc-kite",
+   "dom": "bc",
+   "topic": "kepabeanan",
+   "tax": "Bea Masuk & PDRI (fasilitas KITE)",
+   "g": "A",
+   "cl": [
+    "badan",
+    "pma"
+   ],
+   "st": [
+    "auditbc",
+    "kbrbc",
+    "banding"
+   ],
+   "weak": "pab",
+   "amt": [
+    300000000,
+    5000000000
+   ],
+   "ev": "e_bc_konversi",
+   "t": "Auditor menilai sebagian bahan baku KITE klien tidak dapat dipertanggungjawabkan ekspornya; pembebasan dicabut dan tagihan {A}.",
+   "a": [
+    "Laporan konversi (BOM) yang direkonsiliasi dengan PEB menunjukkan seluruh bahan baku telah diolah dan barang jadinya diekspor dalam jangka waktu fasilitas.",
+    "Fasilitas KITE berlaku seumur hidup sejak izin terbit.",
+    "Sisa bahan baku boleh dijual lokal tanpa kewajiban apa pun.",
+    "Ekspor dilakukan lewat afiliasi, jadi tidak perlu dilaporkan."
+   ],
+   "v": {
+    "p": 0.35,
+    "a": [
+     "Sisa bahan baku boleh dijual lokal.",
+     "Ekspor lewat afiliasi tidak perlu dilaporkan."
+    ],
+    "why": "Bahan baku yang tidak diekspor sebagai barang jadi atau dijual ke pasar lokal tanpa pelunasan wajib dibayar bea masuk & PDRI-nya beserta sanksinya; temuan auditor benar."
+   },
+   "why": "Pembebasan KITE dipertanggungjawabkan lewat laporan konversi dan bukti ekspor; rekonsiliasi kuantitas adalah kunci.",
+   "basis": "UU 10/1995 s.t.d.d. UU 17/2006 tentang Kepabeanan Pasal 26 (pembebasan); ketentuan KITE Pembebasan",
+   "fisk": [
+    "Rasio konversi berbeda dengan uji petik.",
+    "Ada stok yang tidak tercatat di IT Inventory."
+   ]
+  },
+  {
+   "id": "d-bc-kb-scrap",
+   "dom": "bc",
+   "topic": "kepabeanan",
+   "tax": "Bea Masuk & PDRI (kawasan berikat)",
+   "g": "B",
+   "cl": [
+    "badan",
+    "pma"
+   ],
+   "st": [
+    "auditbc",
+    "kbrbc",
+    "banding"
+   ],
+   "weak": "pab",
+   "amt": [
+    50000000,
+    600000000
+   ],
+   "ev": "e_bc_scrap",
+   "t": "Pengeluaran sisa produksi dari kawasan berikat klien ke dalam daerah pabean lain dikenai bea masuk seolah barang jadi; tagihan {A}.",
+   "a": [
+    "Barang yang dikeluarkan adalah sisa produksi (scrap) yang telah diperiksa dan dinilai pejabat; pungutan dihitung atas kondisi dan nilai scrap, bukan nilai barang jadi.",
+    "Scrap dari kawasan berikat selalu bebas pungutan.",
+    "Scrap dijual ke pengepul kecil, jadi bukan impor.",
+    "Nilai scrap sudah dikenai PPh final."
+   ],
+   "why": "Pengeluaran barang dari kawasan berikat ke tempat lain dalam daerah pabean dipungut sesuai jenis, kondisi, dan nilai barang saat dikeluarkan.",
+   "basis": "UU 10/1995 s.t.d.d. UU 17/2006 tentang Kepabeanan Pasal 44; ketentuan kawasan berikat",
+   "fisk": [
+    "Scrap masih bisa dipakai sebagai komponen.",
+    "Nilai scrap tidak didukung penilaian independen."
+   ]
+  },
+  {
+   "id": "d-bc-ndpbm",
+   "dom": "bc",
+   "topic": "kepabeanan",
+   "tax": "Bea Masuk (kurs)",
+   "g": "C",
+   "cl": [
+    "badan",
+    "pma",
+    "opu"
+   ],
+   "st": [
+    "inpbc",
+    "auditbc",
+    "kbrbc",
+    "banding"
+   ],
+   "weak": "pab",
+   "amt": [
+    10000000,
+    100000000
+   ],
+   "ev": "e_bc_ndpbm",
+   "t": "Pejabat menghitung ulang bea masuk klien memakai kurs pada tanggal kedatangan kapal, sehingga timbul tagihan {A}.",
+   "a": [
+    "Nilai Dasar Penghitungan Bea Masuk (NDPBM) yang berlaku adalah kurs pada tanggal pendaftaran pemberitahuan pabean impor, sesuai bukti pendaftaran PIB.",
+    "Kurs seharusnya memakai kurs tengah BI hari pembayaran.",
+    "Kurs tidak berpengaruh karena invoice dalam rupiah.",
+    "Importir boleh memilih kurs yang paling menguntungkan."
+   ],
+   "why": "Kurs untuk menghitung bea masuk adalah NDPBM yang berlaku pada tanggal pendaftaran pemberitahuan pabean impor.",
+   "basis": "UU 10/1995 s.t.d.d. UU 17/2006 tentang Kepabeanan Pasal 15–16; ketentuan NDPBM",
+   "fisk": [
+    "Tanggal kedatangan lebih dulu dari pendaftaran.",
+    "Invoice diterbitkan sebelum kenaikan kurs."
+   ]
+  },
+  {
+   "id": "d-bc-jumlah",
+   "dom": "bc",
+   "topic": "kepabeanan",
+   "tax": "Bea Masuk (jumlah/jenis)",
+   "g": "B",
+   "cl": [
+    "badan",
+    "pma",
+    "opu"
+   ],
+   "st": [
+    "inpbc",
+    "kbrbc",
+    "banding"
+   ],
+   "weak": "pab",
+   "amt": [
+    20000000,
+    300000000
+   ],
+   "ev": "e_bc_cont",
+   "t": "Hasil pemeriksaan fisik jalur merah atas impor klien dicatat \"jumlah lebih\" dari PIB; pejabat menetapkan tagihan dan denda {A}.",
+   "a": [
+    "BAP pemeriksaan fisik menunjukkan selisih karena satuan berbeda (set vs pieces) yang telah dijelaskan di packing list; jumlah barang sesuai kontrak sehingga tidak ada kekurangan bayar.",
+    "Selisih jumlah lazim terjadi dan selalu ditoleransi.",
+    "Kelebihan barang adalah bonus pemasok sehingga tidak perlu dibayar.",
+    "Pemeriksaan fisik dilakukan tanpa kehadiran kami, jadi batal demi hukum."
+   ],
+   "v": {
+    "p": 0.35,
+    "a": [
+     "Kelebihan barang adalah bonus pemasok.",
+     "Selisih jumlah selalu ditoleransi."
+    ],
+    "why": "Bila benar ada kelebihan barang yang tidak diberitahukan, bea masuk atas kelebihan itu terutang dan dapat dikenai sanksi administrasi; penetapan benar."
+   },
+   "why": "Pemberitahuan pabean harus sesuai jumlah dan jenis barang; selisih karena satuan yang dapat dijelaskan bukan kekurangan pembayaran.",
+   "basis": "UU 10/1995 s.t.d.d. UU 17/2006 tentang Kepabeanan Pasal 16 & 82",
+   "fisk": [
+    "BAP mencatat 20 koli lebih.",
+    "Packing list baru diserahkan belakangan."
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "f-40-kbr-60",
+   "topic": "kepabeanan",
+   "g": "B",
+   "tags": [
+    "kuasabc",
+    "ahlikpb"
+   ],
+   "subj": "pabean",
+   "src": "PMK 51/PMK.04/2017 s.t.d.d. PMK 136/PMK.04/2022; Pasal 93 UU Kepabeanan",
+   "f": "Keberatan atas penetapan pejabat bea dan cukai di bidang kepabeanan diajukan tertulis kepada Direktur Jenderal Bea dan Cukai paling lama 60 hari sejak tanggal penetapan.",
+   "q": "Batas waktu keberatan kepabeanan atas SPTNP?",
+   "o": [
+    "60 hari sejak tanggal penetapan",
+    "3 bulan sejak SPTNP dikirim",
+    "30 hari sejak barang keluar",
+    "1 tahun sejak PIB didaftarkan"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-40-kbr-cukai",
+   "topic": "kepabeanan",
+   "g": "B",
+   "tags": [
+    "kuasabc",
+    "ahlikpb"
+   ],
+   "subj": "pabean",
+   "src": "PMK 51/PMK.04/2017 s.t.d.d. PMK 136/PMK.04/2022; Pasal 41 UU Cukai",
+   "f": "Berbeda dengan kepabeanan, keberatan di bidang cukai diajukan paling lama 30 hari sejak tanggal diterimanya surat tagihan.",
+   "q": "Batas waktu keberatan di bidang cukai?",
+   "o": [
+    "30 hari sejak surat tagihan diterima",
+    "60 hari sejak penetapan",
+    "3 bulan sejak pemeriksaan",
+    "14 hari kerja"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-40-kbr-jaminan",
+   "topic": "kepabeanan",
+   "g": "B",
+   "tags": [
+    "kuasabc",
+    "ahlikpb"
+   ],
+   "subj": "pabean",
+   "src": "PMK 51/PMK.04/2017 s.t.d.d. PMK 136/PMK.04/2022 Pasal 5",
+   "f": "Pengaju keberatan kepabeanan wajib menyerahkan jaminan sebesar tagihan yang harus dibayar, dengan masa penjaminan 60 hari sejak tanda terima berkas; jaminan tidak wajib bila tagihan sudah dilunasi.",
+   "q": "Syarat jaminan keberatan kepabeanan?",
+   "o": [
+    "Jaminan sebesar tagihan, kecuali tagihan sudah dilunasi",
+    "Tidak ada jaminan karena tagihan tertangguh",
+    "Jaminan 50% dari tagihan",
+    "Jaminan hanya untuk importir baru"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-40-kbr-putus",
+   "topic": "kepabeanan",
+   "g": "A",
+   "tags": [
+    "kuasabc",
+    "ahlikpb"
+   ],
+   "subj": "pabean",
+   "src": "PMK 51/PMK.04/2017 s.t.d.d. PMK 136/PMK.04/2022",
+   "f": "Direktur Jenderal memutus keberatan paling lama 60 hari sejak tanda terima berkas; bila lewat tanpa keputusan, keberatan dianggap dikabulkan.",
+   "q": "Akibat DJBC tidak memutus keberatan dalam 60 hari?",
+   "o": [
+    "Keberatan dianggap dikabulkan",
+    "Keberatan dianggap ditolak",
+    "Otomatis diteruskan ke Pengadilan Pajak",
+    "Jangka waktu diperpanjang 60 hari"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-40-inp-dnp",
+   "topic": "kepabeanan",
+   "g": "B",
+   "tags": [
+    "kuasabc",
+    "ahlikpb"
+   ],
+   "subj": "pabean",
+   "src": "PMK 160/PMK.04/2010 s.t.d.t.d. PMK 62/PMK.04/2018",
+   "f": "Bila nilai pabean yang diberitahukan diragukan, pejabat menerbitkan Informasi Nilai Pabean (INP) dan importir menyerahkan Deklarasi Nilai Pabean (DNP) beserta dokumen pendukung paling lama 3 hari kerja.",
+   "q": "Jawaban importir atas INP disebut apa?",
+   "o": [
+    "Deklarasi Nilai Pabean (DNP)",
+    "Surat Keberatan",
+    "Nota Hasil Intelijen",
+    "Surat Pemberitahuan Jalur Merah"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-40-sptnp-30",
+   "topic": "kepabeanan",
+   "g": "B",
+   "tags": [
+    "kuasabc",
+    "ahlikpb"
+   ],
+   "subj": "pabean",
+   "src": "Pasal 16 UU Kepabeanan",
+   "f": "Pejabat bea dan cukai dapat menetapkan tarif dan nilai pabean paling lama 30 hari sejak tanggal pendaftaran pemberitahuan pabean impor; hasilnya dituangkan dalam SPTNP.",
+   "q": "Jangka waktu penetapan tarif & nilai pabean oleh pejabat?",
+   "o": [
+    "30 hari sejak pendaftaran PIB",
+    "2 tahun sejak pendaftaran PIB",
+    "5 tahun",
+    "3 hari kerja"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-40-spktnp-2th",
+   "topic": "kepabeanan",
+   "g": "A",
+   "tags": [
+    "kuasabc",
+    "ahlikpb"
+   ],
+   "subj": "pabean",
+   "src": "Pasal 17 UU Kepabeanan",
+   "f": "Direktur Jenderal dapat menetapkan kembali tarif dan nilai pabean dalam jangka waktu 2 tahun sejak tanggal pendaftaran pemberitahuan pabean, berdasarkan penelitian ulang atau audit; hasilnya berupa SPKTNP.",
+   "q": "Batas waktu penetapan kembali (SPKTNP)?",
+   "o": [
+    "2 tahun sejak pendaftaran pemberitahuan pabean",
+    "30 hari",
+    "10 tahun",
+    "Tanpa batas waktu"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-40-nilai-transaksi",
+   "topic": "kepabeanan",
+   "g": "C",
+   "tags": [
+    "kuasabc",
+    "ahlikpb"
+   ],
+   "subj": "pabean",
+   "src": "Pasal 15 UU Kepabeanan",
+   "f": "Nilai pabean untuk menghitung bea masuk pada dasarnya adalah nilai transaksi barang yang bersangkutan; metode lain dipakai berurutan bila nilai transaksi tidak dapat diterima.",
+   "q": "Metode utama nilai pabean?",
+   "o": [
+    "Nilai transaksi barang bersangkutan",
+    "Harga eceran di dalam negeri",
+    "Nilai buku importir",
+    "Harga tertinggi data pembanding"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-40-komisi-beli",
+   "topic": "kepabeanan",
+   "g": "B",
+   "tags": [
+    "kuasabc",
+    "ahlikpb"
+   ],
+   "subj": "pabean",
+   "src": "PMK 160/PMK.04/2010 s.t.d.t.d. PMK 62/PMK.04/2018",
+   "f": "Komisi penjualan dan jasa perantara ditambahkan ke harga yang dibayar, tetapi komisi pembelian (buying commission) tidak ditambahkan ke nilai transaksi.",
+   "q": "Komisi mana yang TIDAK ditambahkan ke nilai pabean?",
+   "o": [
+    "Komisi pembelian",
+    "Komisi penjualan",
+    "Jasa perantara (brokerage)",
+    "Royalti syarat jual beli"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-40-royalti",
+   "topic": "kepabeanan",
+   "g": "A",
+   "tags": [
+    "kuasabc",
+    "ahlikpb"
+   ],
+   "subj": "pabean",
+   "src": "PMK 160/PMK.04/2010 s.t.d.t.d. PMK 62/PMK.04/2018",
+   "f": "Royalti dan biaya lisensi ditambahkan ke nilai transaksi bila terkait dengan barang impor dan dibayar sebagai syarat jual beli barang tersebut.",
+   "q": "Kapan royalti ditambahkan ke nilai pabean?",
+   "o": [
+    "Terkait barang impor dan menjadi syarat jual beli",
+    "Selalu, setiap ada pembayaran royalti",
+    "Hanya bila dibayar tunai",
+    "Tidak pernah"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-40-kumhs1",
+   "topic": "kepabeanan",
+   "g": "C",
+   "tags": [
+    "kuasabc",
+    "ahlikpb"
+   ],
+   "subj": "pabean",
+   "src": "BTKI 2022 — Ketentuan Umum untuk Menginterpretasi HS (KUMHS) 1",
+   "f": "Judul bagian, bab, dan subbab hanya untuk mempermudah referensi; klasifikasi ditentukan menurut uraian pos dan catatan bagian atau bab yang bersangkutan.",
+   "q": "Dasar utama klasifikasi barang menurut KUMHS 1?",
+   "o": [
+    "Uraian pos dan catatan bagian/bab",
+    "Judul bab",
+    "Nama barang di invoice",
+    "Tarif terendah"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-40-kumhs2a",
+   "topic": "kepabeanan",
+   "g": "B",
+   "tags": [
+    "kuasabc",
+    "ahlikpb"
+   ],
+   "subj": "pabean",
+   "src": "BTKI 2022 — KUMHS 2(a)",
+   "f": "Barang yang tidak lengkap atau belum rampung diklasifikasikan sebagai barang lengkap bila pada saat diajukan telah memiliki karakter utama barang lengkapnya, termasuk barang yang diimpor dalam keadaan terurai.",
+   "q": "Barang terurai yang telah memiliki karakter utama barang jadi diklasifikasikan sebagai?",
+   "o": [
+    "Barang lengkap/jadi",
+    "Bagian atau komponen",
+    "Barang bekas",
+    "Barang campuran"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-40-kumhs3b",
+   "topic": "kepabeanan",
+   "g": "B",
+   "tags": [
+    "kuasabc",
+    "ahlikpb"
+   ],
+   "subj": "pabean",
+   "src": "BTKI 2022 — KUMHS 3(b)",
+   "f": "Barang campuran, barang komposisi, dan barang dalam set untuk penjualan eceran diklasifikasikan menurut bahan atau komponen yang memberikan karakter utama.",
+   "q": "Set barang eceran diklasifikasikan menurut apa?",
+   "o": [
+    "Komponen yang memberi karakter utama",
+    "Komponen termahal",
+    "Komponen terberat",
+    "Pos dengan tarif tertinggi"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-40-banding-bc",
+   "topic": "kepabeanan",
+   "g": "A",
+   "tags": [
+    "kuasabc"
+   ],
+   "subj": "acara",
+   "src": "Pasal 95 UU Kepabeanan; UU 14/2002",
+   "f": "Atas keputusan keberatan (atau penetapan Direktur Jenderal) di bidang kepabeanan dapat diajukan banding ke Pengadilan Pajak paling lama 60 hari sejak keputusan diterima, setelah pungutan yang terutang dilunasi (perlu verifikasi naskah).",
+   "q": "Batas waktu banding kepabeanan ke Pengadilan Pajak?",
+   "o": [
+    "60 hari sejak keputusan diterima",
+    "3 bulan sejak keputusan diterima",
+    "30 hari sejak penetapan",
+    "1 tahun"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-40-ikh-dua",
+   "topic": "kepabeanan",
+   "g": "B",
+   "tags": [
+    "kuasabc",
+    "kuasa"
+   ],
+   "subj": "acara",
+   "src": "PMK 184/PMK.01/2017; PER-1/PP/2024",
+   "f": "Izin kuasa hukum pada Pengadilan Pajak terdiri atas izin kuasa hukum bidang perpajakan dan izin kuasa hukum bidang kepabeanan dan cukai, ditetapkan oleh Ketua Pengadilan Pajak.",
+   "q": "Jenis izin kuasa hukum Pengadilan Pajak?",
+   "o": [
+    "Bidang perpajakan dan bidang kepabeanan & cukai",
+    "Hanya satu izin untuk semua sengketa",
+    "Izin A, B, C seperti konsultan pajak",
+    "Izin advokat saja sudah cukup"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-40-ikh-bc-syarat",
+   "topic": "kepabeanan",
+   "g": "B",
+   "tags": [
+    "kuasabc"
+   ],
+   "subj": "acara",
+   "src": "PER-1/PP/2024; PMK 184/PMK.01/2017",
+   "f": "Keahlian kepabeanan untuk izin kuasa hukum bidang kepabeanan & cukai dibuktikan antara lain dengan ijazah D-III kepabeanan dan cukai, sertifikat keahlian kepabeanan dan cukai, atau pengalaman bekerja di instansi pemerintah bidang teknis kepabeanan dan cukai.",
+   "q": "Bukti keahlian untuk izin kuasa hukum kepabeanan?",
+   "o": [
+    "Sertifikat keahlian kepabeanan & cukai (atau D-III/pengalaman teknis)",
+    "Sertifikat Brevet A saja",
+    "Izin Konsultan Pajak tingkat A",
+    "Surat rekomendasi importir"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-40-ikh-wajib",
+   "topic": "kup_pp",
+   "g": "B",
+   "tags": [
+    "kuasa",
+    "kuasabc",
+    "upa"
+   ],
+   "subj": "acara",
+   "src": "UU 14/2002 Pasal 34; PMK 184/PMK.01/2017",
+   "f": "Setiap orang perseorangan yang menjadi kuasa hukum pada Pengadilan Pajak harus memiliki izin kuasa hukum dari Ketua Pengadilan Pajak; status advokat tidak dengan sendirinya menggantikan izin itu.",
+   "q": "Advokat yang ingin beracara di Pengadilan Pajak memerlukan apa?",
+   "o": [
+    "Izin kuasa hukum dari Ketua Pengadilan Pajak",
+    "Cukup kartu advokat",
+    "Izin dari Direktur Jenderal Pajak",
+    "Surat tugas dari KPP"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-40-audit-dts",
+   "topic": "kepabeanan",
+   "g": "A",
+   "tags": [
+    "kuasabc",
+    "ahlikpb"
+   ],
+   "subj": "pabean",
+   "src": "PMK 114/2024; PER-2/BC/2025",
+   "f": "Dalam audit kepabeanan, temuan dituangkan dalam Daftar Temuan Sementara (DTS); atas DTS yang tidak disetujui auditee dilakukan Pembahasan Akhir sebelum Laporan Hasil Audit (LHA) disusun.",
+   "q": "Forum membahas DTS yang tidak disetujui auditee?",
+   "o": [
+    "Pembahasan Akhir",
+    "Sidang Pengadilan Pajak",
+    "Closing statement DJP",
+    "Penelitian ulang"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-40-audit-telaah",
+   "topic": "kepabeanan",
+   "g": "A",
+   "tags": [
+    "kuasabc",
+    "ahlikpb"
+   ],
+   "subj": "pabean",
+   "src": "PER-35/BC/2017 (Tim Penelaahan) — dilanjutkan PER-2/BC/2025",
+   "f": "Tim Penelaahan membantu menyelesaikan perbedaan pendapat antara Tim Audit dan auditee terkait penafsiran peraturan kepabeanan dan/atau cukai dalam pembahasan akhir.",
+   "q": "Tugas Tim Penelaahan dalam audit kepabeanan?",
+   "o": [
+    "Menyelesaikan beda penafsiran peraturan",
+    "Memutus banding",
+    "Menagih bea masuk",
+    "Menerbitkan SKA"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-40-audit-pmk114",
+   "topic": "kepabeanan",
+   "g": "B",
+   "tags": [
+    "kuasabc",
+    "ahlikpb"
+   ],
+   "subj": "pabean",
+   "src": "PMK 114/2024 (berlaku 1 Maret 2025)",
+   "f": "Ketentuan audit kepabeanan dan audit cukai kini diatur PMK 114/2024 yang berlaku sejak 1 Maret 2025, dengan tata laksana dalam PER-2/BC/2025.",
+   "q": "Aturan audit kepabeanan yang berlaku sejak Maret 2025?",
+   "o": [
+    "PMK 114/2024",
+    "PMK 15/2025",
+    "PMK 111/2025",
+    "PMK 51/PMK.04/2017"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-40-pp-ma",
+   "topic": "kup_pp",
+   "g": "B",
+   "tags": [
+    "kuasa",
+    "kuasabc"
+   ],
+   "subj": "acara",
+   "src": "Putusan MK 26/PUU-XXI/2023; pernyataan Sekretariat Pengadilan Pajak 2026",
+   "f": "Pembinaan organisasi, administrasi, dan keuangan Pengadilan Pajak dialihkan ke Mahkamah Agung, tetapi syarat kuasa hukum masih mengikuti peraturan menteri keuangan yang berlaku.",
+   "q": "Setelah pembinaan Pengadilan Pajak beralih ke MA, syarat kuasa hukum…",
+   "o": [
+    "Masih mengikuti PMK yang berlaku",
+    "Otomatis hanya untuk advokat",
+    "Dihapus seluruhnya",
+    "Diatur DJP"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-40-ppjk-def",
+   "topic": "kepabeanan",
+   "g": "C",
+   "tags": [
+    "ahlikpb",
+    "kuasabc"
+   ],
+   "subj": "pabean",
+   "src": "UU Kepabeanan Pasal 1 & 29; PMK 65/PMK.04/2007",
+   "f": "PPJK adalah badan usaha yang melakukan kegiatan pengurusan pemenuhan kewajiban pabean untuk dan atas kuasa importir atau eksportir.",
+   "q": "Apa itu PPJK?",
+   "o": [
+    "Badan usaha pengurus kewajiban pabean atas kuasa importir/eksportir",
+    "Pejabat pemeriksa dokumen",
+    "Kantor pelayanan pajak khusus impor",
+    "Asosiasi importir"
+   ],
+   "a": 0
+  }
+ ],
+ "library": [
+  {
+   "id": "sdsn-uu-kup",
+   "file": "sdsn-uu-kup.pdf",
+   "reg": "UU-KUP",
+   "n": "UU KUP (SDSN)",
+   "title": "Susunan Dalam Satu Naskah UU 6/1983 tentang Ketentuan Umum dan Tata Cara Perpajakan s.t.d.t.d. UU 6/2023",
+   "cat": "UU",
+   "year": 2023,
+   "note": "Kompilasi DDTC; bagian KUP dari berkas SDSN"
+  },
+  {
+   "id": "sdsn-uu-pph",
+   "file": "sdsn-uu-pph.pdf",
+   "reg": "UU-PPH",
+   "n": "UU PPh (SDSN)",
+   "title": "Susunan Dalam Satu Naskah UU 7/1983 tentang Pajak Penghasilan s.t.d.t.d. UU 6/2023",
+   "cat": "UU",
+   "year": 2023,
+   "note": "Kompilasi DDTC; bagian PPh"
+  },
+  {
+   "id": "sdsn-uu-ppn",
+   "file": "sdsn-uu-ppn.pdf",
+   "reg": "UU-PPN",
+   "n": "UU PPN (SDSN)",
+   "title": "Susunan Dalam Satu Naskah UU 8/1983 tentang PPN Barang dan Jasa dan PPnBM s.t.d.t.d. UU 6/2023",
+   "cat": "UU",
+   "year": 2023,
+   "note": "Kompilasi DDTC; bagian PPN"
+  },
+  {
+   "id": "pp-55-2022",
+   "file": "pp-55-2022.pdf",
+   "reg": "PP-55-2022",
+   "n": "PP 55/2022",
+   "title": "Penyesuaian Pengaturan di Bidang Pajak Penghasilan",
+   "cat": "PP",
+   "year": 2022,
+   "note": ""
+  },
+  {
+   "id": "pp-49-2022",
+   "file": "pp-49-2022.pdf",
+   "reg": "PP-49-2022",
+   "n": "PP 49/2022",
+   "title": "PPN Dibebaskan dan PPN/PPnBM Tidak Dipungut atas Impor dan/atau Penyerahan BKP/JKP Tertentu",
+   "cat": "PP",
+   "year": 2022,
+   "note": ""
+  },
+  {
+   "id": "pp-9-2022",
+   "file": "pp-9-2022.pdf",
+   "reg": "PP-9-2022",
+   "n": "PP 9/2022",
+   "title": "Perubahan Kedua PP 51/2008 tentang PPh atas Penghasilan dari Usaha Jasa Konstruksi",
+   "cat": "PP",
+   "year": 2022,
+   "note": ""
+  },
+  {
+   "id": "pp-41-2021",
+   "file": "pp-41-2021.pdf",
+   "reg": "PP-41-2021",
+   "n": "PP 41/2021",
+   "title": "Penyelenggaraan Kawasan Perdagangan Bebas dan Pelabuhan Bebas",
+   "cat": "PP",
+   "year": 2021,
+   "note": ""
+  },
+  {
+   "id": "pp-91-2021",
+   "file": "pp-91-2021.pdf",
+   "reg": "PP-91-2021",
+   "n": "PP 91/2021",
+   "title": "PPh atas Bunga Obligasi yang Diterima WP Dalam Negeri dan BUT",
+   "cat": "PP",
+   "year": 2021,
+   "note": ""
+  },
+  {
+   "id": "pp-93-2021",
+   "file": "pp-93-2021.pdf",
+   "reg": "PP-93-2021",
+   "n": "PP 93/2021",
+   "title": "Perlakuan PPh atas Pengalihan Partisipasi Interes Hulu Migas",
+   "cat": "PP",
+   "year": 2021,
+   "note": ""
+  },
+  {
+   "id": "pp-34-2017",
+   "file": "pp-34-2017.pdf",
+   "reg": "PP-34-2017",
+   "n": "PP 34/2017",
+   "title": "PPh atas Penghasilan dari Persewaan Tanah dan/atau Bangunan",
+   "cat": "PP",
+   "year": 2017,
+   "note": ""
+  },
+  {
+   "id": "pp-34-2016",
+   "file": "pp-34-2016.pdf",
+   "reg": "PP-34-2016",
+   "n": "PP 34/2016",
+   "title": "PPh atas Pengalihan Hak atas Tanah dan/atau Bangunan dan PPJB",
+   "cat": "PP",
+   "year": 2016,
+   "note": ""
+  },
+  {
+   "id": "pp-40-2016",
+   "file": "pp-40-2016.pdf",
+   "reg": "PP-40-2016",
+   "n": "PP 40/2016",
+   "title": "PPh atas Pengalihan Real Estat dalam Skema KIK Tertentu",
+   "cat": "PP",
+   "year": 2016,
+   "note": ""
+  },
+  {
+   "id": "pmk-71-2026",
+   "file": "pmk-71-2026.pdf",
+   "reg": "PMK-71-2026",
+   "n": "PMK 71/2026",
+   "title": "Perubahan PMK 118/2024 tentang Pembetulan, Keberatan, Pengurangan, Penghapusan, dan Pembatalan",
+   "cat": "PMK",
+   "year": 2026,
+   "note": ""
+  },
+  {
+   "id": "pmk-55-2026",
+   "file": "pmk-55-2026.pdf",
+   "reg": "PMK-55-2026",
+   "n": "PMK 55/2026",
+   "title": "Konsultan Pajak dan Pihak Lain yang Bertindak sebagai Kuasa Wajib Pajak",
+   "cat": "PMK",
+   "year": 2026,
+   "note": ""
+  },
+  {
+   "id": "pmk-44-2026",
+   "file": "pmk-44-2026.pdf",
+   "reg": "PMK-44-2026",
+   "n": "PMK 44/2026",
+   "title": "Persyaratan Kuasa di Bidang Perpajakan dan Pelaksanaan Hak serta Kewajibannya",
+   "cat": "PMK",
+   "year": 2026,
+   "note": ""
+  },
+  {
+   "id": "pmk-28-2026",
+   "file": "pmk-28-2026.pdf",
+   "reg": "PMK-28-2026",
+   "n": "PMK 28/2026",
+   "title": "Tata Cara Pengembalian Pendahuluan Kelebihan Pembayaran Pajak",
+   "cat": "PMK",
+   "year": 2026,
+   "note": ""
+  },
+  {
+   "id": "pmk-8-2026",
+   "file": "pmk-8-2026.pdf",
+   "reg": "PMK-8-2026",
+   "n": "PMK 8/2026",
+   "title": "Perubahan PMK 228/PMK.03/2017 tentang Rincian Data dan Informasi Perpajakan (ILAP)",
+   "cat": "PMK",
+   "year": 2026,
+   "note": ""
+  },
+  {
+   "id": "pmk-1-2026",
+   "file": "pmk-1-2026.pdf",
+   "reg": "PMK-1-2026",
+   "n": "PMK 1/2026",
+   "title": "Perubahan Keempat PMK 81/2024 (Coretax)",
+   "cat": "PMK",
+   "year": 2026,
+   "note": ""
+  },
+  {
+   "id": "pmk-111-2025",
+   "file": "pmk-111-2025.pdf",
+   "reg": "PMK-111-2025",
+   "n": "PMK 111/2025",
+   "title": "Pengawasan Kepatuhan Wajib Pajak",
+   "cat": "PMK",
+   "year": 2025,
+   "note": ""
+  },
+  {
+   "id": "pmk-112-2025",
+   "file": "pmk-112-2025.pdf",
+   "reg": "PMK-112-2025",
+   "n": "PMK 112/2025",
+   "title": "Tata Cara Penerapan Persetujuan Penghindaran Pajak Berganda",
+   "cat": "PMK",
+   "year": 2025,
+   "note": ""
+  },
+  {
+   "id": "pmk-54-2025",
+   "file": "pmk-54-2025.pdf",
+   "reg": "PMK-54-2025",
+   "n": "PMK 54/2025",
+   "title": "Perubahan Ketiga PMK 81/2024 (Coretax)",
+   "cat": "PMK",
+   "year": 2025,
+   "note": ""
+  },
+  {
+   "id": "pmk-52-2025",
+   "file": "pmk-52-2025.pdf",
+   "reg": "PMK-52-2025",
+   "n": "PMK 52/2025",
+   "title": "Perubahan Kedua PMK 48/2023 (PPh & PPN emas)",
+   "cat": "PMK",
+   "year": 2025,
+   "note": ""
+  },
+  {
+   "id": "pmk-15-2025",
+   "file": "pmk-15-2025.pdf",
+   "reg": "PMK-15-2025",
+   "n": "PMK 15/2025",
+   "title": "Pemeriksaan Pajak",
+   "cat": "PMK",
+   "year": 2025,
+   "note": ""
+  },
+  {
+   "id": "pmk-81-2024",
+   "file": "pmk-81-2024.pdf",
+   "reg": "PMK-81-2024",
+   "n": "PMK 81/2024",
+   "title": "Ketentuan Perpajakan dalam Rangka Pelaksanaan Sistem Inti Administrasi Perpajakan",
+   "cat": "PMK",
+   "year": 2024,
+   "note": ""
+  },
+  {
+   "id": "pmk-118-2024",
+   "file": "pmk-118-2024.pdf",
+   "reg": "PMK-118-2024",
+   "n": "PMK 118/2024",
+   "title": "Tata Cara Pembetulan, Keberatan, Pengurangan, Penghapusan, dan Pembatalan di Bidang Perpajakan",
+   "cat": "PMK",
+   "year": 2024,
+   "note": ""
+  },
+  {
+   "id": "pmk-136-2024",
+   "file": "pmk-136-2024.pdf",
+   "reg": "PMK-136-2024",
+   "n": "PMK 136/2024",
+   "title": "Pengenaan Pajak Minimum Global Berdasarkan Kesepakatan Internasional",
+   "cat": "PMK",
+   "year": 2024,
+   "note": ""
+  },
+  {
+   "id": "pmk-168-2023",
+   "file": "pmk-168-2023.pdf",
+   "reg": "PMK-168-2023",
+   "n": "PMK 168/2023",
+   "title": "Petunjuk Pelaksanaan Pemotongan Pajak atas Penghasilan Sehubungan dengan Pekerjaan, Jasa, atau Kegiatan OP",
+   "cat": "PMK",
+   "year": 2023,
+   "note": ""
+  },
+  {
+   "id": "pmk-172-2023",
+   "file": "pmk-172-2023.pdf",
+   "reg": "PMK-172-2023",
+   "n": "PMK 172/2023",
+   "title": "Penerapan Prinsip Kewajaran dan Kelaziman Usaha dalam Transaksi Hubungan Istimewa",
+   "cat": "PMK",
+   "year": 2023,
+   "note": ""
+  },
+  {
+   "id": "pmk-79-2023",
+   "file": "pmk-79-2023.pdf",
+   "reg": "PMK-79-2023",
+   "n": "PMK 79/2023",
+   "title": "Tata Cara Penilaian untuk Tujuan Perpajakan",
+   "cat": "PMK",
+   "year": 2023,
+   "note": ""
+  },
+  {
+   "id": "pmk-72-2023",
+   "file": "pmk-72-2023.pdf",
+   "reg": "PMK-72-2023",
+   "n": "PMK 72/2023",
+   "title": "Penyusutan Harta Berwujud dan/atau Amortisasi Harta Tak Berwujud",
+   "cat": "PMK",
+   "year": 2023,
+   "note": ""
+  },
+  {
+   "id": "pmk-66-2023",
+   "file": "pmk-66-2023.pdf",
+   "reg": "PMK-66-2023",
+   "n": "PMK 66/2023",
+   "title": "Perlakuan PPh atas Penggantian atau Imbalan dalam Bentuk Natura dan/atau Kenikmatan",
+   "cat": "PMK",
+   "year": 2023,
+   "note": ""
+  },
+  {
+   "id": "pmk-41-2023",
+   "file": "pmk-41-2023.pdf",
+   "reg": "PMK-41-2023",
+   "n": "PMK 41/2023",
+   "title": "PPN atas Penyerahan Agunan yang Diambil Alih Kreditur",
+   "cat": "PMK",
+   "year": 2023,
+   "note": ""
+  },
+  {
+   "id": "pmk-234-2022",
+   "file": "pmk-234-2022.pdf",
+   "reg": "PMK-234-2022",
+   "n": "PMK 234/2022",
+   "title": "Perubahan PMK 186/PMK.03/2019 tentang Klasifikasi Objek & Penetapan NJOP PBB",
+   "cat": "PMK",
+   "year": 2022,
+   "note": ""
+  },
+  {
+   "id": "pmk-71-2022",
+   "file": "pmk-71-2022.pdf",
+   "reg": "PMK-71-2022",
+   "n": "PMK 71/2022",
+   "title": "PPN atas Penyerahan Jasa Kena Pajak Tertentu",
+   "cat": "PMK",
+   "year": 2022,
+   "note": ""
+  },
+  {
+   "id": "pmk-70-2022",
+   "file": "pmk-70-2022.pdf",
+   "reg": "PMK-70-2022",
+   "n": "PMK 70/2022",
+   "title": "Kriteria Mamin, Hiburan, Perhotelan, Parkir, dan Katering yang Tidak Dikenai PPN",
+   "cat": "PMK",
+   "year": 2022,
+   "note": ""
+  },
+  {
+   "id": "pmk-69-2022",
+   "file": "pmk-69-2022.pdf",
+   "reg": "PMK-69-2022",
+   "n": "PMK 69/2022",
+   "title": "PPh dan PPN atas Penyelenggaraan Teknologi Finansial",
+   "cat": "PMK",
+   "year": 2022,
+   "note": ""
+  },
+  {
+   "id": "pmk-66-2022",
+   "file": "pmk-66-2022.pdf",
+   "reg": "PMK-66-2022",
+   "n": "PMK 66/2022",
+   "title": "PPN atas Penyerahan Pupuk Bersubsidi",
+   "cat": "PMK",
+   "year": 2022,
+   "note": ""
+  },
+  {
+   "id": "pmk-64-2022",
+   "file": "pmk-64-2022.pdf",
+   "reg": "PMK-64-2022",
+   "n": "PMK 64/2022",
+   "title": "PPN atas Penyerahan Barang Hasil Pertanian Tertentu",
+   "cat": "PMK",
+   "year": 2022,
+   "note": ""
+  },
+  {
+   "id": "pmk-63-2022",
+   "file": "pmk-63-2022.pdf",
+   "reg": "PMK-63-2022",
+   "n": "PMK 63/2022",
+   "title": "PPN atas Penyerahan Hasil Tembakau",
+   "cat": "PMK",
+   "year": 2022,
+   "note": ""
+  },
+  {
+   "id": "pmk-62-2022",
+   "file": "pmk-62-2022.pdf",
+   "reg": "PMK-62-2022",
+   "n": "PMK 62/2022",
+   "title": "PPN atas Penyerahan LPG Tertentu",
+   "cat": "PMK",
+   "year": 2022,
+   "note": ""
+  },
+  {
+   "id": "pmk-58-2022",
+   "file": "pmk-58-2022.pdf",
+   "reg": "PMK-58-2022",
+   "n": "PMK 58/2022",
+   "title": "Penunjukan Pihak Lain sebagai Pemungut Pajak dalam Sistem Informasi Pengadaan Pemerintah",
+   "cat": "PMK",
+   "year": 2022,
+   "note": ""
+  },
+  {
+   "id": "pmk-41-2022",
+   "file": "pmk-41-2022.pdf",
+   "reg": "PMK-41-2022",
+   "n": "PMK 41/2022",
+   "title": "Perubahan Kedua PMK 34/2017 (PPh 22 impor & kegiatan usaha lain)",
+   "cat": "PMK",
+   "year": 2022,
+   "note": ""
+  },
+  {
+   "id": "pmk-6-2021",
+   "file": "pmk-6-2021.pdf",
+   "reg": "PMK-6-2021",
+   "n": "PMK 6/2021",
+   "title": "PPN dan PPh atas Pulsa, Kartu Perdana, Token Listrik, dan Voucer",
+   "cat": "PMK",
+   "year": 2021,
+   "note": ""
+  },
+  {
+   "id": "pmk-92-2020",
+   "file": "pmk-92-2020.pdf",
+   "reg": "PMK-92-2020",
+   "n": "PMK 92/2020",
+   "title": "Kriteria Jasa Keagamaan yang Tidak Dikenai PPN",
+   "cat": "PMK",
+   "year": 2020,
+   "note": ""
+  },
+  {
+   "id": "pmk-186-2019",
+   "file": "pmk-186-2019.pdf",
+   "reg": "PMK-186-2019",
+   "n": "PMK 186/2019",
+   "title": "Klasifikasi Objek Pajak dan Tata Cara Penetapan NJOP PBB",
+   "cat": "PMK",
+   "year": 2019,
+   "note": ""
+  },
+  {
+   "id": "pmk-92-2019",
+   "file": "pmk-92-2019.pdf",
+   "reg": "PMK-92-2019",
+   "n": "PMK 92/2019",
+   "title": "Perubahan Kedua PMK 253/2008 (pemungut PPh 22 barang sangat mewah)",
+   "cat": "PMK",
+   "year": 2019,
+   "note": ""
+  },
+  {
+   "id": "pmk-110-2018",
+   "file": "pmk-110-2018.pdf",
+   "reg": "PMK-110-2018",
+   "n": "PMK 110/2018",
+   "title": "Perubahan PMK 34/2017 (PPh 22 impor)",
+   "cat": "PMK",
+   "year": 2018,
+   "note": ""
+  },
+  {
+   "id": "pmk-212-2018",
+   "file": "pmk-212-2018.pdf",
+   "reg": "PMK-212-2018",
+   "n": "PMK 212/2018",
+   "title": "Pemotongan PPh atas Bunga Deposito, Tabungan, dan Diskonto SBI",
+   "cat": "PMK",
+   "year": 2018,
+   "note": ""
+  },
+  {
+   "id": "pmk-228-2017",
+   "file": "pmk-228-2017.pdf",
+   "reg": "PMK-228-2017",
+   "n": "PMK 228/2017",
+   "title": "Rincian Jenis Data dan Informasi serta Tata Cara Penyampaiannya (ILAP)",
+   "cat": "PMK",
+   "year": 2017,
+   "note": ""
+  },
+  {
+   "id": "pmk-34-2017",
+   "file": "pmk-34-2017.pdf",
+   "reg": "PMK-34-2017",
+   "n": "PMK 34/2017",
+   "title": "PPh Pasal 22 atas Impor dan Kegiatan Usaha di Bidang Lain",
+   "cat": "PMK",
+   "year": 2017,
+   "note": ""
+  },
+  {
+   "id": "pmk-90-2015",
+   "file": "pmk-90-2015.pdf",
+   "reg": "PMK-90-2015",
+   "n": "PMK 90/2015",
+   "title": "Perubahan PMK 253/2008 (pemungut PPh 22 barang sangat mewah)",
+   "cat": "PMK",
+   "year": 2015,
+   "note": ""
+  },
+  {
+   "id": "pmk-141-2015",
+   "file": "pmk-141-2015.pdf",
+   "reg": "PMK-141-2015",
+   "n": "PMK 141/2015",
+   "title": "Jenis Jasa Lain sebagaimana Dimaksud Pasal 23 ayat (1) huruf c angka 2 UU PPh",
+   "cat": "PMK",
+   "year": 2015,
+   "note": ""
+  },
+  {
+   "id": "pmk-111-2010",
+   "file": "pmk-111-2010.pdf",
+   "reg": "PMK-111-2010",
+   "n": "PMK 111/2010",
+   "title": "PPh atas Dividen yang Diterima WP Orang Pribadi Dalam Negeri",
+   "cat": "PMK",
+   "year": 2010,
+   "note": ""
+  },
+  {
+   "id": "pmk-112-2010",
+   "file": "pmk-112-2010.pdf",
+   "reg": "PMK-112-2010",
+   "n": "PMK 112/2010",
+   "title": "PPh atas Bunga Simpanan Koperasi kepada Anggota Orang Pribadi",
+   "cat": "PMK",
+   "year": 2010,
+   "note": ""
+  },
+  {
+   "id": "pmk-262-2010",
+   "file": "pmk-262-2010.pdf",
+   "reg": "PMK-262-2010",
+   "n": "PMK 262/2010",
+   "title": "Tata Cara Pemotongan PPh 21 atas Penghasilan yang Menjadi Beban APBN/APBD",
+   "cat": "PMK",
+   "year": 2010,
+   "note": ""
+  },
+  {
+   "id": "pmk-16-2010",
+   "file": "pmk-16-2010.pdf",
+   "reg": "PMK-16-2010",
+   "n": "PMK 16/2010",
+   "title": "PPh 21 atas Pesangon, Manfaat Pensiun, THT, dan JHT yang Dibayarkan Sekaligus",
+   "cat": "PMK",
+   "year": 2010,
+   "note": ""
+  },
+  {
+   "id": "pmk-251-2008",
+   "file": "pmk-251-2008.pdf",
+   "reg": "PMK-251-2008",
+   "n": "PMK 251/2008",
+   "title": "Penghasilan atas Jasa Keuangan oleh Badan Usaha Penyalur Pinjaman yang Tidak Dipotong PPh 23",
+   "cat": "PMK",
+   "year": 2008,
+   "note": ""
+  },
+  {
+   "id": "pmk-253-2008",
+   "file": "pmk-253-2008.pdf",
+   "reg": "PMK-253-2008",
+   "n": "PMK 253/2008",
+   "title": "WP Badan Tertentu sebagai Pemungut PPh dari Pembeli Barang Sangat Mewah",
+   "cat": "PMK",
+   "year": 2008,
+   "note": ""
+  },
+  {
+   "id": "pmk-79-2008",
+   "file": "pmk-79-2008.pdf",
+   "reg": "PMK-79-2008",
+   "n": "PMK 79/2008",
+   "title": "Penilaian Kembali Aktiva Tetap Perusahaan untuk Tujuan Perpajakan",
+   "cat": "PMK",
+   "year": 2008,
+   "note": ""
+  },
+  {
+   "id": "pmk-63-2008",
+   "file": "pmk-63-2008.pdf",
+   "reg": "PMK-63-2008",
+   "n": "PMK 63/2008",
+   "title": "Tata Cara Pemotongan PPh atas Diskonto Surat Perbendaharaan Negara",
+   "cat": "PMK",
+   "year": 2008,
+   "note": ""
+  },
+  {
+   "id": "pmk-65-pmk04-2007-ppjk",
+   "file": "pmk-65-pmk04-2007-ppjk.pdf",
+   "reg": "PMK-65-2007-BC",
+   "n": "PMK 65/PMK.04/2007",
+   "title": "Pengusaha Pengurusan Jasa Kepabeanan (PPJK)",
+   "cat": "PMK",
+   "year": 2007,
+   "note": "Berkas berlabel \"PMK 65/2022\"; isinya PMK 65/PMK.04/2007"
+  },
+  {
+   "id": "per-25-2025",
+   "file": "per-25-2025.pdf",
+   "reg": "PER-23-PJ-2025",
+   "n": "PER-23/PJ/2025",
+   "title": "Penentuan Subjek Pajak Dalam Negeri dan Subjek Pajak Luar Negeri",
+   "cat": "PER",
+   "year": 2025,
+   "note": "Berkas berlabel \"PER-25/2025\"; isinya PER-23/PJ/2025"
+  },
+  {
+   "id": "kmk-475-1996",
+   "file": "kmk-475-1996.pdf",
+   "reg": "KMK-475-1996",
+   "n": "KMK 475/1996",
+   "title": "Norma Penghitungan Khusus Penghasilan Neto Perusahaan Penerbangan Dalam Negeri",
+   "cat": "KMK",
+   "year": 1996,
+   "note": ""
+  },
+  {
+   "id": "kmk-417-1996",
+   "file": "kmk-417-1996.pdf",
+   "reg": "KMK-417-1996",
+   "n": "KMK 417/1996",
+   "title": "Norma Penghitungan Khusus Perusahaan Pelayaran dan/atau Penerbangan Luar Negeri",
+   "cat": "KMK",
+   "year": 1996,
+   "note": ""
+  },
+  {
+   "id": "kmk-416-1996",
+   "file": "kmk-416-1996.pdf",
+   "reg": "KMK-416-1996",
+   "n": "KMK 416/1996",
+   "title": "Norma Penghitungan Khusus Perusahaan Pelayaran Dalam Negeri",
+   "cat": "KMK",
+   "year": 1996,
+   "note": ""
+  },
+  {
+   "id": "kmk-248-1995",
+   "file": "kmk-248-1995.pdf",
+   "reg": "KMK-248-1995",
+   "n": "KMK 248/1995",
+   "title": "Perlakuan PPh terhadap Pihak dalam Perjanjian Bangun Guna Serah (BGS)",
+   "cat": "KMK",
+   "year": 1995,
+   "note": ""
+  },
+  {
+   "id": "kmk-634-1994",
+   "file": "kmk-634-1994.pdf",
+   "reg": "KMK-634-1994",
+   "n": "KMK 634/1994",
+   "title": "Norma Penghitungan Khusus WP Luar Negeri dengan Kantor Perwakilan Dagang",
+   "cat": "KMK",
+   "year": 1994,
+   "note": ""
+  }
+ ],
+ "furniture": [
+  {
+   "id": "fn_bed_0",
+   "n": "Kasur busa lipat",
+   "cat": "bed",
+   "r": "common",
+   "p": 1500000,
+   "d": "Energi kerja melebihi batas jam harian"
+  },
+  {
+   "id": "fn_bed_1",
+   "n": "Kasur pegas",
+   "cat": "bed",
+   "r": "uncommon",
+   "p": 4500000,
+   "d": "Energi kerja melebihi batas jam harian"
+  },
+  {
+   "id": "fn_bed_2",
+   "n": "Kasur memory foam",
+   "cat": "bed",
+   "r": "rare",
+   "p": 13500000,
+   "d": "Energi kerja melebihi batas jam harian"
+  },
+  {
+   "id": "fn_bed_3",
+   "n": "Kasur hybrid ortopedi",
+   "cat": "bed",
+   "r": "epic",
+   "p": 0,
+   "d": "Energi kerja melebihi batas jam harian"
+  },
+  {
+   "id": "fn_bed_4",
+   "n": "Ranjang kanopi pahatan tangan",
+   "cat": "bed",
+   "r": "unique",
+   "p": 0,
+   "d": "Energi kerja melebihi batas jam harian"
+  },
+  {
+   "id": "fn_bed_5",
+   "n": "Kasur suite hotel bintang lima",
+   "cat": "bed",
+   "r": "legendary",
+   "p": 0,
+   "d": "Energi kerja melebihi batas jam harian"
+  },
+  {
+   "id": "fn_bed_6",
+   "n": "Ranjang Awan Tidur Abadi",
+   "cat": "bed",
+   "r": "mythic",
+   "p": 0,
+   "d": "Energi kerja melebihi batas jam harian"
+  },
+  {
+   "id": "fn_desk_0",
+   "n": "Meja lipat",
+   "cat": "desk",
+   "r": "common",
+   "p": 1200000,
+   "d": "Penguasaan materi dari belajar & kelas"
+  },
+  {
+   "id": "fn_desk_1",
+   "n": "Meja kayu jati belanda",
+   "cat": "desk",
+   "r": "uncommon",
+   "p": 3600000,
+   "d": "Penguasaan materi dari belajar & kelas"
+  },
+  {
+   "id": "fn_desk_2",
+   "n": "Meja kerja ergonomis",
+   "cat": "desk",
+   "r": "rare",
+   "p": 10800000,
+   "d": "Penguasaan materi dari belajar & kelas"
+  },
+  {
+   "id": "fn_desk_3",
+   "n": "Meja berdiri motor ganda",
+   "cat": "desk",
+   "r": "epic",
+   "p": 0,
+   "d": "Penguasaan materi dari belajar & kelas"
+  },
+  {
+   "id": "fn_desk_4",
+   "n": "Meja jati utuh karya maestro ukir",
+   "cat": "desk",
+   "r": "unique",
+   "p": 0,
+   "d": "Penguasaan materi dari belajar & kelas"
+  },
+  {
+   "id": "fn_desk_5",
+   "n": "Meja eksekutif marmer",
+   "cat": "desk",
+   "r": "legendary",
+   "p": 0,
+   "d": "Penguasaan materi dari belajar & kelas"
+  },
+  {
+   "id": "fn_desk_6",
+   "n": "Meja Arsitek Peradaban",
+   "cat": "desk",
+   "r": "mythic",
+   "p": 0,
+   "d": "Penguasaan materi dari belajar & kelas"
+  },
+  {
+   "id": "fn_lamp_0",
+   "n": "Lampu meja LED",
+   "cat": "lamp",
+   "r": "common",
+   "p": 300000,
+   "d": "Ketelitian naik lebih cepat"
+  },
+  {
+   "id": "fn_lamp_1",
+   "n": "Lampu baca berengsel",
+   "cat": "lamp",
+   "r": "uncommon",
+   "p": 900000,
+   "d": "Ketelitian naik lebih cepat"
+  },
+  {
+   "id": "fn_lamp_2",
+   "n": "Lampu anti-silau",
+   "cat": "lamp",
+   "r": "rare",
+   "p": 2700000,
+   "d": "Ketelitian naik lebih cepat"
+  },
+  {
+   "id": "fn_lamp_3",
+   "n": "Lampu sirkadian pintar",
+   "cat": "lamp",
+   "r": "epic",
+   "p": 0,
+   "d": "Ketelitian naik lebih cepat"
+  },
+  {
+   "id": "fn_lamp_4",
+   "n": "Lampu kaca patri edisi tunggal",
+   "cat": "lamp",
+   "r": "unique",
+   "p": 0,
+   "d": "Ketelitian naik lebih cepat"
+  },
+  {
+   "id": "fn_lamp_5",
+   "n": "Lampu kristal studio",
+   "cat": "lamp",
+   "r": "legendary",
+   "p": 0,
+   "d": "Ketelitian naik lebih cepat"
+  },
+  {
+   "id": "fn_lamp_6",
+   "n": "Lentera Fajar Abadi",
+   "cat": "lamp",
+   "r": "mythic",
+   "p": 0,
+   "d": "Ketelitian naik lebih cepat"
+  },
+  {
+   "id": "fn_shelf_0",
+   "n": "Rak kayu sederhana",
+   "cat": "shelf",
+   "r": "common",
+   "p": 800000,
+   "d": "Analisis naik lebih cepat"
+  },
+  {
+   "id": "fn_shelf_1",
+   "n": "Rak buku dinding",
+   "cat": "shelf",
+   "r": "uncommon",
+   "p": 2400000,
+   "d": "Analisis naik lebih cepat"
+  },
+  {
+   "id": "fn_shelf_2",
+   "n": "Lemari buku kaca",
+   "cat": "shelf",
+   "r": "rare",
+   "p": 7200000,
+   "d": "Analisis naik lebih cepat"
+  },
+  {
+   "id": "fn_shelf_3",
+   "n": "Perpustakaan geser",
+   "cat": "shelf",
+   "r": "epic",
+   "p": 0,
+   "d": "Analisis naik lebih cepat"
+  },
+  {
+   "id": "fn_shelf_4",
+   "n": "Rak arsip kayu ulin bersertifikat",
+   "cat": "shelf",
+   "r": "unique",
+   "p": 0,
+   "d": "Analisis naik lebih cepat"
+  },
+  {
+   "id": "fn_shelf_5",
+   "n": "Perpustakaan pribadi mahoni",
+   "cat": "shelf",
+   "r": "legendary",
+   "p": 0,
+   "d": "Analisis naik lebih cepat"
+  },
+  {
+   "id": "fn_shelf_6",
+   "n": "Arsip Agung Seribu Kitab",
+   "cat": "shelf",
+   "r": "mythic",
+   "p": 0,
+   "d": "Analisis naik lebih cepat"
+  },
+  {
+   "id": "fn_fridge_0",
+   "n": "Kulkas satu pintu",
+   "cat": "fridge",
+   "r": "common",
+   "p": 2500000,
+   "d": "Stamina naik lebih cepat"
+  },
+  {
+   "id": "fn_fridge_1",
+   "n": "Kulkas dua pintu",
+   "cat": "fridge",
+   "r": "uncommon",
+   "p": 7500000,
+   "d": "Stamina naik lebih cepat"
+  },
+  {
+   "id": "fn_fridge_2",
+   "n": "Kulkas inverter",
+   "cat": "fridge",
+   "r": "rare",
+   "p": 22500000,
+   "d": "Stamina naik lebih cepat"
+  },
+  {
+   "id": "fn_fridge_3",
+   "n": "Kulkas side-by-side pintar",
+   "cat": "fridge",
+   "r": "epic",
+   "p": 0,
+   "d": "Stamina naik lebih cepat"
+  },
+  {
+   "id": "fn_fridge_4",
+   "n": "Kulkas vintage restorasi edisi kolektor",
+   "cat": "fridge",
+   "r": "unique",
+   "p": 0,
+   "d": "Stamina naik lebih cepat"
+  },
+  {
+   "id": "fn_fridge_5",
+   "n": "Ruang pendingin chef",
+   "cat": "fridge",
+   "r": "legendary",
+   "p": 0,
+   "d": "Stamina naik lebih cepat"
+  },
+  {
+   "id": "fn_fridge_6",
+   "n": "Lemari Es Musim Abadi",
+   "cat": "fridge",
+   "r": "mythic",
+   "p": 0,
+   "d": "Stamina naik lebih cepat"
+  },
+  {
+   "id": "fn_sofa_0",
+   "n": "Sofa bed",
+   "cat": "sofa",
+   "r": "common",
+   "p": 3000000,
+   "d": "Komunikasi naik lebih cepat"
+  },
+  {
+   "id": "fn_sofa_1",
+   "n": "Sofa L kain",
+   "cat": "sofa",
+   "r": "uncommon",
+   "p": 9000000,
+   "d": "Komunikasi naik lebih cepat"
+  },
+  {
+   "id": "fn_sofa_2",
+   "n": "Sofa kulit",
+   "cat": "sofa",
+   "r": "rare",
+   "p": 27000000,
+   "d": "Komunikasi naik lebih cepat"
+  },
+  {
+   "id": "fn_sofa_3",
+   "n": "Sofa modular recliner",
+   "cat": "sofa",
+   "r": "epic",
+   "p": 0,
+   "d": "Komunikasi naik lebih cepat"
+  },
+  {
+   "id": "fn_sofa_4",
+   "n": "Sofa beludru rancangan tunggal",
+   "cat": "sofa",
+   "r": "unique",
+   "p": 0,
+   "d": "Komunikasi naik lebih cepat"
+  },
+  {
+   "id": "fn_sofa_5",
+   "n": "Sofa desainer Italia",
+   "cat": "sofa",
+   "r": "legendary",
+   "p": 0,
+   "d": "Komunikasi naik lebih cepat"
+  },
+  {
+   "id": "fn_sofa_6",
+   "n": "Singgasana Diplomat",
+   "cat": "sofa",
+   "r": "mythic",
+   "p": 0,
+   "d": "Komunikasi naik lebih cepat"
+  },
+  {
+   "id": "fn_ac_0",
+   "n": "Kipas angin berdiri",
+   "cat": "ac",
+   "r": "common",
+   "p": 3500000,
+   "d": "Stamina & ketelitian naik lebih cepat"
+  },
+  {
+   "id": "fn_ac_1",
+   "n": "AC split ½ PK",
+   "cat": "ac",
+   "r": "uncommon",
+   "p": 10500000,
+   "d": "Stamina & ketelitian naik lebih cepat"
+  },
+  {
+   "id": "fn_ac_2",
+   "n": "AC inverter",
+   "cat": "ac",
+   "r": "rare",
+   "p": 31500000,
+   "d": "Stamina & ketelitian naik lebih cepat"
+  },
+  {
+   "id": "fn_ac_3",
+   "n": "AC sentral dengan filter HEPA",
+   "cat": "ac",
+   "r": "epic",
+   "p": 0,
+   "d": "Stamina & ketelitian naik lebih cepat"
+  },
+  {
+   "id": "fn_ac_4",
+   "n": "Sistem pendingin bambu-geotermal kustom",
+   "cat": "ac",
+   "r": "unique",
+   "p": 0,
+   "d": "Stamina & ketelitian naik lebih cepat"
+  },
+  {
+   "id": "fn_ac_5",
+   "n": "Sistem iklim zona pintar",
+   "cat": "ac",
+   "r": "legendary",
+   "p": 0,
+   "d": "Stamina & ketelitian naik lebih cepat"
+  },
+  {
+   "id": "fn_ac_6",
+   "n": "Angin Pegunungan Abadi",
+   "cat": "ac",
+   "r": "mythic",
+   "p": 0,
+   "d": "Stamina & ketelitian naik lebih cepat"
+  },
+  {
+   "id": "fn_coffee_0",
+   "n": "Teko kopi tubruk",
+   "cat": "coffee",
+   "r": "common",
+   "p": 2000000,
+   "d": "Tambahan jam kerja harian (Rare+)"
+  },
+  {
+   "id": "fn_coffee_1",
+   "n": "Mesin kopi kapsul",
+   "cat": "coffee",
+   "r": "uncommon",
+   "p": 6000000,
+   "d": "Tambahan jam kerja harian (Rare+)"
+  },
+  {
+   "id": "fn_coffee_2",
+   "n": "Mesin espresso semi-otomatis",
+   "cat": "coffee",
+   "r": "rare",
+   "p": 18000000,
+   "d": "Tambahan jam kerja harian (Rare+)"
+  },
+  {
+   "id": "fn_coffee_3",
+   "n": "Mesin espresso dual boiler",
+   "cat": "coffee",
+   "r": "epic",
+   "p": 0,
+   "d": "Tambahan jam kerja harian (Rare+)"
+  },
+  {
+   "id": "fn_coffee_4",
+   "n": "Mesin espresso tuas tembaga buatan tangan",
+   "cat": "coffee",
+   "r": "unique",
+   "p": 0,
+   "d": "Tambahan jam kerja harian (Rare+)"
+  },
+  {
+   "id": "fn_coffee_5",
+   "n": "Bar kopi barista pribadi",
+   "cat": "coffee",
+   "r": "legendary",
+   "p": 0,
+   "d": "Tambahan jam kerja harian (Rare+)"
+  },
+  {
+   "id": "fn_coffee_6",
+   "n": "Mesin Kopi Fajar Tanpa Lelah",
+   "cat": "coffee",
+   "r": "mythic",
+   "p": 0,
+   "d": "Tambahan jam kerja harian (Rare+)"
+  },
+  {
+   "id": "fn_kitchen_0",
+   "n": "Kompor dua tungku",
+   "cat": "kitchen",
+   "r": "common",
+   "p": 8000000,
+   "d": "Stamina & kepemimpinan naik lebih cepat"
+  },
+  {
+   "id": "fn_kitchen_1",
+   "n": "Set dapur minimalis",
+   "cat": "kitchen",
+   "r": "uncommon",
+   "p": 24000000,
+   "d": "Stamina & kepemimpinan naik lebih cepat"
+  },
+  {
+   "id": "fn_kitchen_2",
+   "n": "Dapur bersih dengan oven",
+   "cat": "kitchen",
+   "r": "rare",
+   "p": 72000000,
+   "d": "Stamina & kepemimpinan naik lebih cepat"
+  },
+  {
+   "id": "fn_kitchen_3",
+   "n": "Dapur pintar terintegrasi",
+   "cat": "kitchen",
+   "r": "epic",
+   "p": 0,
+   "d": "Stamina & kepemimpinan naik lebih cepat"
+  },
+  {
+   "id": "fn_kitchen_4",
+   "n": "Dapur batu alam kustom",
+   "cat": "kitchen",
+   "r": "unique",
+   "p": 0,
+   "d": "Stamina & kepemimpinan naik lebih cepat"
+  },
+  {
+   "id": "fn_kitchen_5",
+   "n": "Dapur chef profesional",
+   "cat": "kitchen",
+   "r": "legendary",
+   "p": 0,
+   "d": "Stamina & kepemimpinan naik lebih cepat"
+  },
+  {
+   "id": "fn_kitchen_6",
+   "n": "Dapur Pusaka Rasa Nusantara",
+   "cat": "kitchen",
+   "r": "mythic",
+   "p": 0,
+   "d": "Stamina & kepemimpinan naik lebih cepat"
+  },
+  {
+   "id": "fn_gym_0",
+   "n": "Matras & dumbel",
+   "cat": "gym",
+   "r": "common",
+   "p": 6000000,
+   "d": "Stamina naik jauh lebih cepat; Legendary+: +1 slot malam"
+  },
+  {
+   "id": "fn_gym_1",
+   "n": "Sepeda statis",
+   "cat": "gym",
+   "r": "uncommon",
+   "p": 18000000,
+   "d": "Stamina naik jauh lebih cepat; Legendary+: +1 slot malam"
+  },
+  {
+   "id": "fn_gym_2",
+   "n": "Treadmill",
+   "cat": "gym",
+   "r": "rare",
+   "p": 54000000,
+   "d": "Stamina naik jauh lebih cepat; Legendary+: +1 slot malam"
+  },
+  {
+   "id": "fn_gym_3",
+   "n": "Home gym multi-station",
+   "cat": "gym",
+   "r": "epic",
+   "p": 0,
+   "d": "Stamina naik jauh lebih cepat; Legendary+: +1 slot malam"
+  },
+  {
+   "id": "fn_gym_4",
+   "n": "Studio latihan atlet nasional",
+   "cat": "gym",
+   "r": "unique",
+   "p": 0,
+   "d": "Stamina naik jauh lebih cepat; Legendary+: +1 slot malam"
+  },
+  {
+   "id": "fn_gym_5",
+   "n": "Studio kebugaran pribadi",
+   "cat": "gym",
+   "r": "legendary",
+   "p": 0,
+   "d": "Stamina naik jauh lebih cepat; Legendary+: +1 slot malam"
+  },
+  {
+   "id": "fn_gym_6",
+   "n": "Arena Latihan Juara Dunia",
+   "cat": "gym",
+   "r": "mythic",
+   "p": 0,
+   "d": "Stamina naik jauh lebih cepat; Legendary+: +1 slot malam"
+  },
+  {
+   "id": "fn_plant_0",
+   "n": "Pot tanaman hias",
+   "cat": "plant",
+   "r": "common",
+   "p": 1500000,
+   "d": "Integritas naik lebih cepat"
+  },
+  {
+   "id": "fn_plant_1",
+   "n": "Taman vertikal kecil",
+   "cat": "plant",
+   "r": "uncommon",
+   "p": 4500000,
+   "d": "Integritas naik lebih cepat"
+  },
+  {
+   "id": "fn_plant_2",
+   "n": "Kebun herbal",
+   "cat": "plant",
+   "r": "rare",
+   "p": 13500000,
+   "d": "Integritas naik lebih cepat"
+  },
+  {
+   "id": "fn_plant_3",
+   "n": "Taman zen",
+   "cat": "plant",
+   "r": "epic",
+   "p": 0,
+   "d": "Integritas naik lebih cepat"
+  },
+  {
+   "id": "fn_plant_4",
+   "n": "Bonsai beringin berusia seabad",
+   "cat": "plant",
+   "r": "unique",
+   "p": 0,
+   "d": "Integritas naik lebih cepat"
+  },
+  {
+   "id": "fn_plant_5",
+   "n": "Rumah kaca anggrek langka",
+   "cat": "plant",
+   "r": "legendary",
+   "p": 0,
+   "d": "Integritas naik lebih cepat"
+  },
+  {
+   "id": "fn_plant_6",
+   "n": "Taman Gantung Abadi",
+   "cat": "plant",
+   "r": "mythic",
+   "p": 0,
+   "d": "Integritas naik lebih cepat"
+  },
+  {
+   "id": "fn_theater_0",
+   "n": "TV LED 32 inci",
+   "cat": "theater",
+   "r": "common",
+   "p": 12000000,
+   "d": "Karisma & jejaring naik lebih cepat"
+  },
+  {
+   "id": "fn_theater_1",
+   "n": "Smart TV 55 inci",
+   "cat": "theater",
+   "r": "uncommon",
+   "p": 36000000,
+   "d": "Karisma & jejaring naik lebih cepat"
+  },
+  {
+   "id": "fn_theater_2",
+   "n": "Proyektor & soundbar",
+   "cat": "theater",
+   "r": "rare",
+   "p": 108000000,
+   "d": "Karisma & jejaring naik lebih cepat"
+  },
+  {
+   "id": "fn_theater_3",
+   "n": "Home theater 7.1",
+   "cat": "theater",
+   "r": "epic",
+   "p": 0,
+   "d": "Karisma & jejaring naik lebih cepat"
+  },
+  {
+   "id": "fn_theater_4",
+   "n": "Ruang dengar akustik kustom",
+   "cat": "theater",
+   "r": "unique",
+   "p": 0,
+   "d": "Karisma & jejaring naik lebih cepat"
+  },
+  {
+   "id": "fn_theater_5",
+   "n": "Bioskop pribadi 12 kursi",
+   "cat": "theater",
+   "r": "legendary",
+   "p": 0,
+   "d": "Karisma & jejaring naik lebih cepat"
+  },
+  {
+   "id": "fn_theater_6",
+   "n": "Teater Bintang Gemilang",
+   "cat": "theater",
+   "r": "mythic",
+   "p": 0,
+   "d": "Karisma & jejaring naik lebih cepat"
+  },
+  {
+   "id": "fn_art_0",
+   "n": "Poster berbingkai",
+   "cat": "art",
+   "r": "common",
+   "p": 10000000,
+   "d": "Karisma & integritas naik lebih cepat"
+  },
+  {
+   "id": "fn_art_1",
+   "n": "Lukisan pasar seni",
+   "cat": "art",
+   "r": "uncommon",
+   "p": 30000000,
+   "d": "Karisma & integritas naik lebih cepat"
+  },
+  {
+   "id": "fn_art_2",
+   "n": "Patung kayu pengrajin",
+   "cat": "art",
+   "r": "rare",
+   "p": 90000000,
+   "d": "Karisma & integritas naik lebih cepat"
+  },
+  {
+   "id": "fn_art_3",
+   "n": "Lukisan maestro lokal",
+   "cat": "art",
+   "r": "epic",
+   "p": 0,
+   "d": "Karisma & integritas naik lebih cepat"
+  },
+  {
+   "id": "fn_art_4",
+   "n": "Lukisan tunggal hadiah sang maestro",
+   "cat": "art",
+   "r": "unique",
+   "p": 0,
+   "d": "Karisma & integritas naik lebih cepat"
+  },
+  {
+   "id": "fn_art_5",
+   "n": "Koleksi seni kontemporer",
+   "cat": "art",
+   "r": "legendary",
+   "p": 0,
+   "d": "Karisma & integritas naik lebih cepat"
+  },
+  {
+   "id": "fn_art_6",
+   "n": "Mahakarya Sang Legenda",
+   "cat": "art",
+   "r": "mythic",
+   "p": 0,
+   "d": "Karisma & integritas naik lebih cepat"
+  },
+  {
+   "id": "fn_study_0",
+   "n": "Pojok kerja",
+   "cat": "study",
+   "r": "common",
+   "p": 25000000,
+   "d": "Kepemimpinan & analisis naik lebih cepat"
+  },
+  {
+   "id": "fn_study_1",
+   "n": "Ruang kerja kecil",
+   "cat": "study",
+   "r": "uncommon",
+   "p": 75000000,
+   "d": "Kepemimpinan & analisis naik lebih cepat"
+  },
+  {
+   "id": "fn_study_2",
+   "n": "Ruang kerja berperedam",
+   "cat": "study",
+   "r": "rare",
+   "p": 225000000,
+   "d": "Kepemimpinan & analisis naik lebih cepat"
+  },
+  {
+   "id": "fn_study_3",
+   "n": "Ruang rapat rumah",
+   "cat": "study",
+   "r": "epic",
+   "p": 0,
+   "d": "Kepemimpinan & analisis naik lebih cepat"
+  },
+  {
+   "id": "fn_study_4",
+   "n": "Perpustakaan kerja panel kayu antik",
+   "cat": "study",
+   "r": "unique",
+   "p": 0,
+   "d": "Kepemimpinan & analisis naik lebih cepat"
+  },
+  {
+   "id": "fn_study_5",
+   "n": "Suite eksekutif dengan ruang tamu klien",
+   "cat": "study",
+   "r": "legendary",
+   "p": 0,
+   "d": "Kepemimpinan & analisis naik lebih cepat"
+  },
+  {
+   "id": "fn_study_6",
+   "n": "Ruang Strategi Sang Pendiri",
+   "cat": "study",
+   "r": "mythic",
+   "p": 0,
+   "d": "Kepemimpinan & analisis naik lebih cepat"
+  },
+  {
+   "id": "fn_spa_0",
+   "n": "Bak mandi rendam",
+   "cat": "spa",
+   "r": "common",
+   "p": 40000000,
+   "d": "Bangun lebih segar: tambahan jam kerja"
+  },
+  {
+   "id": "fn_spa_1",
+   "n": "Shower hujan",
+   "cat": "spa",
+   "r": "uncommon",
+   "p": 120000000,
+   "d": "Bangun lebih segar: tambahan jam kerja"
+  },
+  {
+   "id": "fn_spa_2",
+   "n": "Sauna mini",
+   "cat": "spa",
+   "r": "rare",
+   "p": 360000000,
+   "d": "Bangun lebih segar: tambahan jam kerja"
+  },
+  {
+   "id": "fn_spa_3",
+   "n": "Jacuzzi hidroterapi",
+   "cat": "spa",
+   "r": "epic",
+   "p": 0,
+   "d": "Bangun lebih segar: tambahan jam kerja"
+  },
+  {
+   "id": "fn_spa_4",
+   "n": "Onsen batu vulkanik kustom",
+   "cat": "spa",
+   "r": "unique",
+   "p": 0,
+   "d": "Bangun lebih segar: tambahan jam kerja"
+  },
+  {
+   "id": "fn_spa_5",
+   "n": "Spa pribadi lengkap",
+   "cat": "spa",
+   "r": "legendary",
+   "p": 0,
+   "d": "Bangun lebih segar: tambahan jam kerja"
+  },
+  {
+   "id": "fn_spa_6",
+   "n": "Mata Air Penyembuh Abadi",
+   "cat": "spa",
+   "r": "mythic",
+   "p": 0,
+   "d": "Bangun lebih segar: tambahan jam kerja"
+  },
+  {
+   "id": "fn_smart_0",
+   "n": "Steker pintar",
+   "cat": "smart",
+   "r": "common",
+   "p": 20000000,
+   "d": "Semua stat sedikit lebih cepat; Mythic: +1 slot malam"
+  },
+  {
+   "id": "fn_smart_1",
+   "n": "Asisten suara",
+   "cat": "smart",
+   "r": "uncommon",
+   "p": 60000000,
+   "d": "Semua stat sedikit lebih cepat; Mythic: +1 slot malam"
+  },
+  {
+   "id": "fn_smart_2",
+   "n": "Hub rumah pintar",
+   "cat": "smart",
+   "r": "rare",
+   "p": 180000000,
+   "d": "Semua stat sedikit lebih cepat; Mythic: +1 slot malam"
+  },
+  {
+   "id": "fn_smart_3",
+   "n": "Rumah pintar terintegrasi",
+   "cat": "smart",
+   "r": "epic",
+   "p": 0,
+   "d": "Semua stat sedikit lebih cepat; Mythic: +1 slot malam"
+  },
+  {
+   "id": "fn_smart_4",
+   "n": "Rumah pintar prototipe riset",
+   "cat": "smart",
+   "r": "unique",
+   "p": 0,
+   "d": "Semua stat sedikit lebih cepat; Mythic: +1 slot malam"
+  },
+  {
+   "id": "fn_smart_5",
+   "n": "Rumah pintar AI",
+   "cat": "smart",
+   "r": "legendary",
+   "p": 0,
+   "d": "Semua stat sedikit lebih cepat; Mythic: +1 slot malam"
+  },
+  {
+   "id": "fn_smart_6",
+   "n": "Kecerdasan Rumah Paripurna",
+   "cat": "smart",
+   "r": "mythic",
+   "p": 0,
+   "d": "Semua stat sedikit lebih cepat; Mythic: +1 slot malam"
+  },
+  {
+   "id": "fn_piano_0",
+   "n": "Keyboard 61 tuts",
+   "cat": "piano",
+   "r": "common",
+   "p": 60000000,
+   "d": "Karisma & komunikasi naik lebih cepat"
+  },
+  {
+   "id": "fn_piano_1",
+   "n": "Piano digital",
+   "cat": "piano",
+   "r": "uncommon",
+   "p": 180000000,
+   "d": "Karisma & komunikasi naik lebih cepat"
+  },
+  {
+   "id": "fn_piano_2",
+   "n": "Piano upright",
+   "cat": "piano",
+   "r": "rare",
+   "p": 540000000,
+   "d": "Karisma & komunikasi naik lebih cepat"
+  },
+  {
+   "id": "fn_piano_3",
+   "n": "Baby grand piano",
+   "cat": "piano",
+   "r": "epic",
+   "p": 0,
+   "d": "Karisma & komunikasi naik lebih cepat"
+  },
+  {
+   "id": "fn_piano_4",
+   "n": "Piano ukir edisi tunggal",
+   "cat": "piano",
+   "r": "unique",
+   "p": 0,
+   "d": "Karisma & komunikasi naik lebih cepat"
+  },
+  {
+   "id": "fn_piano_5",
+   "n": "Concert grand piano",
+   "cat": "piano",
+   "r": "legendary",
+   "p": 0,
+   "d": "Karisma & komunikasi naik lebih cepat"
+  },
+  {
+   "id": "fn_piano_6",
+   "n": "Piano Simfoni Abadi",
+   "cat": "piano",
+   "r": "mythic",
+   "p": 0,
+   "d": "Karisma & komunikasi naik lebih cepat"
+  },
+  {
+   "id": "fn_pool_0",
+   "n": "Kolam plastik",
+   "cat": "pool",
+   "r": "common",
+   "p": 150000000,
+   "d": "Stamina & jejaring naik lebih cepat"
+  },
+  {
+   "id": "fn_pool_1",
+   "n": "Kolam celup",
+   "cat": "pool",
+   "r": "uncommon",
+   "p": 450000000,
+   "d": "Stamina & jejaring naik lebih cepat"
+  },
+  {
+   "id": "fn_pool_2",
+   "n": "Kolam renang keluarga",
+   "cat": "pool",
+   "r": "rare",
+   "p": 1350000000,
+   "d": "Stamina & jejaring naik lebih cepat"
+  },
+  {
+   "id": "fn_pool_3",
+   "n": "Kolam infinity",
+   "cat": "pool",
+   "r": "epic",
+   "p": 0,
+   "d": "Stamina & jejaring naik lebih cepat"
+  },
+  {
+   "id": "fn_pool_4",
+   "n": "Kolam karang alami",
+   "cat": "pool",
+   "r": "unique",
+   "p": 0,
+   "d": "Stamina & jejaring naik lebih cepat"
+  },
+  {
+   "id": "fn_pool_5",
+   "n": "Kolam renang olimpiade pribadi",
+   "cat": "pool",
+   "r": "legendary",
+   "p": 0,
+   "d": "Stamina & jejaring naik lebih cepat"
+  },
+  {
+   "id": "fn_pool_6",
+   "n": "Laguna Kristal Abadi",
+   "cat": "pool",
+   "r": "mythic",
+   "p": 0,
+   "d": "Stamina & jejaring naik lebih cepat"
+  }
+ ],
+ "furnCats": {
+  "bed": {
+   "n": "Kasur",
+   "ic": "🛏️",
+   "home": 0,
+   "eff": "hours",
+   "d": "Energi kerja melebihi batas jam harian"
+  },
+  "desk": {
+   "n": "Meja kerja",
+   "ic": "🗂️",
+   "home": 0,
+   "eff": "mst",
+   "d": "Penguasaan materi dari belajar & kelas"
+  },
+  "lamp": {
+   "n": "Lampu belajar",
+   "ic": "💡",
+   "home": 0,
+   "st": [
+    "TEL"
+   ],
+   "d": "Ketelitian naik lebih cepat"
+  },
+  "shelf": {
+   "n": "Rak buku",
+   "ic": "📚",
+   "home": 1,
+   "st": [
+    "ANL"
+   ],
+   "eff": "read",
+   "d": "Analisis naik lebih cepat"
+  },
+  "fridge": {
+   "n": "Kulkas",
+   "ic": "🧊",
+   "home": 1,
+   "st": [
+    "STA"
+   ],
+   "d": "Stamina naik lebih cepat"
+  },
+  "sofa": {
+   "n": "Sofa",
+   "ic": "🛋️",
+   "home": 2,
+   "st": [
+    "KOM"
+   ],
+   "d": "Komunikasi naik lebih cepat"
+  },
+  "ac": {
+   "n": "Pendingin udara",
+   "ic": "❄️",
+   "home": 2,
+   "st": [
+    "STA",
+    "TEL"
+   ],
+   "d": "Stamina & ketelitian naik lebih cepat"
+  },
+  "coffee": {
+   "n": "Mesin kopi",
+   "ic": "☕",
+   "home": 2,
+   "eff": "hours2",
+   "d": "Tambahan jam kerja harian (Rare+)"
+  },
+  "kitchen": {
+   "n": "Dapur & peralatan masak",
+   "ic": "🍳",
+   "home": 3,
+   "st": [
+    "STA",
+    "KPM"
+   ],
+   "d": "Stamina & kepemimpinan naik lebih cepat"
+  },
+  "gym": {
+   "n": "Home gym",
+   "ic": "🏋️",
+   "home": 3,
+   "st": [
+    "STA"
+   ],
+   "eff": "eve",
+   "d": "Stamina naik jauh lebih cepat; Legendary+: +1 slot malam"
+  },
+  "plant": {
+   "n": "Taman & tanaman",
+   "ic": "🪴",
+   "home": 3,
+   "st": [
+    "INT"
+   ],
+   "d": "Integritas naik lebih cepat"
+  },
+  "theater": {
+   "n": "Home theater",
+   "ic": "🎬",
+   "home": 4,
+   "st": [
+    "KAR",
+    "NET"
+   ],
+   "d": "Karisma & jejaring naik lebih cepat"
+  },
+  "art": {
+   "n": "Karya seni",
+   "ic": "🖼️",
+   "home": 4,
+   "st": [
+    "KAR",
+    "INT"
+   ],
+   "d": "Karisma & integritas naik lebih cepat"
+  },
+  "study": {
+   "n": "Ruang kerja pribadi",
+   "ic": "🧑‍💼",
+   "home": 4,
+   "st": [
+    "KPM",
+    "ANL"
+   ],
+   "d": "Kepemimpinan & analisis naik lebih cepat"
+  },
+  "spa": {
+   "n": "Spa & jacuzzi",
+   "ic": "🛁",
+   "home": 5,
+   "eff": "rest",
+   "d": "Bangun lebih segar: tambahan jam kerja"
+  },
+  "smart": {
+   "n": "Smart home hub",
+   "ic": "📡",
+   "home": 5,
+   "st": [
+    "ANL",
+    "TEL",
+    "KOM",
+    "KAR",
+    "INT",
+    "NET",
+    "STA",
+    "KPM"
+   ],
+   "eff": "eve5",
+   "d": "Semua stat sedikit lebih cepat; Mythic: +1 slot malam"
+  },
+  "piano": {
+   "n": "Piano",
+   "ic": "🎹",
+   "home": 6,
+   "st": [
+    "KAR",
+    "KOM"
+   ],
+   "d": "Karisma & komunikasi naik lebih cepat"
+  },
+  "pool": {
+   "n": "Kolam renang",
+   "ic": "🏊",
+   "home": 6,
+   "st": [
+    "STA",
+    "NET"
+   ],
+   "d": "Stamina & jejaring naik lebih cepat"
+  }
+ }
+}

@@ -1,0 +1,44 @@
+# Memperbarui public/art/manifest.json setiap kali ada gambar baru diunggah ke
+# public/art/ (potret, latar, kartu, aset protagonis). Pemilik cukup mengunggah lewat
+# github.com lalu Pull di AI Studio; daftar gambar sudah ikut terbarui.
+name: Daftar gambar
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'public/art/portraits/**'
+      - 'public/art/bg/**'
+      - 'public/art/cards/**'
+      - 'public/art/hero/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: art-manifest
+  cancel-in-progress: false
+
+jobs:
+  manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Buat daftar gambar
+        run: node scripts/make-art-manifest.mjs
+      - name: Simpan bila berubah
+        run: |
+          if git diff --quiet -- public/art/manifest.json; then
+            echo "Daftar gambar sudah terbaru."
+            exit 0
+          fi
+          git config user.name "daftar-gambar[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/art/manifest.json
+          git commit -m "Daftar gambar diperbarui otomatis"
+          git pull --rebase origin main
+          git push origin HEAD:main

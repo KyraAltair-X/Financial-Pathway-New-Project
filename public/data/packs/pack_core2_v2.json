@@ -1,0 +1,1842 @@
+{
+ "manifest": {
+  "packId": "core2",
+  "version": "2.0.1",
+  "title": "TaxPro Story — Konten Gameplay v2",
+  "author": "Disusun bersama Claude",
+  "createdAt": "2026-11-22",
+  "minEngineVersion": "2.0.0",
+  "language": "id",
+  "notes": "Trivia pendidikan, katalog kepatuhan, arc pendampingan (SP2DK→keberatan), dan sidang. Mengacu aturan per 22 November 2026; verifikasi praktisi sebelum rilis."
+ },
+ "regulations": [
+  {
+   "id": "PMK-15-2025",
+   "title": "PMK 15/2025 tentang Pemeriksaan Pajak",
+   "status": "berlaku"
+  },
+  {
+   "id": "PMK-50-2025",
+   "title": "PMK 50/2025 tentang PPN dan PPh atas Transaksi Perdagangan Aset Kripto",
+   "status": "berlaku"
+  },
+  {
+   "id": "PMK-02-2010",
+   "title": "PMK 02/PMK.03/2010 tentang Biaya Promosi yang Dapat Dikurangkan",
+   "status": "berlaku"
+  },
+  {
+   "id": "MLI",
+   "title": "Multilateral Instrument (MLI) BEPS",
+   "status": "berlaku"
+  }
+ ],
+ "trivia": [
+  {
+   "program": "brevetAB",
+   "f": "PTKP diri WP orang pribadi Rp54.000.000 setahun; tambahan Rp4.500.000 untuk status kawin dan tiap tanggungan (maks. 3).",
+   "q": "Berapa PTKP setahun WP OP berstatus TK/0?",
+   "o": [
+    "Rp54.000.000",
+    "Rp58.500.000",
+    "Rp36.000.000",
+    "Rp63.000.000"
+   ],
+   "a": 0
+  },
+  {
+   "program": "brevetAB",
+   "f": "PPh Pasal 23 atas jasa teknik, manajemen, konsultan, dan jasa lain adalah 2% dari jumlah bruto, tidak termasuk PPN.",
+   "q": "Tarif PPh 23 atas jasa konsultan?",
+   "o": [
+    "2%",
+    "15%",
+    "10%",
+    "4%"
+   ],
+   "a": 0
+  },
+  {
+   "program": "brevetAB",
+   "f": "SPT Tahunan PPh OP dilaporkan paling lama 3 bulan setelah akhir tahun pajak; WP Badan paling lama 4 bulan.",
+   "q": "Batas lapor SPT Tahunan WP Badan (tahun kalender)?",
+   "o": [
+    "30 April",
+    "31 Maret",
+    "31 Mei",
+    "31 Januari"
+   ],
+   "a": 0
+  },
+  {
+   "program": "brevetAB",
+   "f": "Sejak 2025 tarif PPN 12%, tetapi untuk barang/jasa non-mewah DPP memakai nilai lain 11/12 sehingga beban efektif 11%.",
+   "q": "PPN atas penjualan BKP non-mewah seharga Rp200 juta?",
+   "o": [
+    "Rp22 juta",
+    "Rp24 juta",
+    "Rp20 juta",
+    "Rp26,4 juta"
+   ],
+   "a": 0
+  },
+  {
+   "program": "speak",
+   "f": "Struktur PREP: Point, Reason, Example, Point. Sampaikan pendapat, alasan, contoh, lalu tegaskan kembali.",
+   "q": "Dalam struktur PREP, huruf E berarti?",
+   "o": [
+    "Example",
+    "Evidence",
+    "Emotion",
+    "Ending"
+   ],
+   "a": 0
+  },
+  {
+   "program": "speak",
+   "f": "Rule of three: audiens paling mudah mengingat poin yang dikelompokkan menjadi tiga.",
+   "q": "Berapa poin utama yang disarankan \"rule of three\"?",
+   "o": [
+    "Tiga",
+    "Lima",
+    "Tujuh",
+    "Satu"
+   ],
+   "a": 0
+  },
+  {
+   "program": "speak",
+   "f": "Jeda sejenak sebelum poin penting membuat audiens fokus dan memberi kesan percaya diri.",
+   "q": "Teknik yang membuat poin penting lebih menonjol?",
+   "o": [
+    "Memberi jeda sebelum menyampaikannya",
+    "Berbicara lebih cepat",
+    "Membaca slide kata per kata",
+    "Menghindari kontak mata"
+   ],
+   "a": 0
+  },
+  {
+   "program": "excel",
+   "f": "Referensi absolut $A$1 tidak bergeser ketika rumus disalin; referensi relatif A1 ikut bergeser.",
+   "q": "Referensi yang tetap saat rumus disalin?",
+   "o": [
+    "$A$1",
+    "A1",
+    "A1:A1",
+    "#A1"
+   ],
+   "a": 0
+  },
+  {
+   "program": "excel",
+   "f": "SUMIFS menjumlahkan nilai yang memenuhi beberapa kriteria sekaligus, misalnya total PPh 23 per vendor per bulan.",
+   "q": "Fungsi untuk menjumlah dengan beberapa kriteria?",
+   "o": [
+    "SUMIFS",
+    "COUNT",
+    "CONCAT",
+    "ROUND"
+   ],
+   "a": 0
+  },
+  {
+   "program": "excel",
+   "f": "PivotTable merangkum ribuan baris transaksi menjadi tabel ringkas yang bisa disaring dan dikelompokkan.",
+   "q": "Alat tercepat merangkum buku besar per akun per bulan?",
+   "o": [
+    "PivotTable",
+    "Conditional formatting",
+    "Freeze panes",
+    "Spell check"
+   ],
+   "a": 0
+  },
+  {
+   "program": "nego",
+   "f": "BATNA (Best Alternative to a Negotiated Agreement) adalah alternatif terbaik bila negosiasi gagal; makin kuat BATNA, makin kuat posisi tawar.",
+   "q": "BATNA adalah?",
+   "o": [
+    "Alternatif terbaik bila kesepakatan gagal",
+    "Harga pembukaan",
+    "Batas minimal lawan",
+    "Jadwal negosiasi"
+   ],
+   "a": 0
+  },
+  {
+   "program": "nego",
+   "f": "Anchoring: angka pertama yang disebut cenderung menjadi patokan diskusi berikutnya.",
+   "q": "Efek angka pertama menjadi patokan disebut?",
+   "o": [
+    "Anchoring",
+    "Framing",
+    "Mirroring",
+    "Bluffing"
+   ],
+   "a": 0
+  },
+  {
+   "program": "nego",
+   "f": "Negosiasi berbasis kepentingan berfokus pada kebutuhan di balik posisi, bukan pada posisi itu sendiri.",
+   "q": "Fokus negosiasi berbasis kepentingan?",
+   "o": [
+    "Kebutuhan di balik posisi",
+    "Memenangkan semua poin",
+    "Tenggat waktu",
+    "Ancaman"
+   ],
+   "a": 0
+  },
+  {
+   "program": "brevetC",
+   "f": "BUT adalah bentuk usaha yang dipakai orang pribadi non-residen atau badan luar negeri untuk menjalankan usaha di Indonesia, misalnya kantor cabang atau pabrik.",
+   "q": "Kantor cabang perusahaan Jepang di Jakarta merupakan?",
+   "o": [
+    "Bentuk Usaha Tetap (BUT)",
+    "WP OP dalam negeri",
+    "Subjek pajak warisan",
+    "Bukan subjek pajak"
+   ],
+   "a": 0
+  },
+  {
+   "program": "brevetC",
+   "f": "Tarif P3B hanya dapat dipakai bila penerima penghasilan menyerahkan Form DGT yang sah dan merupakan pemilik manfaat.",
+   "q": "Dokumen wajib agar tarif P3B dapat diterapkan?",
+   "o": [
+    "Form DGT",
+    "Faktur pajak",
+    "SPT Masa PPN",
+    "Bukti potong A1"
+   ],
+   "a": 0
+  },
+  {
+   "program": "brevetC",
+   "f": "Laba BUT setelah PPh dikenai PPh Pasal 26 ayat (4) sebesar 20% (branch profit tax), kecuali ditanamkan kembali atau diatur lain dalam P3B.",
+   "q": "Tarif domestik branch profit tax?",
+   "o": [
+    "20%",
+    "10%",
+    "22%",
+    "15%"
+   ],
+   "a": 0
+  },
+  {
+   "program": "brevetC",
+   "f": "PPh Pasal 26 atas dividen, bunga, dan royalti kepada WP luar negeri adalah 20% dari jumlah bruto, kecuali diturunkan P3B.",
+   "q": "Tarif PPh 26 atas royalti ke WP luar negeri tanpa P3B?",
+   "o": [
+    "20%",
+    "15%",
+    "2%",
+    "10%"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cpma",
+   "f": "Titik impas (unit) = biaya tetap ÷ margin kontribusi per unit.",
+   "q": "Biaya tetap Rp100 juta, margin kontribusi Rp50 ribu/unit. Titik impas?",
+   "o": [
+    "2.000 unit",
+    "5.000 unit",
+    "500 unit",
+    "20.000 unit"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cpma",
+   "f": "Activity-Based Costing membebankan overhead menurut aktivitas pemicu biaya (cost driver), bukan hanya jam kerja langsung.",
+   "q": "Dasar pembebanan overhead dalam ABC?",
+   "o": [
+    "Pemicu biaya aktivitas",
+    "Jumlah karyawan saja",
+    "Luas kantor",
+    "Harga jual"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cpma",
+   "f": "Balanced Scorecard mengukur kinerja dari empat perspektif: keuangan, pelanggan, proses bisnis internal, serta pembelajaran dan pertumbuhan.",
+   "q": "Yang BUKAN perspektif Balanced Scorecard?",
+   "o": [
+    "Perpajakan",
+    "Pelanggan",
+    "Keuangan",
+    "Pembelajaran & pertumbuhan"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cpma",
+   "f": "Selisih harga bahan = (harga aktual − harga standar) × kuantitas aktual.",
+   "q": "Rumus (harga aktual − standar) × kuantitas aktual menghasilkan?",
+   "o": [
+    "Selisih harga",
+    "Selisih kuantitas",
+    "Selisih volume",
+    "Selisih efisiensi tenaga kerja"
+   ],
+   "a": 0
+  },
+  {
+   "program": "ca",
+   "f": "PSAK 115 (Pendapatan dari Kontrak dengan Pelanggan) memakai 5 langkah: identifikasi kontrak, kewajiban pelaksanaan, harga transaksi, alokasi harga, lalu pengakuan saat kewajiban terpenuhi.",
+   "q": "Langkah terakhir model 5 langkah PSAK 115?",
+   "o": [
+    "Mengakui pendapatan saat kewajiban pelaksanaan terpenuhi",
+    "Identifikasi kontrak",
+    "Menentukan harga transaksi",
+    "Menghitung pajak"
+   ],
+   "a": 0
+  },
+  {
+   "program": "ca",
+   "f": "Menurut PSAK 116 (Sewa), penyewa mengakui aset hak guna dan liabilitas sewa, kecuali sewa jangka pendek atau aset bernilai rendah.",
+   "q": "Penyewa menurut PSAK 116 umumnya mengakui?",
+   "o": [
+    "Aset hak guna dan liabilitas sewa",
+    "Beban sewa saja",
+    "Pendapatan sewa",
+    "Aset pajak tangguhan"
+   ],
+   "a": 0
+  },
+  {
+   "program": "ca",
+   "f": "PSAK 212 (Pajak Penghasilan, d/h PSAK 46) mengatur pajak kini dan pajak tangguhan dari perbedaan temporer.",
+   "q": "Nomor PSAK baru untuk Pajak Penghasilan?",
+   "o": [
+    "PSAK 212",
+    "PSAK 116",
+    "PSAK 109",
+    "PSAK 201"
+   ],
+   "a": 0
+  },
+  {
+   "program": "ca",
+   "f": "PSAK 216 (Aset Tetap) membolehkan model biaya atau model revaluasi untuk pengukuran setelah pengakuan awal.",
+   "q": "Model pengukuran aset tetap setelah pengakuan awal menurut PSAK 216?",
+   "o": [
+    "Model biaya atau model revaluasi",
+    "Hanya nilai wajar",
+    "Hanya nilai pajak",
+    "Nilai likuidasi"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cpaid",
+   "f": "Opini Wajar Tanpa Modifikasian diberikan bila laporan keuangan disajikan wajar dalam semua hal yang material.",
+   "q": "Opini auditor terbaik atas laporan keuangan?",
+   "o": [
+    "Wajar Tanpa Modifikasian",
+    "Wajar Dengan Pengecualian",
+    "Tidak Wajar",
+    "Tidak Menyatakan Pendapat"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cpaid",
+   "f": "Materialitas adalah besaran salah saji yang, sendiri atau gabungan, dapat memengaruhi keputusan ekonomi pengguna laporan keuangan.",
+   "q": "Konsep besaran salah saji yang memengaruhi keputusan pengguna?",
+   "o": [
+    "Materialitas",
+    "Independensi",
+    "Skeptisisme",
+    "Going concern"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cpaid",
+   "f": "Skeptisisme profesional adalah sikap selalu mempertanyakan dan waspada terhadap kondisi yang mengindikasikan salah saji.",
+   "q": "Sikap selalu mempertanyakan bukti audit disebut?",
+   "o": [
+    "Skeptisisme profesional",
+    "Materialitas",
+    "Konservatisme",
+    "Prudensi"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cpaid",
+   "f": "Standar Audit (SA) yang ditetapkan IAPI diadopsi dari International Standards on Auditing (ISA).",
+   "q": "SA IAPI diadopsi dari?",
+   "o": [
+    "International Standards on Auditing",
+    "US GAAP",
+    "IFRS for SMEs",
+    "OECD Guidelines"
+   ],
+   "a": 0
+  },
+  {
+   "program": "acca",
+   "f": "IAS 36: aset turun nilai bila jumlah tercatat melebihi jumlah terpulihkan, yaitu yang lebih tinggi antara nilai wajar dikurangi biaya pelepasan dan nilai pakai.",
+   "q": "Jumlah terpulihkan menurut IAS 36?",
+   "o": [
+    "Yang lebih tinggi antara nilai wajar dikurangi biaya pelepasan dan nilai pakai",
+    "Yang lebih rendah antara keduanya",
+    "Nilai buku",
+    "Harga perolehan"
+   ],
+   "a": 0
+  },
+  {
+   "program": "acca",
+   "f": "IFRS 10: investor mengendalikan investee bila memiliki kekuasaan, eksposur atas imbal hasil variabel, dan kemampuan memakai kekuasaan untuk memengaruhi imbal hasil.",
+   "q": "Berapa elemen pengendalian menurut IFRS 10?",
+   "o": [
+    "Tiga",
+    "Dua",
+    "Empat",
+    "Lima"
+   ],
+   "a": 0
+  },
+  {
+   "program": "acca",
+   "f": "WACC adalah rata-rata tertimbang biaya ekuitas dan biaya utang setelah pajak sesuai proporsi struktur modal.",
+   "q": "Biaya utang dalam WACC dihitung?",
+   "o": [
+    "Setelah pajak",
+    "Sebelum pajak",
+    "Tanpa bunga",
+    "Hanya untuk ekuitas"
+   ],
+   "a": 0
+  },
+  {
+   "program": "acca",
+   "f": "IFRS 15 mengakui pendapatan ketika atau selama kendali atas barang/jasa beralih kepada pelanggan.",
+   "q": "Pemicu pengakuan pendapatan IFRS 15?",
+   "o": [
+    "Peralihan kendali kepada pelanggan",
+    "Penerimaan kas",
+    "Penandatanganan kontrak saja",
+    "Penerbitan faktur"
+   ],
+   "a": 0
+  },
+  {
+   "program": "acca",
+   "f": "IAS 12 mengakui liabilitas pajak tangguhan atas perbedaan temporer kena pajak, dengan pengecualian terbatas seperti pengakuan awal goodwill.",
+   "q": "Pengecualian pengakuan liabilitas pajak tangguhan dalam IAS 12?",
+   "o": [
+    "Pengakuan awal goodwill",
+    "Penyusutan aset tetap",
+    "Piutang usaha",
+    "Persediaan"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cgma",
+   "f": "NPV = nilai kini arus kas masuk dikurangi investasi awal; proyek layak bila NPV positif.",
+   "q": "Proyek dinilai layak bila?",
+   "o": [
+    "NPV positif",
+    "NPV negatif",
+    "IRR di bawah biaya modal",
+    "Payback lebih lama dari umur proyek"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cgma",
+   "f": "Economic Value Added (EVA) = NOPAT − (WACC × modal yang diinvestasikan).",
+   "q": "EVA positif berarti?",
+   "o": [
+    "Laba operasi melebihi biaya modal",
+    "Perusahaan rugi",
+    "Utang lebih besar dari ekuitas",
+    "Pajak nihil"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cgma",
+   "f": "Lima kekuatan Porter: ancaman pendatang baru, daya tawar pemasok, daya tawar pembeli, ancaman substitusi, dan persaingan antarpesaing.",
+   "q": "Yang termasuk lima kekuatan Porter?",
+   "o": [
+    "Ancaman produk substitusi",
+    "Kebijakan pajak",
+    "Inflasi",
+    "Nilai tukar"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cgma",
+   "f": "IRR adalah tingkat diskonto yang membuat NPV sama dengan nol.",
+   "q": "IRR adalah tingkat diskonto saat?",
+   "o": [
+    "NPV = 0",
+    "NPV maksimum",
+    "Laba = 0",
+    "Arus kas = 0"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cgma",
+   "f": "Selera risiko (risk appetite) adalah tingkat risiko yang bersedia diterima organisasi untuk mencapai tujuannya.",
+   "q": "Tingkat risiko yang bersedia diterima organisasi disebut?",
+   "o": [
+    "Risk appetite",
+    "Risk register",
+    "Residual risk",
+    "Risk transfer"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cfa",
+   "f": "Rasio Sharpe = (imbal hasil portofolio − imbal hasil bebas risiko) ÷ deviasi standar portofolio.",
+   "q": "Penyebut rasio Sharpe adalah?",
+   "o": [
+    "Deviasi standar portofolio",
+    "Beta",
+    "Imbal hasil pasar",
+    "Imbal hasil bebas risiko"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cfa",
+   "f": "Diversifikasi mengurangi risiko tidak sistematis (spesifik perusahaan) tetapi tidak menghilangkan risiko sistematis (pasar).",
+   "q": "Risiko yang TIDAK bisa dihilangkan dengan diversifikasi?",
+   "o": [
+    "Risiko sistematis",
+    "Risiko spesifik perusahaan",
+    "Risiko manajemen",
+    "Risiko produk"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cfa",
+   "f": "CAPM: imbal hasil harapan = Rf + β × (Rm − Rf).",
+   "q": "Rf 5%, β 1,2, premi risiko pasar 6%. Imbal hasil harapan CAPM?",
+   "o": [
+    "12,2%",
+    "11%",
+    "7,2%",
+    "13,2%"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cfa",
+   "f": "Durasi mengukur sensitivitas harga obligasi terhadap perubahan imbal hasil; durasi lebih panjang berarti harga lebih sensitif.",
+   "q": "Bila suku bunga naik, harga obligasi berdurasi panjang cenderung?",
+   "o": [
+    "Turun lebih tajam",
+    "Naik",
+    "Tidak berubah",
+    "Turun lebih sedikit"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cfa",
+   "f": "Kode etik CFA Institute melarang bertransaksi berdasarkan informasi material non-publik.",
+   "q": "Bertransaksi dengan informasi material non-publik adalah?",
+   "o": [
+    "Dilarang",
+    "Boleh bila untung kecil",
+    "Boleh untuk klien",
+    "Cukup dilaporkan"
+   ],
+   "a": 0
+  },
+  {
+   "program": "s2",
+   "f": "Empat asas pemungutan pajak Adam Smith: equality, certainty, convenience, dan economy.",
+   "q": "Asas Adam Smith tentang kepastian waktu dan jumlah pajak?",
+   "o": [
+    "Certainty",
+    "Equality",
+    "Convenience",
+    "Economy"
+   ],
+   "a": 0
+  },
+  {
+   "program": "s2",
+   "f": "Pasal 23A UUD 1945: pajak dan pungutan lain yang bersifat memaksa untuk keperluan negara diatur dengan undang-undang.",
+   "q": "Dasar konstitusional pemungutan pajak?",
+   "o": [
+    "Pasal 23A UUD 1945",
+    "Pasal 33 UUD 1945",
+    "Pasal 27 UUD 1945",
+    "Pasal 18 UUD 1945"
+   ],
+   "a": 0
+  },
+  {
+   "program": "s2",
+   "f": "Indonesia menganut self-assessment: wajib pajak menghitung, menyetor, dan melaporkan sendiri pajaknya.",
+   "q": "Sistem WP menghitung, menyetor, dan melapor sendiri disebut?",
+   "o": [
+    "Self-assessment",
+    "Official assessment",
+    "Withholding",
+    "Final tax"
+   ],
+   "a": 0
+  },
+  {
+   "program": "s2",
+   "f": "Tax ratio adalah perbandingan penerimaan pajak terhadap Produk Domestik Bruto (PDB).",
+   "q": "Tax ratio membandingkan penerimaan pajak dengan?",
+   "o": [
+    "PDB",
+    "APBN",
+    "Jumlah WP",
+    "Inflasi"
+   ],
+   "a": 0
+  },
+  {
+   "program": "s2",
+   "f": "Tarif progresif mengenakan tarif lebih tinggi pada lapisan penghasilan lebih tinggi, seperti tarif Pasal 17 untuk WP OP.",
+   "q": "Tarif PPh OP Pasal 17 bersifat?",
+   "o": [
+    "Progresif",
+    "Proporsional",
+    "Regresif",
+    "Degresif"
+   ],
+   "a": 0
+  },
+  {
+   "program": "adit",
+   "f": "BEPS Action 13 memperkenalkan dokumentasi tiga tingkat: Master File, Local File, dan Country-by-Country Report.",
+   "q": "Aksi BEPS yang mengatur dokumentasi tiga tingkat?",
+   "o": [
+    "Action 13",
+    "Action 6",
+    "Action 1",
+    "Action 15"
+   ],
+   "a": 0
+  },
+  {
+   "program": "adit",
+   "f": "Principal Purpose Test (PPT) menolak manfaat P3B bila memperoleh manfaat itu menjadi salah satu tujuan utama transaksi.",
+   "q": "Ketentuan anti-penyalahgunaan P3B dari BEPS Action 6?",
+   "o": [
+    "Principal Purpose Test",
+    "Thin capitalization",
+    "CFC rule",
+    "Exit tax"
+   ],
+   "a": 0
+  },
+  {
+   "program": "adit",
+   "f": "Pillar Two (GloBE) menetapkan tarif efektif minimum 15% bagi grup multinasional dengan pendapatan konsolidasi minimal EUR750 juta.",
+   "q": "Tarif minimum GloBE?",
+   "o": [
+    "15%",
+    "12,5%",
+    "21%",
+    "10%"
+   ],
+   "a": 0
+  },
+  {
+   "program": "adit",
+   "f": "Pasal 9 ayat (2) Model OECD mengatur penyesuaian korespondensi untuk menghilangkan pemajakan berganda ekonomis.",
+   "q": "Penyesuaian korespondensi diatur dalam Model OECD Pasal?",
+   "o": [
+    "9 ayat (2)",
+    "5 ayat (1)",
+    "12 ayat (2)",
+    "25 ayat (5)"
+   ],
+   "a": 0
+  },
+  {
+   "program": "adit",
+   "f": "Pasal 5 Model OECD mendefinisikan BUT sebagai tempat usaha tetap yang melaluinya usaha dijalankan seluruhnya atau sebagian.",
+   "q": "Pasal Model OECD yang mendefinisikan BUT?",
+   "o": [
+    "Pasal 5",
+    "Pasal 7",
+    "Pasal 9",
+    "Pasal 4"
+   ],
+   "a": 0
+  },
+  {
+   "program": "llm",
+   "f": "Pasal 31 Konvensi Wina 1969: perjanjian ditafsirkan dengan itikad baik menurut arti biasa, dalam konteksnya, serta maksud dan tujuannya.",
+   "q": "Konvensi pedoman penafsiran P3B?",
+   "o": [
+    "Konvensi Wina 1969",
+    "Konvensi Jenewa",
+    "Konvensi Den Haag",
+    "Konvensi Montreal"
+   ],
+   "a": 0
+  },
+  {
+   "program": "llm",
+   "f": "Pasal 3 ayat (2) Model OECD: istilah yang tidak didefinisikan diberi arti menurut hukum domestik negara yang menerapkan, kecuali konteksnya menghendaki lain.",
+   "q": "Istilah P3B yang tidak didefinisikan diartikan menurut?",
+   "o": [
+    "Hukum domestik negara penerap, kecuali konteks menghendaki lain",
+    "Selalu hukum negara sumber",
+    "Kamus bahasa Inggris",
+    "Keputusan OECD"
+   ],
+   "a": 0
+  },
+  {
+   "program": "llm",
+   "f": "Authorised OECD Approach (AOA) memperlakukan BUT seolah perusahaan terpisah dan independen untuk atribusi laba berdasarkan Pasal 7.",
+   "q": "AOA dipakai untuk?",
+   "o": [
+    "Atribusi laba ke BUT",
+    "Tie-breaker residensi",
+    "Tarif dividen",
+    "Penagihan pajak"
+   ],
+   "a": 0
+  },
+  {
+   "program": "llm",
+   "f": "Pasal 25 ayat (5) Model OECD (sejak 2008) memuat arbitrase wajib bila MAP tidak selesai dalam 2 tahun.",
+   "q": "Lama MAP sebelum arbitrase menurut Pasal 25(5) Model OECD?",
+   "o": [
+    "2 tahun",
+    "6 bulan",
+    "5 tahun",
+    "10 tahun"
+   ],
+   "a": 0
+  },
+  {
+   "program": "llm",
+   "f": "Dalam arbitrase final offer (baseball), panel memilih salah satu usulan penyelesaian para pihak, bukan menyusun angka sendiri.",
+   "q": "Ciri arbitrase final offer?",
+   "o": [
+    "Panel memilih salah satu usulan pihak",
+    "Panel menyusun angka sendiri",
+    "Tanpa panel",
+    "Diputus pengadilan nasional"
+   ],
+   "a": 0
+  },
+  {
+   "program": "s3",
+   "f": "Kurva Laffer menggambarkan bahwa penerimaan pajak tidak selalu naik bila tarif naik; pada titik tertentu tarif lebih tinggi menurunkan penerimaan.",
+   "q": "Teori hubungan tarif dan penerimaan pajak berbentuk kurva?",
+   "o": [
+    "Kurva Laffer",
+    "Kurva Phillips",
+    "Kurva Lorenz",
+    "Kurva Kuznets"
+   ],
+   "a": 0
+  },
+  {
+   "program": "s3",
+   "f": "Insiden pajak: pihak yang permintaan atau penawarannya lebih tidak elastis menanggung beban pajak lebih besar.",
+   "q": "Pihak yang menanggung beban pajak lebih besar adalah yang?",
+   "o": [
+    "Lebih tidak elastis",
+    "Lebih elastis",
+    "Yang menyetor ke kas negara",
+    "Selalu konsumen"
+   ],
+   "a": 0
+  },
+  {
+   "program": "s3",
+   "f": "Belanja perpajakan (tax expenditure) adalah penerimaan yang hilang akibat insentif atau pengecualian dari ketentuan umum.",
+   "q": "Penerimaan yang hilang karena insentif disebut?",
+   "o": [
+    "Belanja perpajakan",
+    "Tax gap",
+    "Tax buoyancy",
+    "Tax ratio"
+   ],
+   "a": 0
+  },
+  {
+   "program": "s3",
+   "f": "Tax gap adalah selisih antara pajak yang seharusnya terkumpul dan yang benar-benar dibayar.",
+   "q": "Selisih potensi pajak dan realisasi pembayaran disebut?",
+   "o": [
+    "Tax gap",
+    "Tax expenditure",
+    "Tax wedge",
+    "Tax base"
+   ],
+   "a": 0
+  },
+  {
+   "program": "s3",
+   "f": "Aturan Ramsey: dalam pajak komoditas optimal, tarif lebih tinggi dikenakan pada barang yang elastisitas permintaannya rendah.",
+   "q": "Menurut aturan Ramsey, tarif lebih tinggi untuk barang yang?",
+   "o": [
+    "Elastisitas permintaannya rendah",
+    "Elastisitasnya tinggi",
+    "Barang mewah saja",
+    "Barang impor"
+   ],
+   "a": 0
+  },
+  {
+   "program": "s3",
+   "f": "Disertasi doktoral wajib memberi kebaruan (novelty) ilmiah yang dapat dipertanggungjawabkan.",
+   "q": "Syarat utama disertasi doktoral?",
+   "o": [
+    "Kebaruan ilmiah",
+    "Jumlah halaman minimal",
+    "Tanpa referensi",
+    "Ditulis dalam bahasa asing"
+   ],
+   "a": 0
+  }
+ ],
+ "compliance": [
+  {
+   "template": "unifikasi",
+   "t": "Jasa konsultan IT kepada PT {V}",
+   "c": "p23",
+   "min": 5000000,
+   "max": 80000000,
+   "why": "Jasa konsultan: PPh 23 sebesar 2% dari bruto (UU PPh Pasal 23 ayat (1) huruf c)."
+  },
+  {
+   "template": "unifikasi",
+   "t": "Sewa ruang kantor dari PT {V}",
+   "c": "p42",
+   "min": 20000000,
+   "max": 200000000,
+   "why": "Sewa tanah/bangunan: PPh 4(2) final 10% (PP 34/2017)."
+  },
+  {
+   "template": "unifikasi",
+   "t": "Royalti software kepada {F} Ltd (luar negeri, tanpa Form DGT)",
+   "c": "p26",
+   "min": 10000000,
+   "max": 150000000,
+   "why": "Royalti ke WP luar negeri tanpa Form DGT: PPh 26 sebesar 20%."
+  },
+  {
+   "template": "unifikasi",
+   "t": "Pembelian ATK dari toko {V}",
+   "c": "no",
+   "min": 1000000,
+   "max": 15000000,
+   "why": "Pembelian barang biasa bukan objek PPh 23."
+  },
+  {
+   "template": "unifikasi",
+   "t": "Jasa kebersihan gedung oleh PT {V}",
+   "c": "p23",
+   "min": 5000000,
+   "max": 40000000,
+   "why": "Jasa kebersihan termasuk jasa lain (PMK 141/2015): PPh 23 sebesar 2%."
+  },
+  {
+   "template": "unifikasi",
+   "t": "Sewa mobil operasional dari PT {V}",
+   "c": "p23",
+   "min": 8000000,
+   "max": 60000000,
+   "why": "Sewa harta selain tanah/bangunan: PPh 23 sebesar 2%."
+  },
+  {
+   "template": "unifikasi",
+   "t": "Bunga pinjaman kepada bank dalam negeri",
+   "c": "no",
+   "min": 10000000,
+   "max": 120000000,
+   "why": "Bunga yang dibayarkan kepada bank dikecualikan dari pemotongan PPh 23 (Pasal 23 ayat (4) huruf a)."
+  },
+  {
+   "template": "unifikasi",
+   "t": "Tagihan listrik PLN",
+   "c": "no",
+   "min": 3000000,
+   "max": 50000000,
+   "why": "Pembayaran listrik bukan objek PPh 23."
+  },
+  {
+   "template": "unifikasi",
+   "t": "Sewa gudang dari Pak {P} (orang pribadi)",
+   "c": "p42",
+   "min": 15000000,
+   "max": 90000000,
+   "why": "Sewa bangunan dari orang pribadi tetap PPh 4(2) final 10%, dipotong penyewa badan."
+  },
+  {
+   "template": "unifikasi",
+   "t": "Jasa desain iklan oleh CV {V}",
+   "c": "p23",
+   "min": 3000000,
+   "max": 30000000,
+   "why": "Jasa desain termasuk jasa lain: PPh 23 sebesar 2%."
+  },
+  {
+   "template": "unifikasi",
+   "t": "Dividen kepada {F} Pte Ltd (luar negeri, tanpa Form DGT)",
+   "c": "p26",
+   "min": 50000000,
+   "max": 400000000,
+   "why": "Dividen ke WP luar negeri tanpa Form DGT: PPh 26 sebesar 20%."
+  },
+  {
+   "template": "ppn",
+   "t": "Penjualan sabun ke distributor",
+   "c": "pk",
+   "min": 50000000,
+   "max": 600000000,
+   "why": "Penyerahan BKP non-mewah: 12% × DPP 11/12 = efektif 11%."
+  },
+  {
+   "template": "ppn",
+   "t": "Penjualan suku cadang ke bengkel",
+   "c": "pk",
+   "min": 20000000,
+   "max": 300000000,
+   "why": "Penyerahan BKP non-mewah: efektif 11%."
+  },
+  {
+   "template": "ppn",
+   "t": "Ekspor BKP ke Jepang (dokumen ekspor lengkap)",
+   "c": "pk0",
+   "min": 100000000,
+   "max": 900000000,
+   "why": "Ekspor BKP berwujud dikenai PPN 0% (UU PPN Pasal 7 ayat (2))."
+  },
+  {
+   "template": "ppn",
+   "t": "Pembelian bahan baku, faktur pajak valid",
+   "c": "pmk",
+   "min": 30000000,
+   "max": 400000000,
+   "why": "PM atas perolehan BKP untuk kegiatan usaha dapat dikreditkan."
+  },
+  {
+   "template": "ppn",
+   "t": "Jasa pemeliharaan mesin produksi, faktur valid",
+   "c": "pmk",
+   "min": 5000000,
+   "max": 80000000,
+   "why": "PM atas JKP yang berhubungan langsung dengan usaha dapat dikreditkan."
+  },
+  {
+   "template": "ppn",
+   "t": "PM atas biaya rekreasi keluarga karyawan",
+   "c": "pmx",
+   "min": 5000000,
+   "max": 40000000,
+   "why": "Tidak berhubungan langsung dengan kegiatan usaha (UU PPN Pasal 9 ayat (8) huruf b)."
+  },
+  {
+   "template": "ppn",
+   "t": "PM atas sedan untuk direktur (bukan dealer atau rental)",
+   "c": "pmx",
+   "min": 300000000,
+   "max": 900000000,
+   "why": "PM atas perolehan sedan/station wagon tidak dapat dikreditkan kecuali barang dagangan atau disewakan (Pasal 9 ayat (8) huruf c)."
+  },
+  {
+   "template": "ppn",
+   "t": "PM dari faktur pajak yang tidak memenuhi ketentuan Pasal 13 ayat (5)",
+   "c": "pmx",
+   "min": 10000000,
+   "max": 120000000,
+   "why": "Faktur yang tidak memenuhi ketentuan tidak dapat dikreditkan (Pasal 9 ayat (8) huruf f)."
+  },
+  {
+   "template": "op",
+   "t": "Gaji dari PT {V} (bukti potong PPh 21 tersedia)",
+   "c": "net",
+   "min": 120000000,
+   "max": 600000000,
+   "why": "Penghasilan dari pekerjaan: tarif umum Pasal 17; PPh 21 menjadi kredit pajak."
+  },
+  {
+   "template": "op",
+   "t": "Honor narasumber seminar (bukan pegawai)",
+   "c": "net",
+   "min": 5000000,
+   "max": 60000000,
+   "why": "Imbalan bukan pegawai dikenai tarif umum."
+  },
+  {
+   "template": "op",
+   "t": "Bunga deposito bank",
+   "c": "fin",
+   "min": 5000000,
+   "max": 80000000,
+   "why": "Bunga deposito dikenai PPh final 20% (Pasal 4 ayat (2))."
+  },
+  {
+   "template": "op",
+   "t": "Sewa rumah kepada pihak lain",
+   "c": "fin",
+   "min": 24000000,
+   "max": 200000000,
+   "why": "Sewa tanah/bangunan dikenai PPh final 10%."
+  },
+  {
+   "template": "op",
+   "t": "Hadiah undian berhadiah",
+   "c": "fin",
+   "min": 5000000,
+   "max": 100000000,
+   "why": "Hadiah undian dikenai PPh final 25% (Pasal 4 ayat (2))."
+  },
+  {
+   "template": "op",
+   "t": "Warisan dari orang tua",
+   "c": "no",
+   "min": 100000000,
+   "max": 2000000000,
+   "why": "Warisan bukan objek pajak (Pasal 4 ayat (3) huruf b)."
+  },
+  {
+   "template": "op",
+   "t": "Klaim asuransi kesehatan dari perusahaan asuransi",
+   "c": "no",
+   "min": 5000000,
+   "max": 80000000,
+   "why": "Pembayaran perusahaan asuransi kepada OP terkait asuransi kesehatan bukan objek (Pasal 4 ayat (3) huruf e)."
+  },
+  {
+   "template": "op",
+   "t": "Hasil penjualan saham di bursa",
+   "c": "fin",
+   "min": 20000000,
+   "max": 500000000,
+   "why": "Penjualan saham di bursa dikenai PPh final 0,1% dari nilai bruto."
+  },
+  {
+   "template": "op",
+   "t": "Dividen dari PT dalam negeri yang diinvestasikan kembali sesuai ketentuan",
+   "c": "no",
+   "min": 10000000,
+   "max": 300000000,
+   "why": "Dikecualikan dari objek PPh bila diinvestasikan di Indonesia (Pasal 4 ayat (3) huruf f, UU HPP)."
+  },
+  {
+   "template": "op",
+   "t": "Penghasilan neto praktik dokter (dihitung dengan NPPN)",
+   "c": "net",
+   "min": 100000000,
+   "max": 800000000,
+   "why": "Penghasilan pekerjaan bebas dihitung neto dan dikenai tarif umum."
+  },
+  {
+   "template": "badan",
+   "t": "Beban PPh Badan tahun berjalan",
+   "c": "pos",
+   "min": 100000000,
+   "max": 900000000,
+   "why": "PPh tidak dapat dikurangkan (Pasal 9 ayat (1) huruf h)."
+  },
+  {
+   "template": "badan",
+   "t": "Sanksi bunga dan denda pajak (STP)",
+   "c": "pos",
+   "min": 5000000,
+   "max": 80000000,
+   "why": "Sanksi administrasi pajak tidak dapat dikurangkan (Pasal 9 ayat (1) huruf k)."
+  },
+  {
+   "template": "badan",
+   "t": "Biaya entertainment tanpa daftar nominatif",
+   "c": "pos",
+   "min": 20000000,
+   "max": 300000000,
+   "why": "Biaya entertainment hanya dapat dibebankan bila dibuat daftar nominatif."
+  },
+  {
+   "template": "badan",
+   "t": "Sumbangan ke panitia acara (tidak memenuhi syarat pengurang)",
+   "c": "pos",
+   "min": 5000000,
+   "max": 100000000,
+   "why": "Sumbangan pada umumnya tidak dapat dikurangkan (Pasal 9 ayat (1) huruf g), kecuali yang diatur khusus."
+  },
+  {
+   "template": "badan",
+   "t": "Pendapatan bunga deposito (sudah PPh final)",
+   "c": "neg",
+   "min": 10000000,
+   "max": 300000000,
+   "why": "Penghasilan yang dikenai PPh final dikeluarkan dari penghitungan tarif umum."
+  },
+  {
+   "template": "badan",
+   "t": "Pendapatan sewa gedung (sudah PPh final 4(2))",
+   "c": "neg",
+   "min": 50000000,
+   "max": 600000000,
+   "why": "Penghasilan final dikeluarkan dari penghitungan tarif umum."
+  },
+  {
+   "template": "badan",
+   "t": "Gaji dan tunjangan karyawan",
+   "c": "nil",
+   "min": 500000000,
+   "max": 5000000000,
+   "why": "Biaya untuk mendapatkan, menagih, dan memelihara penghasilan (Pasal 6 ayat (1) huruf a)."
+  },
+  {
+   "template": "badan",
+   "t": "Makan siang seluruh karyawan di kantin",
+   "c": "nil",
+   "min": 30000000,
+   "max": 400000000,
+   "why": "Natura makanan untuk seluruh pegawai dapat dibiayakan (UU HPP, PMK 66/2023)."
+  },
+  {
+   "template": "badan",
+   "t": "Biaya liburan keluarga pemegang saham yang menjabat direktur",
+   "c": "pos",
+   "min": 20000000,
+   "max": 200000000,
+   "why": "Biaya untuk kepentingan pribadi pemegang saham tidak dapat dikurangkan (Pasal 9 ayat (1) huruf b)."
+  },
+  {
+   "template": "badan",
+   "t": "Pembentukan cadangan piutang tak tertagih (perusahaan dagang)",
+   "c": "pos",
+   "min": 20000000,
+   "max": 300000000,
+   "why": "Pembentukan cadangan tidak dapat dikurangkan kecuali bagi usaha tertentu (Pasal 9 ayat (1) huruf c)."
+  },
+  {
+   "template": "badan",
+   "t": "Biaya promosi dengan daftar nominatif lengkap",
+   "c": "nil",
+   "min": 50000000,
+   "max": 600000000,
+   "why": "Biaya promosi dapat dibebankan bila dibuat daftar nominatif (PMK 02/PMK.03/2010)."
+  },
+  {
+   "template": "tp",
+   "t": "Struktur dan bagan kepemilikan grup",
+   "c": "mf",
+   "why": "Bagian Ikhtisar (Master File)."
+  },
+  {
+   "template": "tp",
+   "t": "Kegiatan usaha grup dan rantai pasok utama",
+   "c": "mf",
+   "why": "Bagian Ikhtisar (Master File)."
+  },
+  {
+   "template": "tp",
+   "t": "Harta tidak berwujud yang dimiliki grup",
+   "c": "mf",
+   "why": "Bagian Ikhtisar (Master File)."
+  },
+  {
+   "template": "tp",
+   "t": "Aktivitas keuangan dan pendanaan dalam grup",
+   "c": "mf",
+   "why": "Bagian Ikhtisar (Master File)."
+  },
+  {
+   "template": "tp",
+   "t": "Laporan keuangan konsolidasi entitas induk dan posisi perpajakan grup",
+   "c": "mf",
+   "why": "Bagian Ikhtisar (Master File)."
+  },
+  {
+   "template": "tp",
+   "t": "Identitas dan kegiatan usaha wajib pajak lokal",
+   "c": "lf",
+   "why": "Bagian Dokumen Lokal (Local File)."
+  },
+  {
+   "template": "tp",
+   "t": "Rincian transaksi afiliasi wajib pajak",
+   "c": "lf",
+   "why": "Bagian Dokumen Lokal (Local File)."
+  },
+  {
+   "template": "tp",
+   "t": "Analisis kesebandingan dan penerapan prinsip kewajaran",
+   "c": "lf",
+   "why": "Bagian Dokumen Lokal (Local File)."
+  },
+  {
+   "template": "tp",
+   "t": "Informasi keuangan wajib pajak",
+   "c": "lf",
+   "why": "Bagian Dokumen Lokal (Local File)."
+  },
+  {
+   "template": "tp",
+   "t": "Alokasi peredaran bruto, laba sebelum pajak, dan pajak per yurisdiksi",
+   "c": "cb",
+   "why": "Isi Laporan per Negara (CbCR)."
+  },
+  {
+   "template": "tp",
+   "t": "Jumlah karyawan, modal, dan aset berwujud per yurisdiksi",
+   "c": "cb",
+   "why": "Isi Laporan per Negara (CbCR)."
+  },
+  {
+   "template": "tp",
+   "t": "Daftar anggota grup dan kegiatan usaha utama per yurisdiksi",
+   "c": "cb",
+   "why": "Isi Laporan per Negara (CbCR)."
+  }
+ ],
+ "arcs": [
+  {
+   "id": "arc-berkah",
+   "title": "Selisih Omzet PT Berkah Niaga",
+   "grade": "A",
+   "stars": 2,
+   "client": {
+    "name": "PT Berkah Niaga",
+    "kind": "Badan",
+    "sector": "Grosir"
+   },
+   "topic": "kup_pp",
+   "evidence": [
+    {
+     "id": "ekualisasi",
+     "n": "Ekualisasi omzet PPh vs DPP PPN",
+     "d": "Rekonsiliasi per bulan + daftar uang muka Desember 2025 Rp2 M yang barangnya diserahkan Januari 2026."
+    },
+    {
+     "id": "nominatif",
+     "n": "Daftar nominatif biaya promosi",
+     "d": "Daftar nominatif biaya promosi yang dilampirkan pada SPT Tahunan."
+    },
+    {
+     "id": "kontrak",
+     "n": "Kontrak sewa kendaraan",
+     "d": "Kontrak sewa 5 mobil operasional dengan PT Rental Jaya."
+    },
+    {
+     "id": "rekening",
+     "n": "Rekening koran 2025",
+     "d": "Mutasi rekening operasional perusahaan."
+    },
+    {
+     "id": "notulen",
+     "n": "Notulen RUPS",
+     "d": "Pengesahan laporan keuangan dan pembagian dividen."
+    }
+   ],
+   "stages": [
+    {
+     "id": "sp2dk",
+     "name": "SP2DK — Permintaan Penjelasan",
+     "officer": "ar",
+     "bg": "kpp",
+     "intro": [
+      "Selamat pagi. KPP menerbitkan SP2DK karena ada data yang tidak sesuai di sistem kami.",
+      "Mohon penjelasan atas dua temuan berikut."
+     ],
+     "findings": [
+      {
+       "id": "f1",
+       "text": "Omzet SPT Tahunan PPh 2025 lebih kecil Rp2 miliar dibanding total DPP SPT Masa PPN.",
+       "amount": 440000000,
+       "valid": false,
+       "evidence": "ekualisasi",
+       "win": "Baik, selisihnya uang muka Desember yang PPN-nya terutang saat pembayaran diterima, sementara pendapatannya diakui 2026. Penjelasan diterima.",
+       "lesson": "PPN terutang saat pembayaran diterima sebelum penyerahan (UU PPN Pasal 11), sedangkan pendapatan PPh diakui secara akrual. Ekualisasi menjelaskan beda waktu ini."
+      },
+      {
+       "id": "f2",
+       "text": "Sewa kendaraan Rp150 juta tidak dipotong PPh Pasal 23.",
+       "amount": 3000000,
+       "valid": true,
+       "win": "Terima kasih atas keterbukaannya. Silakan setor kekurangan beserta sanksinya dan lakukan pembetulan SPT Masa.",
+       "lesson": "Sewa harta selain tanah/bangunan adalah objek PPh 23 sebesar 2%. Bila memang terlewat, mengakui dan membetulkan lebih murah daripada berlanjut ke pemeriksaan."
+      }
+     ],
+     "note": "SP2DK adalah sarana pengawasan kepatuhan (PMK 111/2025). Data yang tidak bisa dijelaskan dapat berlanjut ke pemeriksaan."
+    },
+    {
+     "id": "periksa",
+     "name": "Pemeriksaan — Pembahasan SPHP",
+     "officer": "pemeriksa",
+     "bg": "kpp",
+     "intro": [
+      "Kami telah menyampaikan SPHP. Sesuai PMK 15/2025, tanggapan tertulis paling lama 5 hari kerja.",
+      "Ini temuan yang kami bahas dalam pembahasan akhir."
+     ],
+     "findings": [
+      {
+       "id": "f3",
+       "text": "Biaya promosi Rp300 juta dikoreksi karena daftar nominatif tidak ditemukan.",
+       "amount": 66000000,
+       "valid": false,
+       "evidence": "nominatif",
+       "win": "Daftar nominatif ternyata dilampirkan di SPT. Koreksi kami batalkan.",
+       "lesson": "Biaya promosi dapat dibebankan bila dibuat daftar nominatif dan dilaporkan sebagai lampiran SPT Tahunan (PMK 02/PMK.03/2010)."
+      },
+      {
+       "id": "f4",
+       "text": "Biaya jamuan klien Rp80 juta tanpa daftar nominatif.",
+       "amount": 17600000,
+       "valid": true,
+       "win": "Baik, koreksi disetujui dan dicatat dalam risalah pembahasan akhir.",
+       "lesson": "Biaya entertainment tanpa daftar nominatif memang tidak dapat dibebankan. Menyetujui koreksi yang benar membuat sengketa fokus pada pos yang layak diperjuangkan."
+      }
+     ],
+     "note": "Bila WP tidak menanggapi SPHP dan tidak hadir pembahasan akhir, WP dianggap menyetujui hasil pemeriksaan (PMK 15/2025)."
+    },
+    {
+     "id": "keberatan",
+     "name": "Keberatan — Penelaahan",
+     "officer": "penelaah",
+     "bg": "kpp",
+     "intro": [
+      "Keberatan Anda kami terima tepat waktu, dalam 3 bulan sejak SKP dikirim (UU KUP Pasal 25).",
+      "Kami menelaah ulang pos yang masih disengketakan."
+     ],
+     "findings": [],
+     "note": "Pos yang tidak terselesaikan di tahap ini dapat diajukan banding ke Pengadilan Pajak dalam 3 bulan sejak keputusan keberatan diterima."
+    }
+   ]
+  },
+  {
+   "id": "arc-sentosa",
+   "title": "Koreksi PM & Sewa PT Sentosa Manufaktur",
+   "grade": "S",
+   "stars": 1,
+   "client": {
+    "name": "PT Sentosa Manufaktur",
+    "kind": "Badan PMA",
+    "sector": "Manufaktur"
+   },
+   "topic": "kup_pp",
+   "evidence": [
+    {
+     "id": "bayar",
+     "n": "Bukti transfer + surat jalan",
+     "d": "Pembayaran ke PT Cahaya Logam beserta surat jalan dan berita acara penerimaan barang; status PKP pemasok aktif saat faktur dibuat."
+    },
+    {
+     "id": "bukpot42",
+     "n": "Bukti potong PPh 4(2) penyewa",
+     "d": "Bukti potong PPh final atas sewa ruko Rp500 juta dan lampiran penghasilan final di SPT."
+    },
+    {
+     "id": "der",
+     "n": "Perhitungan DER rata-rata",
+     "d": "Rata-rata utang Rp60 M, ekuitas Rp10 M (DER 6:1)."
+    },
+    {
+     "id": "kontrakbeli",
+     "n": "Kontrak pembelian bahan baku",
+     "d": "Kontrak tahunan dengan PT Cahaya Logam."
+    },
+    {
+     "id": "tpdoc",
+     "n": "Dokumen transfer pricing",
+     "d": "Local File tahun pajak 2025."
+    }
+   ],
+   "stages": [
+    {
+     "id": "sp2dk",
+     "name": "SP2DK — Permintaan Penjelasan",
+     "officer": "ar",
+     "bg": "kpp",
+     "intro": [
+      "KPP menemukan indikasi pajak masukan yang berisiko."
+     ],
+     "findings": [
+      {
+       "id": "g1",
+       "text": "Pajak masukan Rp450 juta dari PT Cahaya Logam diragukan karena pemasok kini berstatus non-efektif.",
+       "amount": 450000000,
+       "valid": false,
+       "evidence": "bayar",
+       "win": "Transaksinya terbukti nyata dan pemasok berstatus aktif saat faktur dibuat. Kami terima penjelasannya.",
+       "lesson": "Kredit PM bergantung pada transaksi yang benar-benar terjadi dan faktur yang sah saat dibuat. Bukti pembayaran dan penerimaan barang adalah kuncinya."
+      }
+     ],
+     "note": "Simpan bukti transaksi (pembayaran, pengiriman, penerimaan) untuk setiap faktur pajak masukan bernilai besar."
+    },
+    {
+     "id": "periksa",
+     "name": "Pemeriksaan — Pembahasan SPHP",
+     "officer": "pemeriksa",
+     "bg": "kpp",
+     "intro": [
+      "Ini temuan pemeriksaan PPh Badan 2025."
+     ],
+     "findings": [
+      {
+       "id": "g2",
+       "text": "Biaya bunga pinjaman pemegang saham dikoreksi sebagian karena DER rata-rata 6:1 melebihi batas 4:1.",
+       "amount": 88000000,
+       "valid": true,
+       "win": "Baik, perhitungan proporsional disetujui.",
+       "lesson": "PMK 169/PMK.010/2015 membatasi DER 4:1. Bunga atas porsi utang di atas batas tidak dapat dibebankan."
+      },
+      {
+       "id": "g3",
+       "text": "Penghasilan sewa ruko Rp500 juta dianggap belum dilaporkan.",
+       "amount": 110000000,
+       "valid": false,
+       "evidence": "bukpot42",
+       "win": "Penghasilan itu sudah dikenai PPh final dan dilaporkan sebagai penghasilan final. Koreksi batal.",
+       "lesson": "Penghasilan sewa bangunan dikenai PPh 4(2) final dan dilaporkan terpisah dari penghasilan tarif umum."
+      }
+     ],
+     "note": "Pemeriksaan lengkap kini paling lama 6 bulan: pengujian 5 bulan dan pembahasan akhir plus pelaporan 30 hari kerja (PMK 15/2025)."
+    },
+    {
+     "id": "keberatan",
+     "name": "Keberatan — Penelaahan",
+     "officer": "penelaah",
+     "bg": "kpp",
+     "intro": [
+      "Kami menelaah pos yang masih disengketakan."
+     ],
+     "findings": [],
+     "note": "Sanksi denda 30% berlaku bila keberatan ditolak dan WP tidak banding (UU KUP Pasal 25 ayat (9))."
+    }
+   ]
+  }
+ ],
+ "trials": [
+  {
+   "id": "tr-banding-promosi",
+   "kind": "banding",
+   "title": "Banding PT Nusantara Agro — Koreksi Biaya Promosi",
+   "grade": "A",
+   "stars": 3,
+   "venue": "Pengadilan Pajak",
+   "client": {
+    "name": "PT Nusantara Agro",
+    "kind": "Badan",
+    "sector": "Agribisnis"
+   },
+   "opp": "terbanding",
+   "topic": "pph_badan",
+   "intro": [
+    "Sidang banding atas keputusan keberatan PT Nusantara Agro dibuka.",
+    "Sengketa: koreksi biaya promosi Rp1,2 miliar. Terbanding, silakan sampaikan dalil Saudara."
+   ],
+   "evidence": [
+    {
+     "id": "nominatif_lamp",
+     "n": "Tanda terima SPT + lampiran daftar nominatif",
+     "d": "Bukti penerimaan SPT Tahunan beserta lampiran daftar nominatif biaya promosi."
+    },
+    {
+     "id": "kontrak_promo",
+     "n": "Kontrak program promosi distributor",
+     "d": "Kontrak pembagian sampel produk ke 40 distributor + laporan distribusi."
+    },
+    {
+     "id": "rekening",
+     "n": "Rekening koran",
+     "d": "Mutasi pembayaran biaya promosi."
+    },
+    {
+     "id": "notulen",
+     "n": "Notulen rapat direksi",
+     "d": "Persetujuan anggaran tahunan."
+    }
+   ],
+   "statements": [
+    {
+     "text": "Biaya promosi Rp1,2 miliar kami koreksi karena Pemohon Banding tidak membuat daftar nominatif.",
+     "press": "Kami sudah memeriksa SPT, dan kami tidak menemukan daftar nominatif.",
+     "contra": "nominatif_lamp",
+     "win": "Daftar nominatif ternyata ada sebagai lampiran SPT. Dalil Terbanding gugur."
+    },
+    {
+     "text": "Pembagian sampel produk gratis tidak berhubungan dengan upaya mendapatkan penghasilan.",
+     "press": "Sampel dibagikan gratis, jadi tidak ada penghasilan yang diperoleh darinya.",
+     "contra": "kontrak_promo",
+     "win": "Sampel dibagikan lewat program resmi untuk mendorong penjualan distributor. Itu biaya 3M (mendapatkan, menagih, memelihara penghasilan)."
+    },
+    {
+     "text": "Dengan demikian koreksi sudah sesuai Pasal 6 ayat (1) huruf a dan Pasal 9 ayat (1) UU PPh.",
+     "press": "Kesimpulan kami bergantung pada dua dalil sebelumnya.",
+     "contra": null
+    }
+   ],
+   "verdictWin": "Majelis mengabulkan permohonan banding seluruhnya. Koreksi biaya promosi dibatalkan.",
+   "verdictLose": "Majelis menolak permohonan banding.",
+   "legal": [
+    "UU PPh Pasal 6 ayat (1) huruf a",
+    "PMK 02/PMK.03/2010",
+    "UU 14/2002 tentang Pengadilan Pajak"
+   ]
+  },
+  {
+   "id": "tr-gugatan-sp",
+   "kind": "gugatan",
+   "title": "Gugatan CV Maju Bersama — Surat Paksa saat Keberatan",
+   "grade": "A",
+   "stars": 4,
+   "venue": "Pengadilan Pajak",
+   "client": {
+    "name": "CV Maju Bersama",
+    "kind": "Badan",
+    "sector": "Perdagangan"
+   },
+   "opp": "tergugat",
+   "topic": "kup_pp",
+   "intro": [
+    "Sidang gugatan atas pelaksanaan Surat Paksa terhadap CV Maju Bersama dibuka.",
+    "Tergugat, silakan sampaikan dalil."
+   ],
+   "evidence": [
+    {
+     "id": "tt_keberatan",
+     "n": "Tanda terima keberatan",
+     "d": "Keberatan atas SKPKB diajukan 2 bulan sebelum Surat Paksa terbit."
+    },
+    {
+     "id": "bukti_bayar",
+     "n": "Bukti bayar jumlah yang disetujui",
+     "d": "Pelunasan jumlah pajak yang disetujui dalam pembahasan akhir, sebelum keberatan diajukan."
+    },
+    {
+     "id": "ba_sp",
+     "n": "Berita acara pemberitahuan Surat Paksa",
+     "d": "Surat Paksa diberitahukan 3 Maret; gugatan didaftarkan 12 Maret."
+    },
+    {
+     "id": "pasal25",
+     "n": "Kutipan UU KUP Pasal 25 ayat (7)",
+     "d": "Jangka waktu pelunasan pajak yang belum dibayar saat pengajuan keberatan tertangguh sampai 1 bulan sejak keputusan keberatan."
+    },
+    {
+     "id": "skt",
+     "n": "Surat Keterangan Terdaftar",
+     "d": "Bukti CV Maju Bersama terdaftar sebagai Wajib Pajak sejak 2015."
+    }
+   ],
+   "statements": [
+    {
+     "text": "SKPKB sudah jatuh tempo, sehingga Surat Paksa terbit sesuai prosedur.",
+     "press": "Jatuh tempo pelunasan SKPKB adalah satu bulan sejak tanggal diterbitkan.",
+     "contra": "tt_keberatan",
+     "win": "Keberatan sudah diajukan sebelum Surat Paksa. Jatuh tempo atas jumlah yang disengketakan tertangguh."
+    },
+    {
+     "text": "Pengajuan keberatan tidak menunda kewajiban membayar maupun pelaksanaan penagihan.",
+     "press": "Itu prinsip umum penagihan pajak.",
+     "contra": "pasal25",
+     "win": "Prinsip itu sudah diubah: Pasal 25 ayat (7) UU KUP menangguhkan jangka waktu pelunasan."
+    },
+    {
+     "text": "Penggugat belum melunasi jumlah yang disetujui dalam pembahasan akhir, sehingga keberatannya tidak memenuhi syarat.",
+     "press": "Pasal 25 ayat (3a) mewajibkan pelunasan jumlah yang disetujui sebelum keberatan.",
+     "contra": "bukti_bayar",
+     "win": "Jumlah yang disetujui sudah dilunasi sebelum keberatan diajukan."
+    },
+    {
+     "text": "Selain itu, gugatan diajukan melewati batas waktu.",
+     "press": "Batasnya 14 hari sejak pelaksanaan penagihan.",
+     "contra": "ba_sp",
+     "win": "Surat Paksa diberitahukan 3 Maret dan gugatan didaftarkan 12 Maret, masih dalam 14 hari."
+    }
+   ],
+   "verdictWin": "Majelis mengabulkan gugatan. Pelaksanaan Surat Paksa dinyatakan tidak sah.",
+   "verdictLose": "Majelis menolak gugatan.",
+   "legal": [
+    "UU KUP Pasal 23 ayat (2) dan (3)",
+    "UU KUP Pasal 25 ayat (3a) dan (7)",
+    "UU 14/2002 Pasal 40"
+   ]
+  },
+  {
+   "id": "tr-pk-novum",
+   "kind": "pk",
+   "title": "Peninjauan Kembali PT Samudra Kargo — Bukti Baru",
+   "grade": "S",
+   "stars": 2,
+   "venue": "Mahkamah Agung",
+   "client": {
+    "name": "PT Samudra Kargo",
+    "kind": "Badan",
+    "sector": "Pelayaran"
+   },
+   "opp": "termohon",
+   "topic": "kup_pp",
+   "intro": [
+    "Permohonan Peninjauan Kembali atas putusan Pengadilan Pajak diperiksa.",
+    "Termohon PK, silakan sampaikan kontra memori."
+   ],
+   "evidence": [
+    {
+     "id": "novum",
+     "n": "Konfirmasi pemilik kapal + bukti transfer sewa",
+     "d": "Dokumen yang membuktikan biaya sewa kapal benar dibayar."
+    },
+    {
+     "id": "ba_temuan",
+     "n": "Berita acara penemuan dokumen",
+     "d": "Dokumen ditemukan di arsip agen pelayaran 6 minggu lalu, setelah putusan; dibuat di bawah sumpah."
+    },
+    {
+     "id": "putusan",
+     "n": "Salinan putusan Pengadilan Pajak",
+     "d": "Putusan menolak banding karena biaya sewa kapal tidak terbukti."
+    }
+   ],
+   "statements": [
+    {
+     "text": "Putusan Pengadilan Pajak sudah tepat karena Pemohon tidak dapat membuktikan biaya sewa kapal.",
+     "press": "Tanpa bukti pembayaran, biaya itu tidak dapat diakui.",
+     "contra": "novum",
+     "win": "Bukti pembayaran sewa kapal kini tersedia dan bersifat menentukan."
+    },
+    {
+     "text": "Dokumen itu bukan bukti baru, karena seharusnya sudah tersedia saat persidangan.",
+     "press": "Pemohon lalai mencarinya.",
+     "contra": "ba_temuan",
+     "win": "Dokumen baru ditemukan setelah putusan, sebagaimana tercatat dalam berita acara di bawah sumpah."
+    },
+    {
+     "text": "Permohonan PK juga diajukan melewati jangka waktu tiga bulan.",
+     "press": "Putusan diucapkan delapan bulan lalu.",
+     "contra": "ba_temuan",
+     "win": "Untuk alasan bukti baru, tiga bulan dihitung sejak bukti ditemukan, bukan sejak putusan."
+    }
+   ],
+   "verdictWin": "Mahkamah Agung mengabulkan permohonan PK.",
+   "verdictLose": "Mahkamah Agung menolak permohonan PK.",
+   "legal": [
+    "UU 14/2002 Pasal 77 ayat (3)",
+    "UU 14/2002 Pasal 91 huruf b",
+    "UU 14/2002 Pasal 92 ayat (2)"
+   ]
+  },
+  {
+   "id": "tr-apa",
+   "kind": "apa",
+   "title": "APA Bilateral PT Farmasi Sehat — Rentang Margin",
+   "grade": "S",
+   "stars": 3,
+   "venue": "Perundingan Pejabat Berwenang",
+   "client": {
+    "name": "PT Farmasi Sehat Indonesia",
+    "kind": "Badan PMA",
+    "sector": "Farmasi"
+   },
+   "opp": "ca_mitra",
+   "topic": "pph_badan_intl",
+   "intro": [
+    "Perundingan APA bilateral antara pejabat berwenang Indonesia dan Negara Mitra dimulai.",
+    "Anda mendampingi wajib pajak untuk menyampaikan posisi."
+   ],
+   "evidence": [
+    {
+     "id": "benchmark",
+     "n": "Studi pembanding",
+     "d": "12 distributor independen; rentang interkuartil margin usaha 3,2%–5,4%."
+    },
+    {
+     "id": "far",
+     "n": "Analisis fungsi, aset, risiko",
+     "d": "PT Farmasi menjalankan pemasaran dan menanggung risiko persediaan seperti para pembanding."
+    },
+    {
+     "id": "facts",
+     "n": "Konfirmasi fakta tahun roll-back",
+     "d": "Fakta dan kondisi transaksi tahun sebelumnya tidak berbeda material dengan periode APA."
+    },
+    {
+     "id": "lf",
+     "n": "Local File 2025",
+     "d": "Dokumen lokal tahun berjalan."
+    }
+   ],
+   "statements": [
+    {
+     "text": "Margin usaha wajar distributor ini seharusnya hanya 1% sampai 2%.",
+     "press": "Kami memakai perkiraan internal.",
+     "contra": "benchmark",
+     "win": "Data pembanding independen menunjukkan rentang 3,2%–5,4%."
+    },
+    {
+     "text": "Pembanding Anda tidak sebanding karena mereka menjalankan fungsi pemasaran penuh.",
+     "press": "Distributor rutin biasanya tidak memasarkan.",
+     "contra": "far",
+     "win": "Analisis fungsi menunjukkan profil fungsi dan risiko yang sebanding."
+    },
+    {
+     "text": "Roll-back ke tahun-tahun sebelumnya tidak dapat diberikan.",
+     "press": "Kami ingin APA hanya berlaku ke depan.",
+     "contra": "facts",
+     "win": "Roll-back dimungkinkan bila fakta dan kondisinya tidak berbeda material (PMK 172/2023)."
+    }
+   ],
+   "verdictWin": "Pejabat berwenang menyepakati rentang 3,2%–5,4% untuk periode APA dan roll-back.",
+   "verdictLose": "Perundingan buntu; APA tidak tercapai.",
+   "legal": [
+    "UU PPh Pasal 18 ayat (3a)",
+    "PMK 172/2023",
+    "OECD TP Guidelines Bab IV"
+   ]
+  },
+  {
+   "id": "tr-map",
+   "kind": "map",
+   "title": "MAP PT Elektronika Asia — Penyesuaian Korespondensi",
+   "grade": "S",
+   "stars": 4,
+   "venue": "Prosedur Persetujuan Bersama",
+   "client": {
+    "name": "PT Elektronika Asia",
+    "kind": "Badan PMA",
+    "sector": "Elektronik"
+   },
+   "opp": "ca_mitra",
+   "topic": "pajak_intl",
+   "intro": [
+    "MAP diajukan karena koreksi transfer pricing di Indonesia menimbulkan pemajakan berganda.",
+    "Pejabat berwenang Negara Mitra menyampaikan posisinya."
+   ],
+   "evidence": [
+    {
+     "id": "kronologi",
+     "n": "Kronologi kasus",
+     "d": "Pemberitahuan pertama koreksi diterima 22 bulan lalu; P3B memberi waktu 3 tahun."
+    },
+    {
+     "id": "tpanalysis",
+     "n": "Analisis kesebandingan koreksi",
+     "d": "Koreksi didukung analisis kesebandingan berdasarkan prinsip kewajaran."
+    },
+    {
+     "id": "art92",
+     "n": "Pasal 9 ayat (2) P3B Indonesia–Negara Mitra",
+     "d": "Negara mitra melakukan penyesuaian korespondensi bila koreksi sesuai prinsip kewajaran."
+    },
+    {
+     "id": "invoice",
+     "n": "Invoice antarperusahaan",
+     "d": "Tagihan royalti grup."
+    }
+   ],
+   "statements": [
+    {
+     "text": "Permohonan MAP diajukan setelah batas waktu P3B.",
+     "press": "Koreksinya sudah lama terjadi.",
+     "contra": "kronologi",
+     "win": "Pemberitahuan pertama baru 22 bulan lalu; batasnya 3 tahun."
+    },
+    {
+     "text": "Koreksi Indonesia tidak sesuai prinsip kewajaran.",
+     "press": "Kami belum melihat dasar analisisnya.",
+     "contra": "tpanalysis",
+     "win": "Analisis kesebandingan mendukung koreksi sesuai prinsip kewajaran."
+    },
+    {
+     "text": "P3B tidak mewajibkan kami melakukan penyesuaian apa pun.",
+     "press": "Kami tidak setuju menurunkan penghasilan entitas kami.",
+     "contra": "art92",
+     "win": "Pasal 9 ayat (2) P3B mengatur penyesuaian korespondensi."
+    }
+   ],
+   "verdictWin": "Persetujuan bersama tercapai; Negara Mitra melakukan penyesuaian korespondensi.",
+   "verdictLose": "MAP tidak menghasilkan kesepakatan.",
+   "legal": [
+    "P3B Pasal 9 dan 25",
+    "PMK 172/2023",
+    "OECD Model Tax Convention Pasal 9 ayat (2)"
+   ]
+  },
+  {
+   "id": "tr-arbitrase",
+   "kind": "arbitrase",
+   "title": "Arbitrase Internasional Grup Atlas Mobility",
+   "grade": "SS",
+   "stars": 5,
+   "venue": "Panel Arbitrase (MLI Bagian VI)",
+   "client": {
+    "name": "Atlas Mobility Group",
+    "kind": "Grup PMN",
+    "sector": "Otomotif"
+   },
+   "opp": "arb_b",
+   "topic": "adv_global",
+   "intro": [
+    "Panel arbitrase memeriksa sengketa alokasi laba paten antara Negara A dan Negara B.",
+    "Anda menjadi penasihat pajak internasional grup. Catatan: Indonesia tidak memilih ketentuan arbitrase MLI; sengketa ini antara dua negara lain."
+   ],
+   "evidence": [
+    {
+     "id": "map_timeline",
+     "n": "Kronologi MAP",
+     "d": "Kasus diajukan ke pejabat berwenang 27 bulan lalu tanpa kesepakatan."
+    },
+    {
+     "id": "dempe",
+     "n": "Analisis DEMPE",
+     "d": "Pengembangan, peningkatan, pemeliharaan, perlindungan, dan eksploitasi paten dikendalikan tim di Negara A."
+    },
+    {
+     "id": "risk_control",
+     "n": "Struktur organisasi & notulen",
+     "d": "Keputusan risiko riset diambil manajemen di Negara A; entitas B tidak punya personel pengambil keputusan."
+    },
+    {
+     "id": "patent",
+     "n": "Sertifikat paten",
+     "d": "Paten terdaftar atas nama entitas Negara B."
+    }
+   ],
+   "statements": [
+    {
+     "text": "Kasus ini belum dapat diarbitrasekan karena MAP belum berjalan cukup lama.",
+     "press": "Kami masih berunding.",
+     "contra": "map_timeline",
+     "win": "MAP telah berjalan 27 bulan, melewati batas 2 tahun (MLI Pasal 19)."
+    },
+    {
+     "text": "Seluruh laba royalti milik Negara B karena paten terdaftar atas nama entitas di Negara B.",
+     "press": "Kepemilikan hukum menentukan segalanya.",
+     "contra": "dempe",
+     "win": "Kepemilikan hukum saja tidak cukup; laba mengikuti fungsi DEMPE."
+    },
+    {
+     "text": "Entitas di Negara B menanggung risiko pengembangan paten.",
+     "press": "Entitas B mendanai riset.",
+     "contra": "risk_control",
+     "win": "Mendanai tanpa mengendalikan risiko hanya berhak atas imbal hasil pendanaan."
+    }
+   ],
+   "verdictWin": "Panel memilih usulan penyelesaian Negara A (final offer).",
+   "verdictLose": "Panel memilih usulan Negara B.",
+   "legal": [
+    "MLI Pasal 18–26 (Bagian VI)",
+    "OECD TP Guidelines Bab I & VI (DEMPE)",
+    "OECD Model Pasal 25 ayat (5)"
+   ]
+  }
+ ]
+}

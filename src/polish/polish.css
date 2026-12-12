@@ -1,0 +1,66 @@
+/* ============================================================================
+   Game Shell Polish — Trigger HUD, Ponsel Karier, Start Screen & Keyboard Hints
+   ========================================================================== */
+
+.ll-hud-upgrade-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 32px;
+  padding: 0 9px;
+  border-radius: 8px;
+  border: 1px solid rgba(232, 194, 114, 0.36);
+  background: rgba(18, 28, 50, 0.9);
+  color: #ffe3a3;
+  font-size: 11.5px;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 140ms ease, background 140ms ease, transform 120ms ease;
+}
+
+.ll-hud-upgrade-btn:hover {
+  border-color: rgba(232, 194, 114, 0.78);
+  background: rgba(232, 194, 114, 0.16);
+}
+
+.ll-hud-upgrade-btn:active {
+  transform: translateY(1px);
+}
+
+.ll-hud-upgrade-btn.is-voice {
+  border-color: rgba(111, 182, 255, 0.45);
+  color: #cce7ff;
+}
+
+.ll-hud-upgrade-btn.is-muted {
+  opacity: 0.65;
+  color: #bcc7df;
+  border-color: rgba(196, 210, 245, 0.22);
+}
+
+.ll-rail-btn.is-upgrade {
+  border-color: rgba(232, 194, 114, 0.45);
+}
+
+.ll-kbd-badge {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: rgba(232, 194, 114, 0.16);
+  border: 1px solid rgba(232, 194, 114, 0.32);
+  color: #ffe3a3;
+  font-size: 10px;
+  font-weight: 800;
+  vertical-align: middle;
+}
+
+@media (max-width: 760px) {
+  .ll-hud-upgrade-btn span.ll-up-lbl {
+    display: none;
+  }
+  .ll-kbd-badge {
+    display: none;
+  }
+}

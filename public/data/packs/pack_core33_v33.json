@@ -1,0 +1,6515 @@
+{
+ "manifest": {
+  "packId": "core33",
+  "version": "3.3.0",
+  "title": "TaxPro Story — Konten Inti v3.3 (profesi & kuasa, sewa & BGS, konstruksi, program baru)",
+  "author": "TaxPro Story",
+  "createdAt": "2026-11-23",
+  "minEngineVersion": "3.3.0",
+  "language": "id",
+  "sources": [
+   "PMK 44/2026",
+   "PMK 55/2026",
+   "PP 34/2017",
+   "PP 9/2022",
+   "Kode Etik IKPI (Kongres 2019)",
+   "UU 14/2002 tentang Pengadilan Pajak",
+   "UU KUP",
+   "UU 12/2011 s.t.d.t.d. UU 13/2022",
+   "KUH Perdata",
+   "UU 40/2007",
+   "UU 1/2023 (KUHP)",
+   "IRC (Internal Revenue Code)",
+   "CFA Institute Code and Standards",
+   "literatur ekonomi publik & metodologi riset"
+  ],
+  "notes": "PMK 44/2026 mencabut PMK 229/PMK.03/2014; PMK 55/2026 mencabut PMK 111/PMK.03/2014 jo. PMK 175/PMK.01/2022. Kode Etik disusun tiap Asosiasi (PMK 55/2026 Pasal 1 angka 12); konten memakai Kode Etik IKPI sebagai acuan. Materi J.D., Ph.D., dan CFA disusun dari standar umum dan perlu dicek terhadap kurikulum resmi."
+ },
+ "regulations": [
+  {
+   "id": "PMK-44-2026",
+   "title": "PMK 44/2026 Persyaratan Kuasa di Bidang Perpajakan dan Pelaksanaan Hak serta Kewajiban Kuasa",
+   "status": "berlaku",
+   "effectiveFrom": "2026-06-22"
+  },
+  {
+   "id": "PMK-229-2014",
+   "title": "PMK 229/PMK.03/2014 Persyaratan serta Pelaksanaan Hak dan Kewajiban Seorang Kuasa",
+   "status": "dicabut",
+   "replacedBy": "PMK-44-2026"
+  },
+  {
+   "id": "PMK-55-2026",
+   "title": "PMK 55/2026 Konsultan Pajak dan Pihak Lain yang Bertindak sebagai Kuasa Wajib Pajak",
+   "status": "berlaku",
+   "effectiveFrom": "2026-07-22"
+  },
+  {
+   "id": "PMK-111-2014",
+   "title": "PMK 111/PMK.03/2014 Konsultan Pajak",
+   "status": "dicabut",
+   "replacedBy": "PMK-55-2026"
+  },
+  {
+   "id": "PMK-175-2022",
+   "title": "PMK 175/PMK.01/2022 Perubahan atas PMK 111/PMK.03/2014 tentang Konsultan Pajak",
+   "status": "dicabut",
+   "replacedBy": "PMK-55-2026"
+  },
+  {
+   "id": "PP-34-2017",
+   "title": "PP 34/2017 PPh atas Penghasilan dari Persewaan Tanah dan/atau Bangunan",
+   "status": "berlaku",
+   "effectiveFrom": "2018-01-02"
+  },
+  {
+   "id": "PP-29-1996",
+   "title": "PP 29/1996 jo. PP 5/2002 Pembayaran PPh atas Penghasilan dari Persewaan Tanah dan/atau Bangunan",
+   "status": "dicabut",
+   "replacedBy": "PP-34-2017"
+  },
+  {
+   "id": "PP-9-2022",
+   "title": "PP 9/2022 Perubahan Kedua atas PP 51/2008 tentang PPh atas Penghasilan dari Usaha Jasa Konstruksi",
+   "status": "berlaku",
+   "effectiveFrom": "2022-02-21"
+  },
+  {
+   "id": "KODE-ETIK-IKPI",
+   "title": "Kode Etik Ikatan Konsultan Pajak Indonesia (Kongres 2019, disempurnakan 2023)",
+   "status": "berlaku"
+  }
+ ],
+ "codex": [
+  {
+   "id": "cx-kuasa-2026",
+   "topic": "kup_pp",
+   "title": "Kuasa Wajib Pajak (PMK 44/2026)",
+   "body": "Kuasa ditunjuk dengan Surat Kuasa Khusus (elektronik atau kertas) dan dapat berupa Konsultan Pajak berizin, Pihak Lain pemegang Surat Keterangan Terdaftar, atau Keluarga (sedarah/semenda sampai derajat kedua). Selain Keluarga, kuasa wajib berkompetensi. Satu SKK hanya untuk satu kuasa dan urusan tertentu, dan kuasa tidak dapat melimpahkannya; staf hanya boleh menyerahkan atau menerima dokumen dengan surat penunjukan. Pensiunan Kemenkeu harus menunggu 5 tahun. Kuasa wajib menjaga kerahasiaan, bertindak sesuai klasifikasi izin/SKT, dan tidak menghalangi pemeriksaan. Transisi: pemegang brevet atau ijazah perpajakan D-III terakreditasi A masih boleh menjadi kuasa sampai 31 Desember 2026. PMK ini mencabut PMK 229/PMK.03/2014.",
+   "refs": [
+    "PMK-44-2026"
+   ]
+  },
+  {
+   "id": "cx-kp-2026",
+   "topic": "etika",
+   "title": "Konsultan Pajak menurut PMK 55/2026",
+   "body": "Izin A (orang pribadi non-P3B), B (orang pribadi dan badan, kecuali PMA, BUT, dan pihak P3B), dan C (semua). Syarat: WNI, SKK dari uji kompetensi Kemenkeu (berlaku 3 tahun), lulus ujian profesi oleh Asosiasi, minimal S1, pengalaman (B: 1 tahun, C: 2 tahun dalam 3 tahun terakhir), dan bukan pegawai pemerintah/BUMN. Peningkatan izin: praktik 1 tahun (naik satu tingkat) atau 2 tahun (naik dua tingkat). Kewajiban: anggota Asosiasi dalam 30 hari kerja, PPL (A 20/16, B 30/24, C 45/36 SKP), laporan tahunan paling lambat 30 April. KKP berbentuk perseorangan, persekutuan perdata, firma (minimal 2 KP dan ≥2/3 rekan KP), atau PT; nama firma ditambah \"dan Rekan\" bila rekannya lebih banyak dari nama yang tercantum. Sanksi: peringatan, pembekuan, pencabutan. Mencabut PMK 111/2014 jo. 175/2022.",
+   "refs": [
+    "PMK-55-2026"
+   ]
+  },
+  {
+   "id": "cx-kode-etik",
+   "topic": "etika",
+   "title": "Kode Etik Konsultan Pajak",
+   "body": "Kode Etik ditetapkan Asosiasi (PMK 55/2026 Pasal 1 angka 12); ringkasan ini mengacu pada Kode Etik IKPI. Kepada klien: tolak perkara di luar keahlian, bertentangan dengan hati nurani, atau tanpa dasar hukum; jaga kerahasiaan (buka hanya atas izin klien, perintah UU, atau pengadilan); mundur bila ada benturan kepentingan; jangan menjamin hasil, menyesatkan, menerima rekayasa, atau menghalangi klien pindah. Kepada rekan: serahkan dokumen klien yang pindah, terima klien pindahan setelah kuasa lama dicabut, jangan merebut klien atau membujuk karyawan rekan, sampaikan keberatan ke asosiasi (bukan media). Larangan lain: rangkap jabatan ASN/BUMN (kecuali riset/pendidikan), meminjamkan izin, menugaskan staf yang tidak menguasai pajak, iklan semata mencari klien. Sanksi: teguran biasa, teguran keras, pemberhentian sementara, pemberhentian tetap.",
+   "refs": [
+    "KODE-ETIK-IKPI",
+    "PMK-55-2026"
+   ]
+  },
+  {
+   "id": "cx-sewa-bgs",
+   "topic": "pph_potput",
+   "title": "PPh sewa tanah/bangunan dan Bangun Guna Serah (PP 34/2017)",
+   "body": "PPh final 10% dari jumlah bruto sewa, termasuk biaya perawatan, keamanan, service charge, dan fasilitas lain, baik perjanjiannya terpisah maupun disatukan. Termasuk sewa sebagian bangunan (paviliun, kamar, teras). Tidak termasuk jasa penginapan (hotel, kos, asrama). Penghasilan pemilik tanah dari Bangun Guna Serah (pembayaran berkala, bangunan yang diserahkan, bagi hasil, denda) juga dikenai PPh final; nilai bangunan diambil yang tertinggi antara nilai pasar dan NJOP. Penyewa yang merupakan pemotong (badan pemerintah, badan dalam negeri, penyelenggara kegiatan, BUT, KSO, perwakilan luar negeri, orang pribadi yang ditunjuk) memotong PPh; selain itu pemilik menyetor sendiri.",
+   "refs": [
+    "PP-34-2017"
+   ]
+  },
+  {
+   "id": "cx-konstruksi-2022",
+   "topic": "pph_potput",
+   "title": "PPh final jasa konstruksi (PP 9/2022)",
+   "body": "Pekerjaan konstruksi: 1,75% (kualifikasi kecil atau perseorangan bersertifikat), 2,65% (penyedia bersertifikat lainnya: menengah, besar, spesialis), 4% (tanpa sertifikat). Konstruksi terintegrasi: 2,65% (ber-SBU) atau 4%. Konsultansi konstruksi: 3,5% (bersertifikat) atau 6%. Selisih kurs dari usaha konstruksi termasuk nilai kontrak. Bagi BUT, tarif ini belum termasuk PPh atas sisa laba BUT. Kontrak lama: pembayaran sejak 21 Februari 2022 memakai tarif baru. Ketentuan final dievaluasi setelah 3 tahun pajak.",
+   "refs": [
+    "PP-9-2022"
+   ]
+  }
+ ],
+ "templates": [
+  {
+   "id": "t42-sewa-sc",
+   "topic": "pph_potput",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "cl": "b",
+   "vars": {
+    "S": [
+     20000000,
+     900000000,
+     1000000
+    ],
+    "C": [
+     2000000,
+     120000000,
+     100000
+    ]
+   },
+   "sc": "{CLIENT} menyewa ruang kantor di gedung milik {V}. Sewa setahun {S|rp}; service charge (keamanan, kebersihan, perawatan) {C|rp} ditagih pengelola gedung dengan perjanjian terpisah.",
+   "q": "Berapa PPh final sewa yang wajib dipotong {CLIENT}?",
+   "ans": {
+    "e": "round(0.1*(S+C))"
+   },
+   "wr": [
+    {
+     "e": "round(0.1*S)",
+     "fb": "Service charge termasuk jumlah bruto sewa (PP 34/2017 Pasal 4 ayat (2))."
+    },
+    {
+     "e": "round(0.1*S+0.02*C)",
+     "fb": "Service charge yang dibayar penyewa tetap bagian bruto sewa milik pemilik gedung, bukan jasa PPh 23."
+    },
+    {
+     "e": "round(0.1*(S+C)*1.12)",
+     "fb": "Dasar PPh tidak termasuk PPN."
+    }
+   ],
+   "ex": "Jumlah bruto sewa mencakup biaya perawatan, keamanan, dan service charge, baik perjanjiannya terpisah maupun disatukan. PPh = 10% × ({S|rp} + {C|rp}) = {round(0.1*(S+C))|rp}. Pengelola yang hanya membantu menagih tidak mengubah sifat pembayaran.",
+   "basis": [
+    "PP 34/2017 Pasal 4 ayat (1)-(2) dan penjelasannya"
+   ],
+   "regs": [
+    "PP-34-2017"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "t42-bgs-bangunan",
+   "topic": "pph_potput",
+   "g": "A",
+   "tags": [
+    "ukpA",
+    "ukpB",
+    "brevetAB"
+   ],
+   "cl": "b",
+   "vars": {
+    "M": [
+     2000000000,
+     60000000000,
+     100000000
+    ],
+    "N": [
+     2000000000,
+     60000000000,
+     100000000
+    ]
+   },
+   "when": "M!=N",
+   "sc": "Perjanjian Bangun Guna Serah antara {CLIENT} (pemegang hak atas tanah) dan investor {V} berakhir. Gedung diserahkan kepada {CLIENT}. Nilai pasar gedung {M|rp}; NJOP bangunan {N|rp}.",
+   "q": "Berapa PPh final atas penghasilan berupa bangunan yang diterima {CLIENT}?",
+   "ans": {
+    "e": "round(0.1*max(M,N))"
+   },
+   "wr": [
+    {
+     "e": "round(0.1*min(M,N))",
+     "fb": "Gunakan nilai tertinggi antara nilai pasar dan NJOP, bukan yang terendah."
+    },
+    {
+     "e": "round(0.025*max(M,N))",
+     "fb": "2,5% adalah tarif pengalihan hak atas tanah/bangunan, bukan penghasilan BGS."
+    },
+    {
+     "e": "0",
+     "fb": "Bangunan BGS yang diserahkan adalah penghasilan bagi pemegang hak atas tanah."
+    }
+   ],
+   "ex": "Bangunan yang diserahkan investor BGS termasuk penghasilan sewa tanah/bangunan. Nilainya yang tertinggi antara nilai pasar dan NJOP: 10% × {max(M,N)|rp} = {round(0.1*max(M,N))|rp}.",
+   "basis": [
+    "PP 34/2017 Pasal 2 ayat (2) dan Pasal 4 ayat (3)-(4)"
+   ],
+   "regs": [
+    "PP-34-2017"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "t42-bgs-tahun",
+   "topic": "pph_potput",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "ukpB",
+    "brevetAB"
+   ],
+   "cl": "b",
+   "vars": {
+    "P": [
+     20000000,
+     500000000,
+     5000000
+    ],
+    "D": [
+     5000000,
+     200000000,
+     5000000
+    ]
+   },
+   "sc": "Investor Bangun Guna Serah {V} membayar {CLIENT} {P|rp} setiap bulan selama tahun ini dan dikenai denda keterlambatan pembangunan {D|rp}.",
+   "q": "Berapa total PPh final yang dipotong investor atas penghasilan {CLIENT} tahun ini?",
+   "ans": {
+    "e": "round(0.1*(12*P+D))"
+   },
+   "wr": [
+    {
+     "e": "round(0.1*12*P)",
+     "fb": "Denda perjanjian BGS juga penghasilan sewa tanah/bangunan."
+    },
+    {
+     "e": "round(0.1*12*P+0.15*D)",
+     "fb": "Denda BGS bukan bunga PPh 23."
+    },
+    {
+     "e": "round(0.1*P+0.1*D)",
+     "fb": "Pembayaran berkala dihitung 12 bulan."
+    }
+   ],
+   "ex": "Pembayaran berkala, bangunan yang diserahkan, bagi hasil, dan denda BGS termasuk penghasilan sewa: 10% × (12 × {P|rp} + {D|rp}) = {round(0.1*(12*P+D))|rp}.",
+   "basis": [
+    "PP 34/2017 Pasal 2 ayat (2) dan penjelasannya"
+   ],
+   "regs": [
+    "PP-34-2017"
+   ]
+  },
+  {
+   "id": "t42-sewa-kelas",
+   "topic": "pph_potput",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "cl": "b",
+   "vars": {
+    "K": {
+     "pick": [
+      {
+       "n": "kamar kos bulanan untuk karyawan magang",
+       "c": "Bukan objek PP 34/2017 (jasa penginapan)"
+      },
+      {
+       "n": "ruko untuk gerai pakaian",
+       "c": "PPh 4(2) final 10% (sewa bangunan)"
+      },
+      {
+       "n": "paviliun rumah untuk kantor notaris",
+       "c": "PPh 4(2) final 10% (sewa bangunan)"
+      },
+      {
+       "n": "lahan terbuka untuk pool truk",
+       "c": "PPh 4(2) final 10% (sewa tanah)"
+      },
+      {
+       "n": "forklift untuk gudang",
+       "c": "PPh 23 2% (sewa harta selain tanah/bangunan)"
+      },
+      {
+       "n": "fee pengelolaan gedung yang dibayar pemilik gedung",
+       "c": "PPh 23 2% (jasa manajemen)"
+      },
+      {
+       "n": "asrama pekerja proyek per kamar",
+       "c": "Bukan objek PP 34/2017 (jasa penginapan)"
+      },
+      {
+       "n": "sewa lahan untuk menara telekomunikasi",
+       "c": "PPh 4(2) final 10% (sewa tanah)"
+      },
+      {
+       "n": "kamar hotel untuk tamu perusahaan",
+       "c": "Bukan objek PP 34/2017 (jasa penginapan)"
+      }
+     ]
+    }
+   },
+   "sc": "{CLIENT} membayar {K.n} kepada {V}.",
+   "q": "Perlakuan PPh atas pembayaran tersebut adalah…",
+   "ans": {
+    "t": "{K.c}"
+   },
+   "pool": "K.c",
+   "ex": "PP 34/2017: sewa tanah dan/atau bangunan (termasuk sebagian bangunan seperti paviliun) dikenai PPh final 10%. Jasa penginapan (kamar, asrama, rumah kos, hotel) dikecualikan. Sewa harta lain dan jasa manajemen pengelolaan gedung dikenai PPh 23 2%.",
+   "basis": [
+    "PP 34/2017 Pasal 2 dan penjelasannya",
+    "UU PPh Pasal 23"
+   ],
+   "regs": [
+    "PP-34-2017"
+   ]
+  },
+  {
+   "id": "t42-sewa-net",
+   "topic": "pph_potput",
+   "g": "A",
+   "tags": [
+    "ukpA",
+    "ukpB",
+    "brevetAB"
+   ],
+   "cl": "b",
+   "vars": {
+    "N": [
+     9000000,
+     900000000,
+     900000
+    ]
+   },
+   "sc": "Kontrak sewa gudang antara {CLIENT} (penyewa) dan pemilik gudang {P} menyatakan pemilik menerima bersih {N|rp}; PPh ditanggung penyewa.",
+   "q": "Berapa PPh final yang harus dipotong dan disetor {CLIENT}?",
+   "ans": {
+    "e": "round(N/0.9*0.1)"
+   },
+   "wr": [
+    {
+     "e": "round(0.1*N)",
+     "fb": "Bila PPh ditanggung penyewa, jumlah bruto = penerimaan bersih ÷ 90%."
+    },
+    {
+     "e": "round(N/0.9)",
+     "fb": "Itu jumlah bruto sewa, bukan PPh-nya."
+    },
+    {
+     "e": "round(0.11*N)",
+     "fb": "Gross-up dilakukan dengan membagi 90%, bukan mengalikan 1,1."
+    }
+   ],
+   "ex": "Bruto = {N|rp} ÷ 90% = {round(N/0.9)|rp}; PPh final = 10% × bruto = {round(N/0.9*0.1)|rp}.",
+   "basis": [
+    "PP 34/2017 Pasal 4 ayat (1)-(2)"
+   ],
+   "regs": [
+    "PP-34-2017"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "t42-sewa-siapa",
+   "topic": "pph_potput",
+   "g": "C",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "cl": "op",
+   "vars": {
+    "K": {
+     "pick": [
+      {
+       "n": "PT {V2} untuk kantor cabang",
+       "c": "Dipotong oleh penyewa"
+      },
+      {
+       "n": "Dinas Pendidikan kota untuk gudang arsip",
+       "c": "Dipotong oleh penyewa"
+      },
+      {
+       "n": "karyawan swasta {P2} untuk tempat tinggal keluarga",
+       "c": "Disetor sendiri oleh pemilik"
+      },
+      {
+       "n": "panitia pameran (penyelenggara kegiatan)",
+       "c": "Dipotong oleh penyewa"
+      },
+      {
+       "n": "pedagang perorangan {P2} yang tidak ditunjuk sebagai pemotong",
+       "c": "Disetor sendiri oleh pemilik"
+      },
+      {
+       "n": "BUT perusahaan Jepang",
+       "c": "Dipotong oleh penyewa"
+      }
+     ]
+    }
+   },
+   "sc": "{CLIENT} menyewakan sebuah ruko kepada {K.n}.",
+   "q": "Siapa yang menyetorkan PPh final sewanya?",
+   "ans": {
+    "t": "{K.c}"
+   },
+   "pool": "K.c",
+   "wr": [
+    {
+     "t": "Tidak terutang PPh"
+    },
+    {
+     "t": "Dipungut bank saat transfer"
+    }
+   ],
+   "nopt": 4,
+   "ex": "Pemotong PPh sewa tanah/bangunan: badan pemerintah, subjek pajak badan dalam negeri, penyelenggara kegiatan, BUT, KSO, perwakilan perusahaan luar negeri, dan orang pribadi yang ditunjuk DJP. Bila penyewa bukan pemotong, pemilik menyetor sendiri 10% dari bruto.",
+   "basis": [
+    "PP 34/2017 Pasal 3 ayat (1)-(4)"
+   ],
+   "regs": [
+    "PP-34-2017"
+   ]
+  },
+  {
+   "id": "t42-kons-integ",
+   "topic": "pph_potput",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "cl": "b",
+   "vars": {
+    "X": [
+     100000000,
+     20000000000,
+     10000000
+    ],
+    "K": {
+     "pick": [
+      {
+       "n": "pekerjaan konstruksi terintegrasi (rancang-bangun) oleh PT bersertifikat badan usaha",
+       "r": 0.0265
+      },
+      {
+       "n": "pekerjaan konstruksi terintegrasi oleh PT tanpa sertifikat badan usaha",
+       "r": 0.04
+      },
+      {
+       "n": "jasa konsultansi pengawasan konstruksi oleh konsultan bersertifikat",
+       "r": 0.035
+      },
+      {
+       "n": "jasa konsultansi perencanaan konstruksi oleh konsultan tanpa sertifikat",
+       "r": 0.06
+      },
+      {
+       "n": "pekerjaan konstruksi oleh kontraktor kualifikasi besar bersertifikat",
+       "r": 0.0265
+      },
+      {
+       "n": "pekerjaan konstruksi oleh tukang perseorangan bersertifikat kompetensi kerja",
+       "r": 0.0175
+      }
+     ]
+    }
+   },
+   "sc": "{CLIENT} membayar {K.n} kepada {V} sebesar {X|rp} (tidak termasuk PPN).",
+   "q": "Berapa PPh final yang dipotong {CLIENT}?",
+   "ans": {
+    "e": "round(K.r*X)"
+   },
+   "wr": [
+    {
+     "e": "round(0.02*X)",
+     "fb": "Jasa konstruksi dikenai PPh 4(2) final, bukan PPh 23 2%."
+    },
+    {
+     "e": "round(0.03*X)",
+     "fb": "3% adalah tarif lama PP 40/2009."
+    },
+    {
+     "e": "round(0.0265*X)",
+     "fb": "Periksa jenis layanan dan sertifikatnya."
+    },
+    {
+     "e": "round(0.04*X)",
+     "fb": "4% untuk pekerjaan konstruksi tanpa sertifikat."
+    }
+   ],
+   "ex": "PP 9/2022: pekerjaan konstruksi 1,75% (kecil/perseorangan bersertifikat), 2,65% (lainnya bersertifikat), 4% (tanpa sertifikat); konstruksi terintegrasi 2,65% (ber-SBU) atau 4%; konsultansi 3,5% (bersertifikat) atau 6%. Di sini {K.r|pct} × {X|rp} = {round(K.r*X)|rp}.",
+   "basis": [
+    "PP 9/2022 Pasal 3 ayat (1)"
+   ],
+   "regs": [
+    "PP-9-2022"
+   ]
+  },
+  {
+   "id": "t42-kons-transisi",
+   "topic": "pph_potput",
+   "g": "A",
+   "tags": [
+    "ukpA",
+    "ukpB",
+    "brevetAB"
+   ],
+   "cl": "b",
+   "vars": {
+    "X": [
+     100000000,
+     5000000000,
+     10000000
+    ],
+    "K": {
+     "pick": [
+      {
+       "n": "pekerjaan konstruksi oleh kontraktor kualifikasi menengah bersertifikat",
+       "ro": 0.03,
+       "rn": 0.0265
+      },
+      {
+       "n": "pekerjaan konstruksi oleh kontraktor kualifikasi kecil bersertifikat",
+       "ro": 0.02,
+       "rn": 0.0175
+      },
+      {
+       "n": "pekerjaan konstruksi oleh kontraktor kualifikasi besar bersertifikat",
+       "ro": 0.03,
+       "rn": 0.0265
+      },
+      {
+       "n": "jasa perencanaan konstruksi oleh konsultan bersertifikat",
+       "ro": 0.04,
+       "rn": 0.035
+      }
+     ]
+    }
+   },
+   "sc": "Kontrak {K.n} antara {CLIENT} dan {V} ditandatangani Januari 2022. Termin {X|rp} dibayar Maret 2022, setelah PP 9/2022 berlaku pada 21 Februari 2022.",
+   "q": "Berapa PPh final atas termin tersebut?",
+   "ans": {
+    "e": "round(K.rn*X)"
+   },
+   "wr": [
+    {
+     "e": "round(K.ro*X)",
+     "fb": "Tarif lama hanya untuk pembayaran sebelum PP 9/2022 berlaku."
+    },
+    {
+     "e": "round(0.02*X)",
+     "fb": "Bukan PPh 23."
+    },
+    {
+     "e": "round((K.ro+K.rn)/2*X)",
+     "fb": "Tidak ada tarif rata-rata."
+    }
+   ],
+   "ex": "PP 9/2022 Pasal II: untuk kontrak lama, pembayaran sebelum PP berlaku memakai tarif lama, sedangkan pembayaran sejak PP berlaku memakai tarif baru: {K.rn|pct} × {X|rp} = {round(K.rn*X)|rp}.",
+   "basis": [
+    "PP 9/2022 Pasal II angka 1"
+   ],
+   "regs": [
+    "PP-9-2022"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "t42-kons-kurs",
+   "topic": "pph_potput",
+   "g": "A",
+   "tags": [
+    "ukpA",
+    "ukpB",
+    "brevetAB"
+   ],
+   "cl": "b",
+   "vars": {
+    "X": [
+     1000000000,
+     20000000000,
+     100000000
+    ],
+    "G": [
+     10000000,
+     500000000,
+     5000000
+    ],
+    "K": {
+     "pick": [
+      {
+       "n": "kualifikasi menengah bersertifikat",
+       "r": 0.0265
+      },
+      {
+       "n": "kualifikasi kecil bersertifikat",
+       "r": 0.0175
+      },
+      {
+       "n": "tanpa sertifikat badan usaha",
+       "r": 0.04
+      }
+     ]
+    }
+   },
+   "sc": "{CLIENT}, kontraktor {K.n}, menerima termin proyek dalam dolar AS. Selain nilai termin {X|rp}, tercatat keuntungan selisih kurs {G|rp} dari termin tersebut.",
+   "q": "Berapa PPh final atas keuntungan selisih kurs itu?",
+   "ans": {
+    "e": "round(K.r*G)"
+   },
+   "wr": [
+    {
+     "e": "round(0.22*G)",
+     "fb": "Selisih kurs dari usaha konstruksi termasuk nilai kontrak yang dikenai PPh final, bukan tarif umum."
+    },
+    {
+     "e": "0",
+     "fb": "Selisih kurs tetap dikenai PPh final."
+    },
+    {
+     "e": "round(K.r*(X+G))",
+     "fb": "Yang ditanyakan hanya PPh atas selisih kurs."
+    }
+   ],
+   "ex": "PP 9/2022 Pasal 7 ayat (3): keuntungan/kerugian selisih kurs dari usaha jasa konstruksi termasuk Nilai Kontrak yang dikenai PPh final: {K.r|pct} × {G|rp} = {round(K.r*G)|rp}.",
+   "basis": [
+    "PP 9/2022 Pasal 7 ayat (3)"
+   ],
+   "regs": [
+    "PP-9-2022"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "tbut-kons",
+   "topic": "pph_badan_intl",
+   "g": "S",
+   "tags": [
+    "ukpC",
+    "brevetC",
+    "adit"
+   ],
+   "cl": "lnt",
+   "vars": {
+    "X": [
+     5000000000,
+     90000000000,
+     500000000
+    ],
+    "L": [
+     300000000,
+     9000000000,
+     50000000
+    ],
+    "K": {
+     "pick": [
+      {
+       "n": "negara tanpa P3B dengan Indonesia",
+       "r": 0.2
+      },
+      {
+       "n": "negara mitra P3B dengan tarif branch profit 10%",
+       "r": 0.1
+      },
+      {
+       "n": "negara mitra P3B dengan tarif branch profit 15%",
+       "r": 0.15
+      }
+     ]
+    }
+   },
+   "let": {
+    "FN": "round(0.0265*X)"
+   },
+   "when": "L>FN+100000000",
+   "sc": "{CLIENT} dari {K.n} menjalankan proyek konstruksi melalui BUT di Indonesia. Nilai kontrak tahun ini {X|rp} (PPh final 2,65% sudah dipotong). Laba BUT sebelum pajak {L|rp}.",
+   "q": "Berapa PPh atas sisa laba BUT (branch profit tax)?",
+   "ans": {
+    "e": "round(K.r*(L-FN))"
+   },
+   "wr": [
+    {
+     "e": "round(K.r*L)",
+     "fb": "Dasarnya sisa laba setelah dikurangi PPh final."
+    },
+    {
+     "e": "0",
+     "fb": "Tarif final konstruksi tidak termasuk PPh atas sisa laba BUT (PP 9/2022 Pasal 3 ayat (2))."
+    },
+    {
+     "e": "round(0.2*(L-FN))",
+     "fb": "Gunakan tarif P3B bila memenuhi syarat."
+    }
+   ],
+   "ex": "Sisa laba BUT = {L|rp} − PPh final {FN|rp} = {L-FN|rp}. PPh Pasal 26 ayat (4) atas sisa laba: {K.r|pct} × {L-FN|rp} = {round(K.r*(L-FN))|rp}.",
+   "basis": [
+    "PP 9/2022 Pasal 3 ayat (2)",
+    "UU PPh Pasal 26 ayat (4)"
+   ],
+   "regs": [
+    "PP-9-2022"
+   ],
+   "stars": 4
+  },
+  {
+   "id": "tkp-skp",
+   "topic": "etika",
+   "subj": "izinkp",
+   "g": "B",
+   "tags": [
+    "asosiasi"
+   ],
+   "cl": "b",
+   "vars": {
+    "K": {
+     "pick": [
+      {
+       "n": "A",
+       "t": 20,
+       "s": 16
+      },
+      {
+       "n": "B",
+       "t": 30,
+       "s": 24
+      },
+      {
+       "n": "C",
+       "t": 45,
+       "s": 36
+      }
+     ]
+    },
+    "S1": [
+     0,
+     40,
+     2
+    ],
+    "S2": [
+     0,
+     30,
+     2
+    ]
+   },
+   "let": {
+    "NEED": "max(0,K.s-S1,K.t-S1-S2)"
+   },
+   "when": "NEED>0",
+   "sc": "Konsultan Pajak izin tingkat {K.n} di firmamu baru mengumpulkan {S1} SKP terstruktur dan {S2} SKP tidak terstruktur tahun ini.",
+   "q": "Minimal berapa SKP terstruktur lagi yang harus diikuti agar kewajiban PPL tahun ini terpenuhi?",
+   "ans": {
+    "e": "NEED",
+    "fmt": "n"
+   },
+   "wr": [
+    {
+     "e": "max(0,K.t-S1-S2)",
+     "fmt": "n",
+     "fb": "Selain total SKP, ada batas minimal SKP terstruktur."
+    },
+    {
+     "e": "max(0,K.s-S1)",
+     "fmt": "n",
+     "fb": "Total SKP juga harus terpenuhi."
+    },
+    {
+     "e": "K.t",
+     "fmt": "n",
+     "fb": "SKP yang sudah diikuti ikut dihitung."
+    }
+   ],
+   "ex": "PMK 55/2026 Pasal 26: izin {K.n} wajib ≥{K.t} SKP per tahun dengan ≥{K.s} SKP terstruktur. Tambahan terstruktur x harus memenuhi {S1} + x ≥ {K.s} dan {S1} + x + {S2} ≥ {K.t}, jadi x = {NEED}.",
+   "basis": [
+    "PMK 55/2026 Pasal 26 ayat (2)"
+   ],
+   "regs": [
+    "PMK-55-2026"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "tkp-naik",
+   "topic": "etika",
+   "subj": "izinkp",
+   "g": "B",
+   "tags": [
+    "asosiasi"
+   ],
+   "cl": "b",
+   "vars": {
+    "K": {
+     "pick": [
+      {
+       "n": "B",
+       "f": "A",
+       "d": 1
+      },
+      {
+       "n": "C",
+       "f": "A",
+       "d": 2
+      },
+      {
+       "n": "C",
+       "f": "B",
+       "d": 1
+      }
+     ]
+    },
+    "Y": {
+     "pick": [
+      {
+       "s0": "2026",
+       "s1": "2027",
+       "s2": "2028",
+       "s3": "2029"
+      },
+      {
+       "s0": "2027",
+       "s1": "2028",
+       "s2": "2029",
+       "s3": "2030"
+      },
+      {
+       "s0": "2028",
+       "s1": "2029",
+       "s2": "2030",
+       "s3": "2031"
+      },
+      {
+       "s0": "2029",
+       "s1": "2030",
+       "s2": "2031",
+       "s3": "2032"
+      },
+      {
+       "s0": "2030",
+       "s1": "2031",
+       "s2": "2032",
+       "s3": "2033"
+      },
+      {
+       "s0": "2031",
+       "s1": "2032",
+       "s2": "2033",
+       "s3": "2034"
+      },
+      {
+       "s0": "2032",
+       "s1": "2033",
+       "s2": "2034",
+       "s3": "2035"
+      }
+     ]
+    }
+   },
+   "sc": "Keputusan Izin Konsultan Pajak tingkat {K.f} milikmu terbit Maret {Y.s0}. Kamu sudah memegang SKK tingkat {K.n} dan ingin meningkatkan izin ke tingkat {K.n}.",
+   "q": "Kapan paling cepat permohonan peningkatan izin dapat diajukan?",
+   "ans": {
+    "t": "Maret {K.d==1?Y.s1:Y.s2}"
+   },
+   "wr": [
+    {
+     "t": "Maret {Y.s0}",
+     "fb": "Peningkatan izin butuh masa praktik minimal sejak keputusan izin terakhir."
+    },
+    {
+     "t": "Maret {K.d==1?Y.s2:Y.s1}",
+     "fb": "Naik satu tingkat butuh 1 tahun; naik dua tingkat butuh 2 tahun."
+    },
+    {
+     "t": "Maret {Y.s3}",
+     "fb": "Tidak perlu menunggu 3 tahun."
+    }
+   ],
+   "ex": "PMK 55/2026 Pasal 13: naik satu tingkat setelah berpraktik ≥1 tahun dan naik dua tingkat setelah ≥2 tahun sejak keputusan izin terakhir, ditambah SKK sesuai tingkat yang dimohon.",
+   "basis": [
+    "PMK 55/2026 Pasal 13 ayat (1)"
+   ],
+   "regs": [
+    "PMK-55-2026"
+   ]
+  },
+  {
+   "id": "tkp-kelas",
+   "topic": "etika",
+   "subj": "izinkp",
+   "g": "B",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "ukpB",
+    "ukpC"
+   ],
+   "cl": "b",
+   "vars": {
+    "K": {
+     "pick": [
+      {
+       "n": "orang pribadi karyawan di Bandung",
+       "c": "Izin tingkat A"
+      },
+      {
+       "n": "orang pribadi yang berdomisili di Singapura (negara mitra P3B)",
+       "c": "Izin tingkat C"
+      },
+      {
+       "n": "PT dalam negeri bidang distribusi",
+       "c": "Izin tingkat B"
+      },
+      {
+       "n": "PT penanaman modal asing",
+       "c": "Izin tingkat C"
+      },
+      {
+       "n": "bentuk usaha tetap perusahaan Jerman",
+       "c": "Izin tingkat C"
+      },
+      {
+       "n": "CV keluarga di Surabaya",
+       "c": "Izin tingkat B"
+      },
+      {
+       "n": "koperasi simpan pinjam lokal",
+       "c": "Izin tingkat B"
+      },
+      {
+       "n": "dokter praktik mandiri",
+       "c": "Izin tingkat A"
+      }
+     ]
+    }
+   },
+   "sc": "Calon klien kantormu: {K.n}.",
+   "q": "Klasifikasi Izin Konsultan Pajak minimal untuk menanganinya adalah…",
+   "ans": {
+    "t": "{K.c}"
+   },
+   "pool": "K.c",
+   "wr": [
+    {
+     "t": "Tidak memerlukan izin"
+    }
+   ],
+   "ex": "Izin A: orang pribadi, kecuali yang berdomisili di negara mitra P3B. Izin B: orang pribadi dan badan, kecuali PMA, BUT, dan pihak berdomisili di negara mitra P3B. Izin C: seluruh orang pribadi dan badan.",
+   "basis": [
+    "PMK 55/2026 Pasal 4"
+   ],
+   "regs": [
+    "PMK-55-2026"
+   ]
+  },
+  {
+   "id": "tkp-kkp",
+   "topic": "etika",
+   "subj": "izinkp",
+   "g": "A",
+   "tags": [
+    "asosiasi"
+   ],
+   "cl": "b",
+   "vars": {
+    "R": [
+     2,
+     12,
+     1
+    ]
+   },
+   "sc": "Kamu akan mendirikan Kantor Konsultan Pajak berbentuk firma dengan total {R} rekan.",
+   "q": "Minimal berapa rekan yang harus Konsultan Pajak?",
+   "ans": {
+    "e": "max(2,ceil(2*R/3))",
+    "fmt": "n"
+   },
+   "wr": [
+    {
+     "e": "ceil(R/2)",
+     "fmt": "n",
+     "fb": "Syaratnya minimal 2/3 rekan, bukan separuh."
+    },
+    {
+     "e": "R",
+     "fmt": "n",
+     "fb": "Tidak semua rekan wajib Konsultan Pajak."
+    },
+    {
+     "e": "1",
+     "fmt": "n",
+     "fb": "Firma butuh minimal 2 Konsultan Pajak."
+    }
+   ],
+   "ex": "PMK 55/2026 Pasal 16 ayat (3): persekutuan perdata/firma didirikan dan dikelola minimal 2 Konsultan Pajak, dan minimal 2/3 rekannya Konsultan Pajak: max(2, ⌈2 × {R} ÷ 3⌉) = {max(2,ceil(2*R/3))}.",
+   "basis": [
+    "PMK 55/2026 Pasal 16 ayat (3)"
+   ],
+   "regs": [
+    "PMK-55-2026"
+   ]
+  },
+  {
+   "id": "tkp-sanksi",
+   "topic": "etika",
+   "subj": "izinkp",
+   "g": "A",
+   "tags": [
+    "asosiasi"
+   ],
+   "cl": "b",
+   "vars": {
+    "K": {
+     "pick": [
+      {
+       "n": "memberikan petunjuk yang menyesatkan klien",
+       "c": "Pembekuan izin paling lama 2 tahun"
+      },
+      {
+       "n": "menerima permintaan klien untuk merekayasa transaksi",
+       "c": "Pembekuan izin paling lama 2 tahun"
+      },
+      {
+       "n": "memberikan imbalan kepada petugas pajak",
+       "c": "Pencabutan izin"
+      },
+      {
+       "n": "menerima gratifikasi yang bertentangan dengan peraturan",
+       "c": "Pencabutan izin"
+      },
+      {
+       "n": "merangkap sebagai pegawai BUMN",
+       "c": "Pencabutan izin"
+      },
+      {
+       "n": "tidak menyampaikan laporan tahunan",
+       "c": "Peringatan"
+      },
+      {
+       "n": "tidak memenuhi SKP PPL tahunan",
+       "c": "Peringatan"
+      },
+      {
+       "n": "tidak melaporkan perubahan alamat dalam 30 hari kerja",
+       "c": "Peringatan"
+      },
+      {
+       "n": "memberi jasa di luar klasifikasi izinnya",
+       "c": "Pembekuan izin 3 bulan"
+      },
+      {
+       "n": "belum menjadi anggota asosiasi 30 hari kerja setelah izin terbit",
+       "c": "Pembekuan izin 3 bulan"
+      },
+      {
+       "n": "melanggar Kode Etik",
+       "c": "Pembekuan izin paling lama 2 tahun"
+      },
+      {
+       "n": "tidak mematuhi Standar Praktik",
+       "c": "Peringatan"
+      }
+     ]
+    }
+   },
+   "sc": "Hasil pemeriksaan terhadap Konsultan Pajak {P}: {K.n}.",
+   "q": "Sanksi administratif menurut PMK 55/2026 adalah…",
+   "ans": {
+    "t": "{K.c}"
+   },
+   "pool": "K.c",
+   "ex": "PMK 55/2026: menyesatkan klien/menerima rekayasa → pembekuan ≤2 tahun; imbalan ke petugas, gratifikasi, pemerasan, rangkap jabatan → pencabutan. Jasa di luar klasifikasi dan telat menjadi anggota asosiasi → pembekuan 3 bulan. Melanggar Kode Etik atau independensi → pembekuan ≤2 tahun. Laporan tahunan, PPL, perubahan alamat, dan Standar Praktik → peringatan.",
+   "basis": [
+    "PMK 55/2026 Pasal 24-28 dan 30"
+   ],
+   "regs": [
+    "PMK-55-2026"
+   ],
+   "stars": 3
+  },
+  {
+   "id": "tkp-tenggat",
+   "topic": "etika",
+   "subj": "izinkp",
+   "g": "B",
+   "tags": [
+    "asosiasi"
+   ],
+   "cl": "b",
+   "vars": {
+    "K": {
+     "pick": [
+      {
+       "n": "laporan tahunan Konsultan Pajak tahun {YEAR}",
+       "c": "30 April tahun berikutnya"
+      },
+      {
+       "n": "laporan realisasi PPL tahun {YEAR}",
+       "c": "31 Januari tahun berikutnya"
+      },
+      {
+       "n": "laporan perubahan susunan rekan Kantor Konsultan Pajak",
+       "c": "30 hari sejak perubahan"
+      },
+      {
+       "n": "pemenuhan keanggotaan Asosiasi setelah izin terbit",
+       "c": "30 hari kerja setelah izin diperoleh"
+      },
+      {
+       "n": "laporan perubahan alamat domisili Konsultan Pajak",
+       "c": "30 hari kerja sejak perubahan"
+      },
+      {
+       "n": "laporan kegiatan tahunan Asosiasi Konsultan Pajak",
+       "c": "31 Januari tahun berikutnya"
+      }
+     ]
+    }
+   },
+   "sc": "Kalender kepatuhan kantor konsultan: {K.n}.",
+   "q": "Batas waktunya adalah…",
+   "ans": {
+    "t": "{K.c}"
+   },
+   "pool": "K.c",
+   "ex": "PMK 55/2026: laporan tahunan paling lambat 30 April; laporan realisasi PPL dan laporan kegiatan Asosiasi paling lambat 31 Januari; perubahan susunan rekan KKP 30 hari; keanggotaan Asosiasi dan perubahan alamat 30 hari kerja.",
+   "basis": [
+    "PMK 55/2026 Pasal 20, 25-28, dan 33"
+   ],
+   "regs": [
+    "PMK-55-2026"
+   ]
+  },
+  {
+   "id": "tk44-kuasa",
+   "topic": "kup_pp",
+   "subj": "kuasa",
+   "g": "B",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "kuasa"
+   ],
+   "cl": "op",
+   "vars": {
+    "K": {
+     "pick": [
+      {
+       "n": "adik kandungnya",
+       "c": "Boleh, sebagai Keluarga"
+      },
+      {
+       "n": "mertuanya",
+       "c": "Boleh, sebagai Keluarga"
+      },
+      {
+       "n": "sepupunya yang tidak punya izin atau SKT",
+       "c": "Tidak boleh"
+      },
+      {
+       "n": "pensiunan pegawai DJP yang baru pensiun 3 tahun lalu",
+       "c": "Tidak boleh"
+      },
+      {
+       "n": "Konsultan Pajak yang izinnya sedang dibekukan",
+       "c": "Tidak boleh"
+      },
+      {
+       "n": "Pihak Lain dengan Surat Keterangan Terdaftar yang masih berlaku",
+       "c": "Boleh, sebagai Pihak Lain"
+      },
+      {
+       "n": "Konsultan Pajak berizin aktif",
+       "c": "Boleh, sebagai Konsultan Pajak"
+      },
+      {
+       "n": "pemegang brevet (bukan Konsultan Pajak) pada November 2026 dengan SKK kertas",
+       "c": "Boleh sampai 31 Desember 2026"
+      },
+      {
+       "n": "pemegang brevet (bukan Konsultan Pajak) pada Maret 2027",
+       "c": "Tidak boleh"
+      }
+     ]
+    }
+   },
+   "sc": "{CLIENT} ingin menunjuk {K.n} sebagai kuasa untuk pemeriksaan PPh.",
+   "q": "Apakah penunjukan itu sesuai PMK 44/2026?",
+   "ans": {
+    "t": "{K.c}"
+   },
+   "pool": "K.c",
+   "ex": "PMK 44/2026: kuasa dapat berupa Konsultan Pajak berizin, Pihak Lain ber-SKT, atau Keluarga (sedarah/semenda sampai derajat kedua). Izin/SKT yang dibekukan menghalangi penunjukan; pensiunan Kemenkeu menunggu 5 tahun; pemegang brevet non-KP masih boleh sampai 31 Desember 2026.",
+   "basis": [
+    "PMK 44/2026 Pasal 1-5 dan 16"
+   ],
+   "regs": [
+    "PMK-44-2026"
+   ],
+   "stars": 2
+  },
+  {
+   "id": "tk44-akhir",
+   "topic": "kup_pp",
+   "subj": "kuasa",
+   "g": "C",
+   "tags": [
+    "asosiasi",
+    "ukpA"
+   ],
+   "cl": "b",
+   "vars": {
+    "K": {
+     "pick": [
+      {
+       "n": "masa berlaku Surat Kuasa Khusus habis",
+       "c": "Pemberian kuasa berakhir"
+      },
+      {
+       "n": "Izin Konsultan Pajak kuasa dicabut",
+       "c": "Pemberian kuasa berakhir"
+      },
+      {
+       "n": "kuasa dipidana karena tindak pidana perpajakan",
+       "c": "Pemberian kuasa berakhir"
+      },
+      {
+       "n": "surat pencabutan SKK dari Wajib Pajak diterima DJP",
+       "c": "Pemberian kuasa berakhir"
+      },
+      {
+       "n": "kuasa pindah ke kantor konsultan lain",
+       "c": "Tidak berakhir karena hal itu"
+      },
+      {
+       "n": "Wajib Pajak mengganti direktur utamanya",
+       "c": "Tidak berakhir karena hal itu"
+      },
+      {
+       "n": "kuasa menerima klien baru",
+       "c": "Tidak berakhir karena hal itu"
+      }
+     ]
+    }
+   },
+   "sc": "Kuasa {CLIENT} sedang mendampingi pemeriksaan. Lalu terjadi: {K.n}.",
+   "q": "Akibatnya terhadap pemberian kuasa…",
+   "ans": {
+    "t": "{K.c}"
+   },
+   "pool": "K.c",
+   "wr": [
+    {
+     "t": "Berakhir setelah disetujui kepala KPP"
+    }
+   ],
+   "ex": "PMK 44/2026 Pasal 10: pemberian kuasa berakhir bila masa SKK habis, WP mencabut, izin/SKT dibekukan atau dicabut, atau kuasa dipidana. Pencabutan berlaku sejak surat diterima DJP dan tidak berlaku surut.",
+   "basis": [
+    "PMK 44/2026 Pasal 10-11"
+   ],
+   "regs": [
+    "PMK-44-2026"
+   ]
+  },
+  {
+   "id": "tke-situasi",
+   "topic": "etika",
+   "subj": "kodeetik",
+   "g": "B",
+   "tags": [
+    "asosiasi"
+   ],
+   "cl": "b",
+   "vars": {
+    "K": {
+     "pick": [
+      {
+       "n": "Klien meminta dibuatkan faktur fiktif agar PPN-nya lebih kecil.",
+       "c": "Menolak dan menjelaskan risikonya"
+      },
+      {
+       "n": "Calon klien ternyata masih memberi kuasa kepada konsultan lain.",
+       "c": "Meminta bukti pencabutan kuasa lama sebelum menerima"
+      },
+      {
+       "n": "Wartawan meminta komentar soal sengketa klienmu.",
+       "c": "Menolak membuka informasi klien"
+      },
+      {
+       "n": "Klien meminta jaminan banding pasti menang.",
+       "c": "Menjelaskan hasil tidak dapat dijamin"
+      },
+      {
+       "n": "Kamu ternyata bersaudara dekat dengan pemeriksa kasus klien.",
+       "c": "Mengungkapkan benturan kepentingan dan mengundurkan diri"
+      },
+      {
+       "n": "Rekan konsultan menjelekkan kantormu di media sosial.",
+       "c": "Menyampaikan keberatan tertulis ke asosiasi"
+      },
+      {
+       "n": "Klien ingin pindah konsultan dan meminta dokumennya kembali.",
+       "c": "Menyerahkan dokumen milik klien"
+      },
+      {
+       "n": "Teman meminjam nomor izinmu untuk papan nama kantornya.",
+       "c": "Menolak meminjamkan izin"
+      }
+     ]
+    }
+   },
+   "sc": "{K.n}",
+   "q": "Tindakan yang sesuai Kode Etik Konsultan Pajak adalah…",
+   "ans": {
+    "t": "{K.c}"
+   },
+   "pool": "K.c",
+   "ex": "Kode Etik: tolak rekayasa, jaga kerahasiaan, jangan menjamin hasil, mundur bila ada benturan kepentingan, pastikan kuasa lama dicabut sebelum menerima klien pindahan, serahkan dokumen klien, sampaikan keberatan ke asosiasi (bukan media), dan jangan meminjamkan izin.",
+   "basis": [
+    "Kode Etik IKPI Pasal 4-6",
+    "PMK 55/2026 Pasal 24 dan 30"
+   ],
+   "regs": [
+    "PMK-55-2026"
+   ]
+  },
+  {
+   "id": "thk-forum",
+   "topic": "kup_pp",
+   "subj": "hukum",
+   "g": "B",
+   "tags": [
+    "sh",
+    "kuasa"
+   ],
+   "cl": "b",
+   "vars": {
+    "K": {
+     "pick": [
+      {
+       "n": "keberatan atas SKPKB ditolak DJP",
+       "c": "Banding ke Pengadilan Pajak"
+      },
+      {
+       "n": "pelaksanaan Surat Paksa dinilai cacat prosedur",
+       "c": "Gugatan ke Pengadilan Pajak"
+      },
+      {
+       "n": "putusan Pengadilan Pajak dinilai nyata-nyata keliru",
+       "c": "Peninjauan kembali ke Mahkamah Agung"
+      },
+      {
+       "n": "sebuah PMK dinilai bertentangan dengan undang-undang",
+       "c": "Uji materiil ke Mahkamah Agung"
+      },
+      {
+       "n": "pasal undang-undang pajak dinilai bertentangan dengan UUD 1945",
+       "c": "Pengujian ke Mahkamah Konstitusi"
+      },
+      {
+       "n": "mitra usaha wanprestasi atas kontrak jasa",
+       "c": "Gugatan perdata ke Pengadilan Negeri"
+      }
+     ]
+    }
+   },
+   "sc": "Klien {CLIENT} menghadapi situasi: {K.n}.",
+   "q": "Forum penyelesaian yang tepat adalah…",
+   "ans": {
+    "t": "{K.c}"
+   },
+   "pool": "K.c",
+   "ex": "Sengketa pajak (banding dan gugatan) ke Pengadilan Pajak; PK atas putusannya ke Mahkamah Agung. Uji peraturan di bawah UU ke MA; uji UU terhadap UUD ke MK. Wanprestasi kontrak adalah perkara perdata di pengadilan negeri (atau arbitrase bila diperjanjikan).",
+   "basis": [
+    "UU 14/2002 Pasal 31 dan 77",
+    "UUD 1945 Pasal 24A dan 24C"
+   ],
+   "regs": []
+  },
+  {
+   "id": "thk-waktu",
+   "topic": "kup_pp",
+   "subj": "hukum",
+   "g": "B",
+   "tags": [
+    "sh",
+    "kuasa",
+    "ukpA"
+   ],
+   "cl": "b",
+   "vars": {
+    "K": {
+     "pick": [
+      {
+       "n": "mengajukan keberatan atas SKPKB",
+       "c": "3 bulan sejak surat ketetapan dikirim"
+      },
+      {
+       "n": "mengajukan banding atas keputusan keberatan",
+       "c": "3 bulan sejak keputusan keberatan diterima"
+      },
+      {
+       "n": "mengajukan gugatan atas pelaksanaan penagihan",
+       "c": "14 hari sejak penagihan dilaksanakan"
+      },
+      {
+       "n": "mengajukan gugatan atas keputusan selain penagihan",
+       "c": "30 hari sejak keputusan diterima"
+      },
+      {
+       "n": "DJP menerbitkan keputusan keberatan",
+       "c": "12 bulan sejak surat keberatan diterima"
+      }
+     ]
+    }
+   },
+   "sc": "Kuasa {CLIENT} menyusun kalender sengketa: {K.n}.",
+   "q": "Batas waktunya adalah…",
+   "ans": {
+    "t": "{K.c}"
+   },
+   "pool": "K.c",
+   "ex": "Keberatan 3 bulan sejak SKP dikirim; keputusan keberatan paling lama 12 bulan; banding 3 bulan sejak keputusan keberatan diterima; gugatan penagihan 14 hari; gugatan atas keputusan lain 30 hari.",
+   "basis": [
+    "UU KUP Pasal 25-26",
+    "UU 14/2002 Pasal 35 dan 40"
+   ],
+   "regs": []
+  },
+  {
+   "id": "thk-asas",
+   "topic": "bisnis",
+   "subj": "hukum",
+   "g": "C",
+   "tags": [
+    "sh"
+   ],
+   "cl": "b",
+   "vars": {
+    "K": {
+     "pick": [
+      {
+       "n": "UU KUP (umum) dan UU Pengadilan Pajak (khusus) sama-sama mengatur acara banding",
+       "c": "Lex specialis derogat legi generali"
+      },
+      {
+       "n": "PMK baru dan PMK lama mengatur hal yang sama dengan isi berbeda",
+       "c": "Lex posterior derogat legi priori"
+      },
+      {
+       "n": "peraturan daerah bertentangan dengan undang-undang",
+       "c": "Lex superior derogat legi inferiori"
+      },
+      {
+       "n": "ketentuan pidana baru tidak boleh berlaku surut",
+       "c": "Asas legalitas"
+      },
+      {
+       "n": "tarif PPh final konstruksi (khusus) berhadapan dengan tarif umum Pasal 17",
+       "c": "Lex specialis derogat legi generali"
+      },
+      {
+       "n": "Peraturan Pemerintah bertentangan dengan undang-undang di atasnya",
+       "c": "Lex superior derogat legi inferiori"
+      }
+     ]
+    }
+   },
+   "sc": "Kasus kuliah Pengantar Ilmu Hukum: {K.n}.",
+   "q": "Asas yang dipakai untuk menyelesaikannya adalah…",
+   "ans": {
+    "t": "{K.c}"
+   },
+   "pool": "K.c",
+   "ex": "Lex specialis: aturan khusus mengalahkan aturan umum. Lex posterior: aturan baru mengalahkan aturan lama. Lex superior: aturan lebih tinggi mengalahkan yang lebih rendah. Asas legalitas: tidak ada pidana tanpa aturan yang sudah ada sebelumnya.",
+   "basis": [
+    "Asas preferensi hukum",
+    "UU 12/2011 s.t.d.t.d. UU 13/2022"
+   ],
+   "regs": []
+  },
+  {
+   "id": "tjd-1031",
+   "topic": "bisnis",
+   "subj": "uslaw",
+   "g": "S",
+   "tags": [
+    "jd"
+   ],
+   "cl": "b",
+   "vars": {
+    "AB": [
+     100000,
+     2000000,
+     10000
+    ],
+    "FV": [
+     150000,
+     3000000,
+     10000
+    ],
+    "B": [
+     5000,
+     400000,
+     5000
+    ]
+   },
+   "let": {
+    "RG": "FV+B-AB"
+   },
+   "when": "RG>0",
+   "sc": "{CLIENT} menukar gedung investasi (adjusted basis ${AB|n}) dengan gedung lain bernilai pasar ${FV|n} ditambah uang tunai (boot) ${B|n} dalam like-kind exchange IRC §1031.",
+   "q": "Berapa recognized gain (dolar AS)?",
+   "ans": {
+    "e": "min(RG,B)",
+    "fmt": "n"
+   },
+   "wr": [
+    {
+     "e": "RG",
+     "fmt": "n",
+     "fb": "Itu realized gain; yang diakui hanya sebesar boot, paling banyak sebesar realized gain."
+    },
+    {
+     "e": "0",
+     "fmt": "n",
+     "fb": "Boot menyebabkan sebagian gain diakui."
+    },
+    {
+     "e": "FV+B",
+     "fmt": "n",
+     "fb": "Kurangi adjusted basis."
+    }
+   ],
+   "ex": "Realized gain = ${FV|n} + ${B|n} − ${AB|n} = ${RG|n}. Recognized gain = min(realized gain, boot) = ${min(RG,B)|n}; sisanya ditangguhkan lewat basis properti baru.",
+   "basis": [
+    "IRC §1031(a)-(b)"
+   ],
+   "regs": [],
+   "stars": 4
+  },
+  {
+   "id": "tjd-negl",
+   "topic": "bisnis",
+   "subj": "uslaw",
+   "g": "A",
+   "tags": [
+    "jd"
+   ],
+   "cl": "b",
+   "vars": {
+    "K": {
+     "pick": [
+      {
+       "n": "Penggugat terpeleset di toko tetapi tidak mengalami cedera atau kerugian apa pun.",
+       "c": "Damages"
+      },
+      {
+       "n": "Tergugat tidak punya hubungan apa pun dengan penggugat dan tidak menciptakan risiko baginya.",
+       "c": "Duty"
+      },
+      {
+       "n": "Dokter sudah bertindak sesuai standar kehati-hatian profesinya.",
+       "c": "Breach"
+      },
+      {
+       "n": "Cedera penggugat timbul dari peristiwa lain yang tidak terkait kelalaian tergugat.",
+       "c": "Causation"
+      }
+     ]
+    }
+   },
+   "sc": "Kasus tort dalam kuliah J.D.: {K.n}",
+   "q": "Unsur negligence yang paling mungkin tidak terpenuhi adalah…",
+   "ans": {
+    "t": "{K.c}"
+   },
+   "pool": "K.c",
+   "ex": "Negligence: duty (kewajiban berhati-hati), breach (pelanggaran standar), causation (actual dan proximate), dan damages (kerugian nyata). Satu unsur gagal, gugatan gagal.",
+   "basis": [
+    "Restatement (Second) of Torts"
+   ],
+   "regs": []
+  },
+  {
+   "id": "tjd-holding",
+   "topic": "bisnis",
+   "subj": "uslaw",
+   "g": "A",
+   "tags": [
+    "jd"
+   ],
+   "cl": "b",
+   "vars": {
+    "K": {
+     "pick": [
+      {
+       "n": "dibeli 2 Januari 2024 dan dijual 2 Januari 2025",
+       "c": "Short-term (tidak lebih dari satu tahun)"
+      },
+      {
+       "n": "dibeli 2 Januari 2024 dan dijual 3 Januari 2025",
+       "c": "Long-term (lebih dari satu tahun)"
+      },
+      {
+       "n": "dibeli 15 Maret 2023 dan dijual 10 Maret 2024",
+       "c": "Short-term (tidak lebih dari satu tahun)"
+      },
+      {
+       "n": "dibeli 1 Juni 2022 dan dijual 1 Juli 2024",
+       "c": "Long-term (lebih dari satu tahun)"
+      }
+     ]
+    }
+   },
+   "sc": "Klien warga AS menjual saham yang {K.n}.",
+   "q": "Klasifikasi capital gain-nya adalah…",
+   "ans": {
+    "t": "{K.c}"
+   },
+   "pool": "K.c",
+   "wr": [
+    {
+     "t": "Ordinary income"
+    }
+   ],
+   "ex": "IRC §1222: long-term bila aset modal dimiliki lebih dari satu tahun. Holding period dihitung mulai hari setelah pembelian, sehingga menjual tepat di tanggal yang sama setahun kemudian masih short-term.",
+   "basis": [
+    "IRC §1222"
+   ],
+   "regs": []
+  },
+  {
+   "id": "trs-tstat",
+   "topic": "bisnis",
+   "subj": "riset",
+   "g": "A",
+   "tags": [
+    "phd"
+   ],
+   "cl": "b",
+   "vars": {
+    "B": [
+     0.05,
+     3,
+     0.05
+    ],
+    "SE": [
+     0.02,
+     1.5,
+     0.02
+    ]
+   },
+   "let": {
+    "T": "B/SE"
+   },
+   "when": "abs(T-1.96)>0.15",
+   "sc": "Regresi kepatuhan pajak terhadap intensitas pemeriksaan menghasilkan koefisien {B|d2} dengan standard error {SE|d2}.",
+   "q": "Berapa t-statistic koefisien itu?",
+   "ans": {
+    "e": "T",
+    "fmt": "d2"
+   },
+   "wr": [
+    {
+     "e": "B*SE",
+     "fmt": "d2",
+     "fb": "t = koefisien ÷ standard error."
+    },
+    {
+     "e": "SE/B",
+     "fmt": "d2",
+     "fb": "Pembagiannya terbalik."
+    },
+    {
+     "e": "B-SE",
+     "fmt": "d2",
+     "fb": "Bukan selisih."
+    }
+   ],
+   "ex": "t = {B|d2} ÷ {SE|d2} = {T|d2}. Pada α = 5% (dua sisi, sampel besar) koefisien signifikan bila |t| > 1,96.",
+   "basis": [
+    "Ekonometrika dasar"
+   ],
+   "regs": []
+  },
+  {
+   "id": "trs-insiden",
+   "topic": "bisnis",
+   "subj": "riset",
+   "g": "A",
+   "tags": [
+    "phd",
+    "s3"
+   ],
+   "cl": "b",
+   "vars": {
+    "ES": [
+     0.2,
+     3,
+     0.1
+    ],
+    "ED": [
+     0.2,
+     3,
+     0.1
+    ]
+   },
+   "when": "abs(ES-ED)>0.05",
+   "sc": "Elastisitas penawaran rokok {ES|d2} dan elastisitas permintaannya (nilai absolut) {ED|d2}. Pemerintah menaikkan cukai per batang.",
+   "q": "Berapa porsi beban cukai yang ditanggung konsumen?",
+   "ans": {
+    "e": "ES/(ES+ED)",
+    "fmt": "pct"
+   },
+   "wr": [
+    {
+     "e": "ED/(ES+ED)",
+     "fmt": "pct",
+     "fb": "Itu porsi produsen."
+    },
+    {
+     "e": "0.5",
+     "fmt": "pct",
+     "fb": "Pembagian beban bergantung elastisitas, tidak selalu separuh."
+    },
+    {
+     "e": "1",
+     "fmt": "pct",
+     "fb": "Konsumen menanggung seluruhnya hanya bila permintaan inelastis sempurna."
+    }
+   ],
+   "ex": "Porsi konsumen = Es ÷ (Es + |Ed|) = {ES|d2} ÷ ({ES|d2} + {ED|d2}) = {ES/(ES+ED)|pct}. Pihak yang kurang elastis menanggung beban lebih besar.",
+   "basis": [
+    "Teori insidensi pajak"
+   ],
+   "regs": []
+  },
+  {
+   "id": "trs-dwl",
+   "topic": "bisnis",
+   "subj": "riset",
+   "g": "S",
+   "tags": [
+    "phd"
+   ],
+   "cl": "b",
+   "vars": {
+    "E": [
+     0.2,
+     1.5,
+     0.1
+    ],
+    "T": [
+     0.05,
+     0.3,
+     0.01
+    ],
+    "Q": [
+     1000,
+     50000,
+     1000
+    ]
+   },
+   "let": {
+    "D": "0.5*E*T*T*Q"
+   },
+   "sc": "Nilai konsumsi suatu barang Rp{Q|n} miliar per tahun. Elastisitas permintaan {E|d2}; tarif pajak baru {T|pct}.",
+   "q": "Perkiraan deadweight loss dengan rumus Harberger ½ × ε × t² × PQ (miliar rupiah)?",
+   "ans": {
+    "e": "D",
+    "fmt": "d2"
+   },
+   "wr": [
+    {
+     "e": "E*T*Q",
+     "fmt": "d2",
+     "fb": "Tarif dikuadratkan dan dikali ½."
+    },
+    {
+     "e": "0.5*E*T*Q",
+     "fmt": "d2",
+     "fb": "Tarif harus dikuadratkan."
+    },
+    {
+     "e": "T*Q",
+     "fmt": "d2",
+     "fb": "Itu perkiraan penerimaan pajak, bukan beban lebih."
+    }
+   ],
+   "ex": "DWL ≈ ½ × {E|d2} × {T|pct}² × Rp{Q|n} miliar = Rp{D|d2} miliar. Karena tarif dikuadratkan, menggandakan tarif melipatempatkan beban lebih.",
+   "basis": [
+    "Harberger (1964)"
+   ],
+   "regs": [],
+   "stars": 4
+  },
+  {
+   "id": "trs-rasio",
+   "topic": "bisnis",
+   "subj": "riset",
+   "g": "B",
+   "tags": [
+    "phd",
+    "s3",
+    "s2"
+   ],
+   "cl": "b",
+   "vars": {
+    "R": [
+     1500,
+     3500,
+     10
+    ],
+    "G": [
+     18000,
+     30000,
+     100
+    ]
+   },
+   "sc": "Penerimaan perpajakan Rp{R|n} triliun dan PDB nominal Rp{G|n} triliun.",
+   "q": "Berapa rasio perpajakan (tax ratio)?",
+   "ans": {
+    "e": "R/G",
+    "fmt": "pct"
+   },
+   "wr": [
+    {
+     "e": "R/(G+R)",
+     "fmt": "pct",
+     "fb": "Penyebutnya PDB, bukan PDB ditambah penerimaan."
+    },
+    {
+     "e": "0.9*R/G",
+     "fmt": "pct",
+     "fb": "Gunakan penerimaan perpajakan penuh."
+    },
+    {
+     "e": "R/G/12",
+     "fmt": "pct",
+     "fb": "Keduanya sudah angka tahunan."
+    }
+   ],
+   "ex": "Tax ratio = penerimaan perpajakan ÷ PDB = {R|n} ÷ {G|n} = {R/G|pct}.",
+   "basis": [
+    "Konsep rasio perpajakan"
+   ],
+   "regs": []
+  },
+  {
+   "id": "tiv-sharpe",
+   "topic": "bisnis",
+   "subj": "invest",
+   "g": "S",
+   "tags": [
+    "cfa",
+    "cfa3"
+   ],
+   "cl": "b",
+   "vars": {
+    "RP": [
+     0.06,
+     0.25,
+     0.005
+    ],
+    "RF": [
+     0.03,
+     0.07,
+     0.0025
+    ],
+    "SD": [
+     0.08,
+     0.35,
+     0.01
+    ]
+   },
+   "when": "RP>RF+0.01",
+   "sc": "Portofolio yang dikelola {CLIENT} memberi return {RP|pct} dengan deviasi standar {SD|pct}. Suku bunga bebas risiko {RF|pct}.",
+   "q": "Berapa Sharpe ratio portofolio?",
+   "ans": {
+    "e": "(RP-RF)/SD",
+    "fmt": "d2"
+   },
+   "wr": [
+    {
+     "e": "RP/SD",
+     "fmt": "d2",
+     "fb": "Kurangi return bebas risiko lebih dulu."
+    },
+    {
+     "e": "(RP-RF)*SD",
+     "fmt": "d2",
+     "fb": "Dibagi deviasi standar, bukan dikali."
+    },
+    {
+     "e": "SD/(RP-RF)",
+     "fmt": "d2",
+     "fb": "Pembagiannya terbalik."
+    }
+   ],
+   "ex": "Sharpe = ({RP|pct} − {RF|pct}) ÷ {SD|pct} = {(RP-RF)/SD|d2}.",
+   "basis": [
+    "CFA Program Curriculum — Portfolio Performance Evaluation"
+   ],
+   "regs": []
+  },
+  {
+   "id": "tiv-jensen",
+   "topic": "bisnis",
+   "subj": "invest",
+   "g": "S",
+   "tags": [
+    "cfa",
+    "cfa3"
+   ],
+   "cl": "b",
+   "vars": {
+    "RP": [
+     0.05,
+     0.25,
+     0.005
+    ],
+    "RF": [
+     0.03,
+     0.07,
+     0.0025
+    ],
+    "RM": [
+     0.06,
+     0.18,
+     0.005
+    ],
+    "BE": [
+     0.6,
+     1.6,
+     0.05
+    ]
+   },
+   "when": "RM>RF",
+   "sc": "Reksa dana saham {V} memberi return {RP|pct} dengan beta {BE|d2}. Return pasar {RM|pct}; return bebas risiko {RF|pct}.",
+   "q": "Berapa Jensen alpha reksa dana itu?",
+   "ans": {
+    "e": "RP-(RF+BE*(RM-RF))",
+    "fmt": "pct"
+   },
+   "wr": [
+    {
+     "e": "RP-RM",
+     "fmt": "pct",
+     "fb": "Gunakan return wajar menurut CAPM, bukan return pasar."
+    },
+    {
+     "e": "RP-RF",
+     "fmt": "pct",
+     "fb": "Itu excess return, belum disesuaikan dengan beta."
+    },
+    {
+     "e": "RP-BE*RM",
+     "fmt": "pct",
+     "fb": "Return bebas risiko belum diperhitungkan."
+    }
+   ],
+   "ex": "Return wajar CAPM = {RF|pct} + {BE|d2} × ({RM|pct} − {RF|pct}) = {RF+BE*(RM-RF)|pct}. Alpha = {RP|pct} − {RF+BE*(RM-RF)|pct} = {RP-(RF+BE*(RM-RF))|pct}.",
+   "basis": [
+    "CFA Program Curriculum — Portfolio Management"
+   ],
+   "regs": []
+  },
+  {
+   "id": "tiv-forward",
+   "topic": "bisnis",
+   "subj": "invest",
+   "g": "S",
+   "tags": [
+    "cfa",
+    "cfa2"
+   ],
+   "cl": "b",
+   "vars": {
+    "S0": [
+     1000,
+     20000,
+     100
+    ],
+    "R": [
+     0.03,
+     0.09,
+     0.0025
+    ],
+    "T": {
+     "pick": [
+      0.25,
+      0.5,
+      2,
+      3
+     ]
+    }
+   },
+   "sc": "Harga spot aset tanpa imbal hasil {S0|rp}. Suku bunga bebas risiko {R|pct} per tahun (majemuk tahunan). Jangka kontrak {T} tahun.",
+   "q": "Berapa harga forward bebas arbitrase?",
+   "ans": {
+    "e": "round(S0*pow(1+R,T))"
+   },
+   "wr": [
+    {
+     "e": "S0",
+     "fb": "Harga forward memperhitungkan biaya dana (carry)."
+    },
+    {
+     "e": "round(S0*(1+R))",
+     "fb": "Pangkatkan dengan jangka waktu kontrak."
+    },
+    {
+     "e": "round(S0/pow(1+R,T))",
+     "fb": "Harga forward adalah spot yang dibungakan, bukan didiskonto."
+    }
+   ],
+   "ex": "F0 = S0 × (1 + r)^T = {S0|rp} × (1 + {R|pct})^{T} = {round(S0*pow(1+R,T))|rp}.",
+   "basis": [
+    "CFA Program Curriculum — Derivatives"
+   ],
+   "regs": []
+  },
+  {
+   "id": "tiv-pcp",
+   "topic": "bisnis",
+   "subj": "invest",
+   "g": "S",
+   "tags": [
+    "cfa",
+    "cfa2"
+   ],
+   "cl": "b",
+   "vars": {
+    "S": [
+     5000,
+     20000,
+     500
+    ],
+    "X": [
+     5000,
+     20000,
+     500
+    ],
+    "C": [
+     100,
+     2500,
+     50
+    ],
+    "R": [
+     0.03,
+     0.08,
+     0.005
+    ],
+    "T": {
+     "pick": [
+      0.25,
+      0.5,
+      1
+     ]
+    }
+   },
+   "let": {
+    "PV": "X/pow(1+R,T)",
+    "P": "C+PV-S"
+   },
+   "when": "P>10",
+   "sc": "Saham {V} diperdagangkan {S|rp}. Call Eropa dengan strike {X|rp} dan jatuh tempo {T} tahun berharga {C|rp}. Suku bunga bebas risiko {R|pct}.",
+   "q": "Berapa harga put Eropa dengan strike dan jatuh tempo yang sama menurut put-call parity?",
+   "ans": {
+    "e": "round(P)"
+   },
+   "wr": [
+    {
+     "e": "round(C+X-S)",
+     "fb": "Strike harus didiskonto ke nilai kini."
+    },
+    {
+     "e": "round(C-PV+S)",
+     "fb": "Tanda S dan PV(X) terbalik."
+    },
+    {
+     "e": "round(S-C)",
+     "fb": "Gunakan p = c + PV(X) − S."
+    }
+   ],
+   "ex": "p = c + PV(X) − S = {C|rp} + {round(PV)|rp} − {S|rp} = {round(P)|rp}.",
+   "basis": [
+    "CFA Program Curriculum — Derivatives"
+   ],
+   "regs": [],
+   "stars": 4
+  },
+  {
+   "id": "tiv-fcfe",
+   "topic": "bisnis",
+   "subj": "invest",
+   "g": "S",
+   "tags": [
+    "cfa",
+    "cfa2"
+   ],
+   "cl": "b",
+   "vars": {
+    "FF": [
+     50000000000,
+     900000000000,
+     1000000000
+    ],
+    "I": [
+     5000000000,
+     100000000000,
+     1000000000
+    ],
+    "TX": {
+     "pick": [
+      0.22,
+      0.2,
+      0.25
+     ]
+    },
+    "NB": [
+     -50000000000,
+     150000000000,
+     1000000000
+    ]
+   },
+   "sc": "FCFF {CLIENT} tahun ini {FF|rp}. Beban bunga {I|rp}, tarif pajak {TX|pct}, dan pinjaman neto (net borrowing) {NB|rp}.",
+   "q": "Berapa FCFE?",
+   "ans": {
+    "e": "FF-I*(1-TX)+NB"
+   },
+   "wr": [
+    {
+     "e": "FF-I+NB",
+     "fb": "Bunga dikurangkan setelah pajak."
+    },
+    {
+     "e": "FF-I*(1-TX)-NB",
+     "fb": "Pinjaman neto ditambahkan."
+    },
+    {
+     "e": "FF+NB",
+     "fb": "Bunga setelah pajak harus dikurangkan."
+    }
+   ],
+   "ex": "FCFE = FCFF − bunga × (1 − t) + pinjaman neto = {FF|rp} − {I|rp} × (1 − {TX|pct}) + {NB|rp} = {FF-I*(1-TX)+NB|rp}.",
+   "basis": [
+    "CFA Program Curriculum — Equity Valuation"
+   ],
+   "regs": []
+  },
+  {
+   "id": "tiv-mm",
+   "topic": "bisnis",
+   "subj": "invest",
+   "g": "S",
+   "tags": [
+    "cfa",
+    "cfa2"
+   ],
+   "cl": "b",
+   "vars": {
+    "VU": [
+     100000000000,
+     5000000000000,
+     10000000000
+    ],
+    "D": [
+     20000000000,
+     2000000000000,
+     10000000000
+    ],
+    "TX": {
+     "pick": [
+      0.22,
+      0.25,
+      0.3
+     ]
+    }
+   },
+   "when": "D<VU",
+   "sc": "Nilai {CLIENT} tanpa utang {VU|rp}. Perusahaan menerbitkan utang permanen {D|rp}; tarif pajak {TX|pct}.",
+   "q": "Berapa nilai perusahaan berutang menurut MM dengan pajak?",
+   "ans": {
+    "e": "VU+TX*D"
+   },
+   "wr": [
+    {
+     "e": "VU",
+     "fb": "Ada nilai tambah dari interest tax shield."
+    },
+    {
+     "e": "VU+D",
+     "fb": "Yang ditambahkan hanya t × D."
+    },
+    {
+     "e": "VU*(1-TX)",
+     "fb": "Tarif pajak tidak mengurangi nilai unlevered seperti itu."
+    }
+   ],
+   "ex": "VL = VU + t × D = {VU|rp} + {TX|pct} × {D|rp} = {VU+TX*D|rp}.",
+   "basis": [
+    "Modigliani & Miller (1963)"
+   ],
+   "regs": []
+  },
+  {
+   "id": "tiv-portsd",
+   "topic": "bisnis",
+   "subj": "invest",
+   "g": "A",
+   "tags": [
+    "cfa",
+    "cfa1"
+   ],
+   "cl": "b",
+   "vars": {
+    "W": [
+     0.1,
+     0.9,
+     0.05
+    ],
+    "S1": [
+     0.08,
+     0.35,
+     0.01
+    ],
+    "S2": [
+     0.05,
+     0.3,
+     0.01
+    ],
+    "RH": {
+     "pick": [
+      -0.5,
+      -0.2,
+      0,
+      0.3,
+      0.6
+     ]
+    }
+   },
+   "let": {
+    "V": "W*W*S1*S1+(1-W)*(1-W)*S2*S2+2*W*(1-W)*RH*S1*S2"
+   },
+   "sc": "Portofolio berisi {W|pct} saham (deviasi standar {S1|pct}) dan sisanya obligasi (deviasi standar {S2|pct}). Korelasi keduanya {RH|d2}.",
+   "q": "Berapa deviasi standar portofolio?",
+   "ans": {
+    "e": "sqrt(V)",
+    "fmt": "pct"
+   },
+   "wr": [
+    {
+     "e": "W*S1+(1-W)*S2",
+     "fmt": "pct",
+     "fb": "Rata-rata tertimbang deviasi standar hanya benar bila korelasi = 1."
+    },
+    {
+     "e": "V",
+     "fmt": "pct",
+     "fb": "Itu varians; ambil akar kuadratnya."
+    },
+    {
+     "e": "sqrt(W*W*S1*S1+(1-W)*(1-W)*S2*S2+2*W*(1-W)*S1*S2)",
+     "fmt": "pct",
+     "fb": "Korelasi harus dikalikan pada suku kovarians."
+    }
+   ],
+   "ex": "σp = √(w₁²σ₁² + w₂²σ₂² + 2w₁w₂ρσ₁σ₂) = {sqrt(V)|pct}. Diversifikasi menurunkan risiko bila korelasi < 1.",
+   "basis": [
+    "CFA Program Curriculum — Portfolio Management"
+   ],
+   "regs": []
+  },
+  {
+   "id": "tiv-modur",
+   "topic": "bisnis",
+   "subj": "invest",
+   "g": "A",
+   "tags": [
+    "cfa",
+    "cfa1"
+   ],
+   "cl": "b",
+   "vars": {
+    "P": [
+     900000,
+     1100000,
+     10000
+    ],
+    "DM": [
+     2,
+     12,
+     0.5
+    ],
+    "BP": {
+     "pick": [
+      25,
+      50,
+      75,
+      100,
+      150
+     ]
+    }
+   },
+   "sc": "Obligasi seharga {P|rp} per lembar memiliki modified duration {DM|d2}. Yield naik {BP} basis poin.",
+   "q": "Perkiraan perubahan harga per lembar?",
+   "ans": {
+    "e": "round(-DM*BP/10000*P)"
+   },
+   "wr": [
+    {
+     "e": "round(-DM*BP/100*P)",
+     "fb": "1 basis poin = 0,01%; bagi 10.000."
+    },
+    {
+     "e": "round(DM*BP/10000*P)",
+     "fb": "Harga obligasi turun saat yield naik."
+    },
+    {
+     "e": "round(-BP/10000*P)",
+     "fb": "Kalikan dengan modified duration."
+    }
+   ],
+   "ex": "ΔP ≈ −Dmod × Δy × P = −{DM|d2} × {BP/10000|pct} × {P|rp} = {round(-DM*BP/10000*P)|rp}.",
+   "basis": [
+    "CFA Program Curriculum — Fixed Income"
+   ],
+   "regs": []
+  },
+  {
+   "id": "twr-struktur",
+   "topic": "softskill",
+   "g": "C",
+   "tags": [
+    "write"
+   ],
+   "cl": "b",
+   "regs": [],
+   "vars": {
+    "K": {
+     "pick": [
+      {
+       "n": "isu, aturan, penerapan, kesimpulan",
+       "c": "IRAC"
+      },
+      {
+       "n": "kesimpulan di awal, lalu alasan dan detail",
+       "c": "Piramida terbalik (BLUF)"
+      },
+      {
+       "n": "situasi, komplikasi, pertanyaan, jawaban",
+       "c": "SCQA"
+      },
+      {
+       "n": "fakta, asumsi, dan batasan lingkup opini",
+       "c": "Klausul fakta & asumsi"
+      },
+      {
+       "n": "satu halaman berisi rekomendasi dan dampak angka untuk direksi",
+       "c": "Ringkasan eksekutif"
+      }
+     ]
+    }
+   },
+   "sc": "Mentor menulis di papan: \"{K.n}\".",
+   "q": "Itu struktur atau bagian tulisan apa?",
+   "ans": {
+    "t": "{K.c}"
+   },
+   "pool": "K.c",
+   "ex": "IRAC untuk opini hukum/pajak, BLUF untuk memo sibuk, SCQA untuk proposal, klausul fakta & asumsi untuk melindungi opini, ringkasan eksekutif untuk direksi.",
+   "basis": [
+    "Business & legal writing"
+   ]
+  },
+  {
+   "id": "twr-keberatan",
+   "topic": "softskill",
+   "g": "B",
+   "tags": [
+    "write"
+   ],
+   "cl": "b",
+   "regs": [],
+   "vars": {
+    "K": {
+     "pick": [
+      {
+       "n": "surat keberatan ditulis dalam bahasa Inggris",
+       "c": "Harus dalam bahasa Indonesia"
+      },
+      {
+       "n": "satu surat keberatan untuk dua SKPKB yang berbeda",
+       "c": "Satu keberatan untuk satu surat ketetapan"
+      },
+      {
+       "n": "tidak mencantumkan jumlah pajak menurut Wajib Pajak",
+       "c": "Harus mencantumkan jumlah pajak menurut WP disertai alasan"
+      },
+      {
+       "n": "diajukan 4 bulan setelah SKP dikirim tanpa keadaan kahar",
+       "c": "Melewati batas 3 bulan sejak SKP dikirim"
+      },
+      {
+       "n": "ditandatangani staf tanpa Surat Kuasa Khusus",
+       "c": "Harus ditandatangani WP atau kuasa ber-SKK"
+      }
+     ]
+    }
+   },
+   "sc": "Draf surat keberatan dari staf junior: {K.n}.",
+   "q": "Masalah formal draf itu adalah…",
+   "ans": {
+    "t": "{K.c}"
+   },
+   "pool": "K.c",
+   "ex": "Keberatan diajukan tertulis dalam bahasa Indonesia, satu keberatan untuk satu ketetapan, mencantumkan jumlah pajak menurut WP dengan alasannya, paling lambat 3 bulan sejak SKP dikirim, dan ditandatangani WP atau kuasanya dengan Surat Kuasa Khusus.",
+   "basis": [
+    "UU KUP Pasal 25 ayat (1)-(3)",
+    "PMK 44/2026 Pasal 7"
+   ]
+  },
+  {
+   "id": "tcl-nps",
+   "topic": "softskill",
+   "g": "C",
+   "tags": [
+    "client"
+   ],
+   "cl": "b",
+   "regs": [],
+   "vars": {
+    "PR": [
+     30,
+     80,
+     1
+    ],
+    "DT": [
+     0,
+     30,
+     1
+    ]
+   },
+   "when": "PR+DT<=100&&DT>0",
+   "sc": "Survei kepuasan klien kantormu: {PR}% promotor, {DT}% detraktor, sisanya pasif.",
+   "q": "Berapa Net Promoter Score?",
+   "ans": {
+    "e": "PR-DT",
+    "fmt": "n"
+   },
+   "wr": [
+    {
+     "e": "PR",
+     "fmt": "n",
+     "fb": "Kurangi persentase detraktor."
+    },
+    {
+     "e": "PR+DT",
+     "fmt": "n",
+     "fb": "Detraktor mengurangi skor."
+    },
+    {
+     "e": "100-DT",
+     "fmt": "n",
+     "fb": "Kelompok pasif tidak dihitung sebagai promotor."
+    }
+   ],
+   "ex": "NPS = % promotor − % detraktor = {PR} − {DT} = {PR-DT}.",
+   "basis": [
+    "Reichheld (2003), Net Promoter Score"
+   ]
+  },
+  {
+   "id": "tcl-etis",
+   "topic": "softskill",
+   "g": "C",
+   "tags": [
+    "client"
+   ],
+   "cl": "b",
+   "regs": [],
+   "vars": {
+    "K": {
+     "pick": [
+      {
+       "n": "Klien meminta pekerjaan tambahan di luar engagement letter.",
+       "c": "Membuat addendum lingkup dan fee"
+      },
+      {
+       "n": "Calon klien masih memakai konsultan lain.",
+       "c": "Memastikan kuasa lama dicabut sebelum menerima"
+      },
+      {
+       "n": "Kantor ingin menambah klien tanpa melanggar Kode Etik.",
+       "c": "Edukasi lewat artikel, seminar, dan rujukan"
+      },
+      {
+       "n": "Klien marah karena SKPKB-nya besar.",
+       "c": "Mendengarkan, mengakui, lalu menjelaskan opsi"
+      },
+      {
+       "n": "Ada calon klien baru yang ingin segera dilayani.",
+       "c": "Memeriksa benturan kepentingan dan identitas klien"
+      },
+      {
+       "n": "Klien menuntut janji bandingnya pasti menang.",
+       "c": "Mengelola ekspektasi: hasil tidak dijamin"
+      }
+     ]
+    }
+   },
+   "sc": "{K.n}",
+   "q": "Langkah relasi klien yang tepat adalah…",
+   "ans": {
+    "t": "{K.c}"
+   },
+   "pool": "K.c",
+   "ex": "Relasi klien yang sehat: lingkup tertulis, cek konflik sebelum menerima klien, promosi edukatif (bukan iklan semata atau merebut klien), empati saat klien emosi, dan ekspektasi realistis.",
+   "basis": [
+    "Client relationship management",
+    "Kode Etik IKPI Pasal 4-6"
+   ]
+  },
+  {
+   "id": "tld-situasi",
+   "topic": "softskill",
+   "g": "B",
+   "tags": [
+    "lead"
+   ],
+   "cl": "b",
+   "regs": [],
+   "vars": {
+    "K": {
+     "pick": [
+      {
+       "n": "Staf baru, antusias, tetapi belum terampil.",
+       "c": "Directing (mengarahkan)"
+      },
+      {
+       "n": "Staf mulai terampil tetapi kehilangan motivasi.",
+       "c": "Coaching (membimbing)"
+      },
+      {
+       "n": "Staf terampil tetapi ragu-ragu mengambil keputusan.",
+       "c": "Supporting (mendukung)"
+      },
+      {
+       "n": "Staf terampil dan percaya diri.",
+       "c": "Delegating (mendelegasikan)"
+      }
+     ]
+    }
+   },
+   "sc": "Tim pajakmu: {K.n}",
+   "q": "Gaya kepemimpinan situasional yang paling cocok adalah…",
+   "ans": {
+    "t": "{K.c}"
+   },
+   "pool": "K.c",
+   "ex": "Model Hersey–Blanchard: arahkan yang baru dan belum terampil, bimbing yang mulai terampil tapi turun motivasi, dukung yang terampil tapi ragu, dan delegasikan kepada yang terampil serta percaya diri.",
+   "basis": [
+    "Hersey & Blanchard, Situational Leadership"
+   ]
+  },
+  {
+   "id": "tld-raci",
+   "topic": "softskill",
+   "g": "C",
+   "tags": [
+    "lead"
+   ],
+   "cl": "b",
+   "regs": [],
+   "vars": {
+    "K": {
+     "pick": [
+      {
+       "n": "pihak yang mengerjakan tugas",
+       "c": "Responsible"
+      },
+      {
+       "n": "pihak pemegang keputusan akhir (hanya satu orang)",
+       "c": "Accountable"
+      },
+      {
+       "n": "pihak yang dimintai masukan sebelum keputusan",
+       "c": "Consulted"
+      },
+      {
+       "n": "pihak yang cukup diberi tahu hasilnya",
+       "c": "Informed"
+      }
+     ]
+    }
+   },
+   "sc": "Matriks RACI proyek pemeriksaan klien: {K.n}.",
+   "q": "Peran itu disebut…",
+   "ans": {
+    "t": "{K.c}"
+   },
+   "pool": "K.c",
+   "ex": "RACI: Responsible mengerjakan, Accountable memutuskan (satu orang per tugas), Consulted dimintai pendapat, Informed diberi tahu.",
+   "basis": [
+    "Manajemen proyek — RACI"
+   ]
+  },
+  {
+   "id": "tld-eisen",
+   "topic": "softskill",
+   "g": "C",
+   "tags": [
+    "lead"
+   ],
+   "cl": "b",
+   "regs": [],
+   "vars": {
+    "K": {
+     "pick": [
+      {
+       "n": "tenggat banding besok pagi",
+       "c": "Kerjakan sekarang (penting & mendesak)"
+      },
+      {
+       "n": "menyusun rencana pengembangan tim tahun depan",
+       "c": "Jadwalkan (penting, tidak mendesak)"
+      },
+      {
+       "n": "telepon vendor yang bisa ditangani staf",
+       "c": "Delegasikan (mendesak, tidak penting)"
+      },
+      {
+       "n": "menggulir media sosial tanpa tujuan",
+       "c": "Hapus (tidak penting, tidak mendesak)"
+      }
+     ]
+    }
+   },
+   "sc": "Daftar pekerjaanmu: {K.n}.",
+   "q": "Menurut matriks Eisenhower, tindakannya…",
+   "ans": {
+    "t": "{K.c}"
+   },
+   "pool": "K.c",
+   "ex": "Matriks Eisenhower: penting & mendesak dikerjakan sekarang, penting tapi tidak mendesak dijadwalkan, mendesak tapi tidak penting didelegasikan, sisanya dihapus.",
+   "basis": [
+    "Matriks Eisenhower"
+   ]
+  },
+  {
+   "id": "tct-fallacy",
+   "topic": "softskill",
+   "g": "C",
+   "tags": [
+    "critical"
+   ],
+   "cl": "b",
+   "regs": [],
+   "vars": {
+    "K": {
+     "pick": [
+      {
+       "n": "\"Pendapatmu salah karena kamu masih junior.\"",
+       "c": "Ad hominem"
+      },
+      {
+       "n": "\"Kalau tidak setuju skema ini, berarti kamu mendukung pengemplang pajak.\"",
+       "c": "False dilemma"
+      },
+      {
+       "n": "\"Proyek ini sudah menghabiskan Rp2 miliar, jadi harus diteruskan.\"",
+       "c": "Sunk cost fallacy"
+      },
+      {
+       "n": "\"Penjualan es krim naik bersama kasus tenggelam, jadi es krim menyebabkan tenggelam.\"",
+       "c": "Korelasi dianggap kausalitas"
+      },
+      {
+       "n": "\"Semua orang memakai skema ini, jadi pasti aman.\"",
+       "c": "Bandwagon"
+      },
+      {
+       "n": "Hanya mencari data yang mendukung kesimpulan awal.",
+       "c": "Confirmation bias"
+      }
+     ]
+    }
+   },
+   "sc": "Dalam rapat tim muncul argumen: {K.n}",
+   "q": "Kesalahan berpikir apa itu?",
+   "ans": {
+    "t": "{K.c}"
+   },
+   "pool": "K.c",
+   "ex": "Ad hominem menyerang orang, false dilemma menyempitkan pilihan, sunk cost terpaku pada biaya yang sudah keluar, korelasi bukan kausalitas, bandwagon ikut-ikutan, confirmation bias memilih data yang cocok saja.",
+   "basis": [
+    "Critical thinking — logical fallacies"
+   ]
+  },
+  {
+   "id": "tct-mece",
+   "topic": "softskill",
+   "g": "B",
+   "tags": [
+    "critical"
+   ],
+   "cl": "b",
+   "regs": [],
+   "vars": {
+    "K": {
+     "pick": [
+      {
+       "n": "kategori \"biaya tetap\" dan \"biaya sewa\" dipakai bersamaan",
+       "c": "Tidak MECE: kategori tumpang tindih"
+      },
+      {
+       "n": "pendapatan hanya dibagi \"domestik\" tanpa \"ekspor\"",
+       "c": "Tidak MECE: belum mencakup semua"
+      },
+      {
+       "n": "jenis Wajib Pajak dibagi \"orang pribadi\" dan \"badan\"",
+       "c": "MECE"
+      },
+      {
+       "n": "kategori \"PPN\" dan \"pajak tidak langsung\" dipakai sejajar",
+       "c": "Tidak MECE: kategori tumpang tindih"
+      },
+      {
+       "n": "tahun pajak dibagi Januari–Juni dan Juli–Desember",
+       "c": "MECE"
+      }
+     ]
+    }
+   },
+   "sc": "Issue tree analisis klien: {K.n}.",
+   "q": "Penilaian prinsip MECE-nya…",
+   "ans": {
+    "t": "{K.c}"
+   },
+   "pool": "K.c",
+   "ex": "MECE = mutually exclusive (tidak tumpang tindih) dan collectively exhaustive (mencakup semua kemungkinan).",
+   "basis": [
+    "Minto, The Pyramid Principle"
+   ]
+  },
+  {
+   "id": "teq-goleman",
+   "topic": "softskill",
+   "g": "C",
+   "tags": [
+    "eq"
+   ],
+   "cl": "b",
+   "regs": [],
+   "vars": {
+    "K": {
+     "pick": [
+      {
+       "n": "mengenali emosi sendiri dan dampaknya pada keputusan",
+       "c": "Self-awareness"
+      },
+      {
+       "n": "menahan reaksi impulsif saat ditekan pemeriksa",
+       "c": "Self-regulation"
+      },
+      {
+       "n": "memahami perasaan klien yang panik",
+       "c": "Empati"
+      },
+      {
+       "n": "membangun hubungan dan meredakan konflik tim",
+       "c": "Social skills"
+      },
+      {
+       "n": "tetap bersemangat mengejar tujuan jangka panjang",
+       "c": "Motivasi"
+      }
+     ]
+    }
+   },
+   "sc": "Pelatih kecerdasan emosi bertanya: \"{K.n}\" — komponen apa itu?",
+   "q": "Komponen kecerdasan emosional menurut Goleman…",
+   "ans": {
+    "t": "{K.c}"
+   },
+   "pool": "K.c",
+   "ex": "Goleman: self-awareness, self-regulation, motivasi, empati, dan social skills.",
+   "basis": [
+    "Goleman (1995), Emotional Intelligence"
+   ]
+  },
+  {
+   "id": "teq-napas",
+   "topic": "softskill",
+   "g": "C",
+   "tags": [
+    "eq"
+   ],
+   "cl": "b",
+   "regs": [],
+   "vars": {
+    "N": [
+     3,
+     6,
+     1
+    ],
+    "K": [
+     3,
+     10,
+     1
+    ]
+   },
+   "sc": "Sebelum sidang, kamu berlatih pernapasan kotak: tarik napas {N} detik, tahan {N}, embuskan {N}, tahan {N}.",
+   "q": "Berapa detik untuk {K} siklus?",
+   "ans": {
+    "e": "4*N*K",
+    "fmt": "n"
+   },
+   "wr": [
+    {
+     "e": "N*K",
+     "fmt": "n",
+     "fb": "Satu siklus terdiri dari empat fase."
+    },
+    {
+     "e": "2*N*K",
+     "fmt": "n",
+     "fb": "Ada dua fase menahan napas."
+    },
+    {
+     "e": "4*N",
+     "fmt": "n",
+     "fb": "Itu satu siklus saja."
+    }
+   ],
+   "ex": "Satu siklus = 4 × {N} = {4*N} detik; {K} siklus = {4*N*K} detik.",
+   "basis": [
+    "Teknik box breathing"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "f-k44-pihak",
+   "topic": "kup_pp",
+   "g": "B",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "kuasa"
+   ],
+   "src": "PMK 44/2026 Pasal 2 ayat (2)",
+   "f": "Wajib Pajak dapat menunjuk kuasa dengan Surat Kuasa Khusus. Pihak yang dapat ditunjuk: Konsultan Pajak, Pihak Lain (pemegang Surat Keterangan Terdaftar), dan Keluarga.",
+   "q": "Menurut PMK 44/2026, pihak yang dapat ditunjuk sebagai kuasa Wajib Pajak adalah…",
+   "o": [
+    "Konsultan Pajak, Pihak Lain ber-SKT, dan Keluarga",
+    "hanya Konsultan Pajak berizin",
+    "Konsultan Pajak dan advokat",
+    "siapa pun yang memegang sertifikat brevet"
+   ],
+   "a": 0,
+   "subj": "kuasa"
+  },
+  {
+   "id": "f-k44-keluarga",
+   "topic": "kup_pp",
+   "g": "B",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "kuasa"
+   ],
+   "src": "PMK 44/2026 Pasal 1 angka 5 dan Pasal 3 ayat (1)",
+   "f": "Keluarga adalah suami, istri, atau orang yang memiliki hubungan sedarah atau semenda sampai derajat kedua. Kuasa wajib berkompetensi perpajakan, kecuali Keluarga.",
+   "q": "Kuasa yang dikecualikan dari syarat kompetensi perpajakan adalah…",
+   "o": [
+    "Keluarga sampai derajat kedua",
+    "pensiunan pegawai DJP",
+    "lulusan D-III perpajakan",
+    "pegawai tetap Wajib Pajak"
+   ],
+   "a": 0,
+   "subj": "kuasa"
+  },
+  {
+   "id": "f-k44-kompeten",
+   "topic": "kup_pp",
+   "g": "B",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "kuasa"
+   ],
+   "src": "PMK 44/2026 Pasal 3 ayat (3)-(4)",
+   "f": "Konsultan Pajak dianggap kompeten bila memiliki Izin Konsultan Pajak; Pihak Lain dianggap kompeten bila memiliki Surat Keterangan Terdaftar.",
+   "q": "Pihak Lain dianggap memiliki kompetensi perpajakan sebagai kuasa apabila memiliki…",
+   "o": [
+    "Surat Keterangan Terdaftar",
+    "sertifikat brevet A dan B",
+    "surat rekomendasi KPP",
+    "kartu anggota asosiasi"
+   ],
+   "a": 0,
+   "subj": "kuasa"
+  },
+  {
+   "id": "f-k44-pensiun",
+   "topic": "kup_pp",
+   "g": "A",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "kuasa"
+   ],
+   "src": "PMK 44/2026 Pasal 5 ayat (1)",
+   "f": "Pensiunan PNS Kementerian Keuangan dapat menjadi kuasa (Pihak Lain) setelah lewat 5 tahun sejak tanggal pensiun dan tidak pernah dijatuhi hukuman disiplin berat atas pelanggaran tertentu, seperti menerima hadiah atau menyalahgunakan wewenang.",
+   "q": "Pensiunan PNS Kementerian Keuangan baru dapat menjadi kuasa setelah melewati…",
+   "o": [
+    "5 tahun sejak tanggal pensiun",
+    "2 tahun sejak tanggal pensiun",
+    "1 tahun sejak tanggal pensiun",
+    "10 tahun sejak tanggal pensiun"
+   ],
+   "a": 0,
+   "subj": "kuasa"
+  },
+  {
+   "id": "f-k44-skk",
+   "topic": "kup_pp",
+   "g": "B",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "kuasa"
+   ],
+   "src": "PMK 44/2026 Pasal 7 ayat (2)-(3)",
+   "f": "Surat Kuasa Khusus dibuat elektronik atau kertas; paling sedikit memuat identitas dan tanda tangan pemberi serta penerima kuasa, status kuasa, hak/kewajiban tertentu yang dikuasakan, dan masa berlakunya; bea meterainya harus lunas.",
+   "q": "Unsur yang wajib dimuat dalam Surat Kuasa Khusus menurut PMK 44/2026 adalah…",
+   "o": [
+    "masa berlaku Surat Kuasa Khusus",
+    "besarnya honorarium kuasa",
+    "nomor rekening bank kuasa",
+    "daftar klien lain milik kuasa"
+   ],
+   "a": 0,
+   "subj": "kuasa"
+  },
+  {
+   "id": "f-k44-satu",
+   "topic": "kup_pp",
+   "g": "B",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "kuasa"
+   ],
+   "src": "PMK 44/2026 Pasal 8",
+   "f": "Satu Surat Kuasa Khusus hanya berlaku untuk satu orang kuasa dan untuk hak/kewajiban tertentu yang tercantum. Kuasa tidak dapat melimpahkan kuasa yang diterimanya kepada orang lain.",
+   "q": "Seorang kuasa ingin menyerahkan kuasanya kepada rekan sekantor. Menurut PMK 44/2026…",
+   "o": [
+    "tidak boleh; kuasa tidak dapat dilimpahkan",
+    "boleh dengan pemberitahuan lisan",
+    "boleh bila rekan juga Konsultan Pajak",
+    "boleh dengan surat penunjukan"
+   ],
+   "a": 0,
+   "subj": "kuasa"
+  },
+  {
+   "id": "f-k44-tunjuk",
+   "topic": "kup_pp",
+   "g": "B",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "kuasa"
+   ],
+   "src": "PMK 44/2026 Pasal 13",
+   "f": "Kuasa boleh meminta pegawainya atau orang lain menyampaikan/menerima dokumen perpajakan tertentu dengan surat penunjukan dari seorang kuasa. Surat itu diserahkan setiap kali menyampaikan atau menerima dokumen.",
+   "q": "Agar stafnya dapat menyerahkan dokumen ke KPP, seorang kuasa menggunakan…",
+   "o": [
+    "surat penunjukan dari seorang kuasa",
+    "Surat Kuasa Khusus baru atas nama staf",
+    "surat tugas dari KPP",
+    "pelimpahan kuasa"
+   ],
+   "a": 0,
+   "subj": "kuasa"
+  },
+  {
+   "id": "f-k44-elek",
+   "topic": "kup_pp",
+   "g": "B",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "kuasa"
+   ],
+   "src": "PMK 44/2026 Pasal 7 ayat (6) dan (8)",
+   "f": "Surat Kuasa Khusus elektronik dianggap disampaikan kepada DJP pada saat selesai dibuat. Bila kuasa meliputi pelaksanaan hak secara elektronik, Wajib Pajak memberi persetujuan akses Portal Wajib Pajak kepada kuasa.",
+   "q": "Surat Kuasa Khusus elektronik dianggap telah disampaikan kepada DJP pada saat…",
+   "o": [
+    "surat kuasa selesai dibuat",
+    "diterima KPP tiga hari kemudian",
+    "ditandatangani pejabat KPP",
+    "kuasa mengunggah ulang dokumennya"
+   ],
+   "a": 0,
+   "subj": "kuasa"
+  },
+  {
+   "id": "f-k44-kelas",
+   "topic": "kup_pp",
+   "g": "A",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "kuasa"
+   ],
+   "src": "PMK 44/2026 Pasal 9 ayat (1)",
+   "f": "Kuasa wajib mematuhi peraturan perpajakan, menjunjung integritas dan etika, menjaga kerahasiaan Wajib Pajak, serta bertindak sesuai klasifikasi Izin Konsultan Pajak atau Surat Keterangan Terdaftar yang dimiliki.",
+   "q": "Kuasa berizin tingkat A mendampingi PT penanaman modal asing. Kewajiban yang dilanggar adalah…",
+   "o": [
+    "bertindak sesuai klasifikasi izin yang dimiliki",
+    "menjaga kerahasiaan Wajib Pajak",
+    "melunasi bea meterai",
+    "menyampaikan laporan kegiatan asosiasi"
+   ],
+   "a": 0,
+   "subj": "kuasa"
+  },
+  {
+   "id": "f-k44-halang",
+   "topic": "kup_pp",
+   "g": "A",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "kuasa"
+   ],
+   "src": "PMK 44/2026 Pasal 9 ayat (2)-(3)",
+   "f": "Kuasa dilarang menghalang-halangi pelaksanaan peraturan perpajakan, misalnya memberi keterangan menyesatkan, menolak memberi keterangan dalam pemeriksaan, menutup akses ruang atau data elektronik, tidak menyerahkan seluruh buku, atau menolak pemeriksaan.",
+   "q": "Tindakan kuasa berikut termasuk menghalang-halangi pelaksanaan peraturan perpajakan…",
+   "o": [
+    "menolak memberi keterangan dalam pemeriksaan yang dibuktikan berita acara",
+    "mengajukan keberatan atas SKPKB",
+    "meminta pembahasan akhir hasil pemeriksaan",
+    "meminta salinan berita acara"
+   ],
+   "a": 0,
+   "subj": "kuasa"
+  },
+  {
+   "id": "f-k44-akhir",
+   "topic": "kup_pp",
+   "g": "B",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "kuasa"
+   ],
+   "src": "PMK 44/2026 Pasal 10 ayat (1)",
+   "f": "Pemberian kuasa berakhir bila masa Surat Kuasa Khusus habis, Wajib Pajak mencabutnya, Izin Konsultan Pajak atau SKT dibekukan/dicabut, atau kuasa dipidana. Sejak itu akses Portal Wajib Pajak kuasa juga berakhir.",
+   "q": "Pemberian kuasa berakhir antara lain karena…",
+   "o": [
+    "Izin Konsultan Pajak kuasa dibekukan",
+    "kuasa pindah alamat kantor",
+    "Wajib Pajak berganti direktur",
+    "kuasa menerima klien baru"
+   ],
+   "a": 0,
+   "subj": "kuasa"
+  },
+  {
+   "id": "f-k44-cabut",
+   "topic": "kup_pp",
+   "g": "A",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "kuasa"
+   ],
+   "src": "PMK 44/2026 Pasal 11 ayat (4)-(5)",
+   "f": "Pencabutan Surat Kuasa Khusus berlaku sejak surat pencabutan diterima DJP dan tidak berlaku surut. Bila Wajib Pajak menunjuk kuasa baru untuk urusan yang sama, surat pencabutan disampaikan lebih dahulu.",
+   "q": "Wajib Pajak ingin mengganti kuasa untuk pemeriksaan PPN masa yang sama. Urutan yang benar adalah…",
+   "o": [
+    "sampaikan pencabutan kuasa lama, baru tunjuk kuasa baru",
+    "tunjuk kuasa baru; kuasa lama otomatis gugur",
+    "cukup beri tahu kuasa lama secara lisan",
+    "kedua kuasa boleh bertindak bersamaan"
+   ],
+   "a": 0,
+   "subj": "kuasa"
+  },
+  {
+   "id": "f-k44-transisi",
+   "topic": "kup_pp",
+   "g": "B",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "kuasa"
+   ],
+   "src": "PMK 44/2026 Pasal 16",
+   "f": "Selain Konsultan Pajak, pemegang sertifikat brevet atau ijazah perpajakan minimal D-III dari perguruan tinggi terakreditasi A masih dapat ditunjuk sebagai kuasa sampai 31 Desember 2026, dengan SKK kertas yang dilampiri fotokopi sertifikat/ijazah.",
+   "q": "Pemegang sertifikat brevet yang bukan Konsultan Pajak masih dapat ditunjuk sebagai kuasa sampai…",
+   "o": [
+    "31 Desember 2026",
+    "31 Desember 2025",
+    "30 Juni 2027",
+    "seterusnya tanpa batas"
+   ],
+   "a": 0,
+   "subj": "kuasa"
+  },
+  {
+   "id": "f-k44-tanggung",
+   "topic": "kup_pp",
+   "g": "C",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "kuasa"
+   ],
+   "src": "PMK 44/2026 Pasal 2 ayat (3)",
+   "f": "Meski menunjuk kuasa, Wajib Pajak tetap bertanggung jawab atas pelaksanaan hak dan pemenuhan kewajiban perpajakan yang dikuasakannya.",
+   "q": "Siapa yang tetap bertanggung jawab atas kewajiban perpajakan yang sudah dikuasakan?",
+   "o": [
+    "Wajib Pajak pemberi kuasa",
+    "kuasa sepenuhnya",
+    "Asosiasi Konsultan Pajak",
+    "KPP tempat terdaftar"
+   ],
+   "a": 0,
+   "subj": "kuasa"
+  },
+  {
+   "id": "f-k44-ganti",
+   "topic": "kup_pp",
+   "g": "B",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "kuasa"
+   ],
+   "src": "PMK 44/2026 Pasal 15 dan 17",
+   "f": "PMK 44/2026 mencabut PMK 229/PMK.03/2014. Surat Kuasa Khusus yang sudah disampaikan sebelum PMK ini berlaku tetap dapat digunakan.",
+   "q": "PMK 44/2026 menggantikan ketentuan kuasa sebelumnya, yaitu…",
+   "o": [
+    "PMK 229/PMK.03/2014",
+    "PMK 111/PMK.03/2014",
+    "PMK 81/2024",
+    "PP 50/2022"
+   ],
+   "a": 0,
+   "subj": "kuasa"
+  },
+  {
+   "id": "f-k55-kelas",
+   "topic": "etika",
+   "g": "A",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "ukpB",
+    "ukpC"
+   ],
+   "src": "PMK 55/2026 Pasal 4",
+   "f": "Izin tingkat A: orang pribadi, kecuali yang berdomisili di negara mitra P3B. Izin B: orang pribadi dan badan, kecuali PMA, BUT, serta orang pribadi/badan berdomisili di negara mitra P3B. Izin C: seluruh orang pribadi dan badan.",
+   "q": "Konsultan Pajak berizin tingkat B tidak boleh menangani klien…",
+   "o": [
+    "PT penanaman modal asing",
+    "PT dalam negeri skala menengah",
+    "orang pribadi pengusaha",
+    "CV keluarga"
+   ],
+   "a": 0,
+   "subj": "izinkp"
+  },
+  {
+   "id": "f-k55-syarat",
+   "topic": "etika",
+   "g": "B",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "ukpB",
+    "ukpC"
+   ],
+   "src": "PMK 55/2026 Pasal 5 ayat (2)",
+   "f": "Syarat Izin Konsultan Pajak antara lain: WNI, punya kompetensi (Surat Keterangan Kompetensi), lulus ujian profesi Konsultan Pajak dari Asosiasi, minimal S1, punya pengalaman kerja, punya NPWP, dan bukan pegawai pemerintah, lembaga negara, atau BUMN/BUMD.",
+   "q": "Selain Surat Keterangan Kompetensi, syarat Izin Konsultan Pajak menurut PMK 55/2026 adalah…",
+   "o": [
+    "lulus ujian profesi yang diselenggarakan Asosiasi Konsultan Pajak",
+    "lulus Brevet C",
+    "memiliki gelar magister",
+    "pernah menjadi pegawai DJP"
+   ],
+   "a": 0,
+   "subj": "izinkp"
+  },
+  {
+   "id": "f-k55-s1",
+   "topic": "etika",
+   "g": "C",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "ukpB",
+    "ukpC"
+   ],
+   "src": "PMK 55/2026 Pasal 5 ayat (2) huruf d",
+   "f": "Pendidikan paling rendah untuk memperoleh Izin Konsultan Pajak adalah sarjana/strata 1 atau setara.",
+   "q": "Pendidikan minimal untuk Izin Konsultan Pajak adalah…",
+   "o": [
+    "sarjana/strata 1 atau setara",
+    "Diploma III perpajakan",
+    "SMA sederajat",
+    "magister"
+   ],
+   "a": 0,
+   "subj": "izinkp"
+  },
+  {
+   "id": "f-k55-alam",
+   "topic": "etika",
+   "g": "B",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "ukpB",
+    "ukpC"
+   ],
+   "src": "PMK 55/2026 Pasal 5 ayat (3) huruf e",
+   "f": "Permohonan izin tingkat B butuh pengalaman minimal 1 tahun dan izin tingkat C minimal 2 tahun, dihitung akumulasi dalam 3 tahun terakhir, berupa keterlibatan jasa perpajakan atau pengurusan pajak badan.",
+   "q": "Pengalaman kerja minimal untuk permohonan izin tingkat C adalah…",
+   "o": [
+    "2 tahun, akumulasi dalam 3 tahun terakhir",
+    "1 tahun, akumulasi dalam 3 tahun terakhir",
+    "3 tahun berturut-turut",
+    "5 tahun"
+   ],
+   "a": 0,
+   "subj": "izinkp"
+  },
+  {
+   "id": "f-k55-skk",
+   "topic": "etika",
+   "g": "B",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "ukpB",
+    "ukpC"
+   ],
+   "src": "PMK 55/2026 Pasal 10 ayat (7)-(9)",
+   "f": "Surat Keterangan Kompetensi (A/B/C) diterbitkan Unit Pengelola uji kompetensi Kemenkeu, berlaku 3 tahun, dan diperpanjang dengan lulus ujian penyegaran yang diajukan paling cepat 1 bulan sebelum masa berlaku habis.",
+   "q": "Surat Keterangan Kompetensi berlaku selama…",
+   "o": [
+    "3 tahun dan diperpanjang lewat ujian penyegaran",
+    "seumur hidup",
+    "5 tahun tanpa perpanjangan",
+    "1 tahun dan wajib ujian ulang penuh"
+   ],
+   "a": 0,
+   "subj": "izinkp"
+  },
+  {
+   "id": "f-k55-naik",
+   "topic": "etika",
+   "g": "A",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "ukpB",
+    "ukpC"
+   ],
+   "src": "PMK 55/2026 Pasal 13 ayat (1)",
+   "f": "Peningkatan izin butuh praktik paling singkat 1 tahun untuk naik satu tingkat atau 2 tahun untuk naik dua tingkat sejak keputusan izin terakhir, ditambah SKK sesuai tingkat yang dimohon.",
+   "q": "Konsultan Pajak izin A yang ingin langsung meningkat ke izin C harus telah berpraktik paling singkat…",
+   "o": [
+    "2 tahun sejak keputusan izin terakhir",
+    "1 tahun sejak keputusan izin terakhir",
+    "3 tahun",
+    "6 bulan"
+   ],
+   "a": 0,
+   "subj": "izinkp"
+  },
+  {
+   "id": "f-k55-jasa",
+   "topic": "etika",
+   "g": "C",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "ukpB",
+    "ukpC"
+   ],
+   "src": "PMK 55/2026 Pasal 14",
+   "f": "Jasa Konsultan Pajak meliputi tax planning, tax due diligence, opini/konsultasi, pendampingan pemeriksaan dan pemeriksaan bukti permulaan, pendampingan penyidikan, beracara di Pengadilan Pajak, kuasa Wajib Pajak, serta penyusunan dokumen dan administrasi perpajakan.",
+   "q": "Yang termasuk jasa Konsultan Pajak menurut PMK 55/2026 adalah…",
+   "o": [
+    "uji tuntas pajak (tax due diligence)",
+    "opini audit atas laporan keuangan",
+    "penetapan surat ketetapan pajak",
+    "penerbitan faktur pajak atas nama klien"
+   ],
+   "a": 0,
+   "subj": "izinkp"
+  },
+  {
+   "id": "f-k55-kkp",
+   "topic": "etika",
+   "g": "A",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "ukpB",
+    "ukpC"
+   ],
+   "src": "PMK 55/2026 Pasal 16",
+   "f": "Kantor Konsultan Pajak berbentuk perseorangan, persekutuan perdata, firma, atau PT. Persekutuan/firma didirikan dan dikelola minimal 2 Konsultan Pajak, minimal 2/3 rekannya Konsultan Pajak, dan dipimpin Konsultan Pajak.",
+   "q": "Kantor Konsultan Pajak berbentuk firma wajib didirikan dan dikelola oleh…",
+   "o": [
+    "minimal 2 Konsultan Pajak dan ≥2/3 rekan adalah Konsultan Pajak",
+    "minimal 1 Konsultan Pajak",
+    "minimal 3 rekan apa pun profesinya",
+    "seluruh rekan wajib advokat"
+   ],
+   "a": 0,
+   "subj": "izinkp"
+  },
+  {
+   "id": "f-k55-nama",
+   "topic": "etika",
+   "g": "B",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "ukpB",
+    "ukpC"
+   ],
+   "src": "PMK 55/2026 Pasal 17",
+   "f": "KKP perseorangan memakai nama Konsultan Pajaknya. Firma memakai nama satu atau lebih rekan; bila rekan lebih banyak dari nama yang tercantum, ditambah frasa \"dan Rekan\".",
+   "q": "KKP firma dengan 5 rekan memakai nama 2 rekan saja. Nama kantornya wajib ditambah…",
+   "o": [
+    "frasa \"dan Rekan\"",
+    "frasa \"& Partners\"",
+    "kata \"Group\"",
+    "nomor izin di belakang nama"
+   ],
+   "a": 0,
+   "subj": "izinkp"
+  },
+  {
+   "id": "f-k55-izinkkp",
+   "topic": "etika",
+   "g": "A",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "ukpB",
+    "ukpC"
+   ],
+   "src": "PMK 55/2026 Pasal 15 dan 18",
+   "f": "Pendirian KKP wajib izin Menteri; mendirikan tanpa izin dikenai pembekuan Izin Konsultan Pajak. Syarat izin KKP antara lain dokumen pendirian, NPWP kantor, rancangan sistem pengendalian mutu, bukti domisili, dan bukti kepemilikan/sewa kantor.",
+   "q": "Salah satu dokumen yang wajib dimiliki untuk izin Kantor Konsultan Pajak adalah…",
+   "o": [
+    "rancangan sistem pengendalian mutu",
+    "laporan keuangan audit tiga tahun",
+    "rekomendasi KPP",
+    "sertifikat ISO 9001"
+   ],
+   "a": 0,
+   "subj": "izinkp"
+  },
+  {
+   "id": "f-k55-ubah",
+   "topic": "etika",
+   "g": "B",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "ukpB",
+    "ukpC"
+   ],
+   "src": "PMK 55/2026 Pasal 20",
+   "f": "Pemimpin KKP wajib melaporkan perubahan alamat, susunan rekan/pengurus, atau sistem pengendalian mutu paling lambat 30 hari sejak perubahan; pelanggarannya dikenai peringatan.",
+   "q": "Perubahan susunan rekan KKP wajib dilaporkan paling lambat…",
+   "o": [
+    "30 hari sejak perubahan",
+    "7 hari kerja",
+    "90 hari",
+    "akhir tahun berjalan"
+   ],
+   "a": 0,
+   "subj": "izinkp"
+  },
+  {
+   "id": "f-k55-anggota",
+   "topic": "etika",
+   "g": "B",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "ukpB",
+    "ukpC"
+   ],
+   "src": "PMK 55/2026 Pasal 24-25",
+   "f": "Konsultan Pajak wajib menjadi anggota Asosiasi Konsultan Pajak paling lama 30 hari kerja setelah izin diperoleh; pelanggarannya dikenai pembekuan izin 3 bulan, lalu pencabutan bila tetap tidak menjadi anggota.",
+   "q": "Kewajiban menjadi anggota Asosiasi Konsultan Pajak harus dipenuhi paling lama…",
+   "o": [
+    "30 hari kerja setelah izin diperoleh",
+    "6 bulan setelah izin diperoleh",
+    "sebelum ujian profesi",
+    "1 tahun setelah izin diperoleh"
+   ],
+   "a": 0,
+   "subj": "izinkp"
+  },
+  {
+   "id": "f-k55-skp",
+   "topic": "etika",
+   "g": "B",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "ukpB",
+    "ukpC"
+   ],
+   "src": "PMK 55/2026 Pasal 26 ayat (2)-(4)",
+   "f": "SKP PPL per tahun: izin A minimal 20 (16 terstruktur), izin B 30 (24 terstruktur), izin C 45 (36 terstruktur). Kewajiban berlaku mulai Januari tahun berikutnya setelah izin terbit; laporan realisasi PPL disampaikan paling lambat 31 Januari.",
+   "q": "SKP PPL minimal per tahun bagi Konsultan Pajak izin tingkat C adalah…",
+   "o": [
+    "45 SKP, minimal 36 SKP terstruktur",
+    "30 SKP, minimal 24 SKP terstruktur",
+    "20 SKP, minimal 16 SKP terstruktur",
+    "60 SKP tanpa syarat terstruktur"
+   ],
+   "a": 0,
+   "subj": "izinkp"
+  },
+  {
+   "id": "f-k55-lapth",
+   "topic": "etika",
+   "g": "B",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "ukpB",
+    "ukpC"
+   ],
+   "src": "PMK 55/2026 Pasal 28-29",
+   "f": "Laporan tahunan Konsultan Pajak (atau KKP tempatnya bekerja) disampaikan paling lambat 30 April tahun berikutnya. Isinya antara lain profil, tempat kerja, bukti penyampaian SPT, dan rincian jasa: klien, jenis jasa, periode, dan biaya.",
+   "q": "Laporan tahunan Konsultan Pajak wajib disampaikan paling lambat…",
+   "o": [
+    "30 April tahun berikutnya",
+    "31 Januari tahun berikutnya",
+    "31 Maret tahun berikutnya",
+    "30 Juni tahun berikutnya"
+   ],
+   "a": 0,
+   "subj": "izinkp"
+  },
+  {
+   "id": "f-k55-larang",
+   "topic": "etika",
+   "g": "A",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "ukpB",
+    "ukpC"
+   ],
+   "src": "PMK 55/2026 Pasal 30",
+   "f": "Konsultan Pajak dilarang memberi keterangan menyesatkan, menerima permintaan rekayasa, memberi imbalan kepada petugas pajak, menerima gratifikasi, memeras petugas atau klien, dan merangkap jabatan di lembaga pemerintah atau BUMN/BUMD. Dua larangan pertama dikenai pembekuan paling lama 2 tahun; sisanya pencabutan izin.",
+   "q": "Konsultan Pajak yang memberi imbalan kepada petugas pajak terkait kewajiban kliennya dikenai…",
+   "o": [
+    "pencabutan Izin Konsultan Pajak",
+    "peringatan",
+    "pembekuan izin 3 bulan",
+    "denda administrasi Rp1 juta"
+   ],
+   "a": 0,
+   "subj": "izinkp"
+  },
+  {
+   "id": "f-k55-wajib",
+   "topic": "etika",
+   "g": "A",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "ukpB",
+    "ukpC"
+   ],
+   "src": "PMK 55/2026 Pasal 24 ayat (1) dan (4)-(7)",
+   "f": "Konsultan Pajak wajib memberi jasa sesuai klasifikasi izin, mematuhi Kode Etik, mematuhi Standar Praktik, dan menjaga independensi. Melanggar klasifikasi: pembekuan 3 bulan; melanggar Kode Etik atau independensi: pembekuan paling lama 2 tahun; melanggar Standar Praktik: peringatan.",
+   "q": "Sanksi bagi Konsultan Pajak yang memberi jasa di luar klasifikasi izinnya adalah…",
+   "o": [
+    "pembekuan izin 3 bulan",
+    "pencabutan izin",
+    "peringatan",
+    "pembekuan izin 2 tahun"
+   ],
+   "a": 0,
+   "subj": "izinkp"
+  },
+  {
+   "id": "f-k55-berjenjang",
+   "topic": "etika",
+   "g": "A",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "ukpB",
+    "ukpC"
+   ],
+   "src": "PMK 55/2026 Pasal 39-41",
+   "f": "Sanksi administratif: peringatan, pembekuan, dan pencabutan, yang boleh dikenakan tidak berurutan. Peringatan paling banyak 3 kali dalam 5 tahun; bila tetap melanggar, izin dibekukan. Pembekuan paling banyak 3 kali dalam 5 tahun; bila tetap melanggar, izin dicabut.",
+   "q": "Konsultan Pajak yang sudah 3 kali diperingatkan dalam 5 tahun dan tetap melanggar akan dikenai…",
+   "o": [
+    "pembekuan izin",
+    "peringatan keempat",
+    "pencabutan izin langsung",
+    "teguran lisan"
+   ],
+   "a": 0,
+   "subj": "izinkp"
+  },
+  {
+   "id": "f-k55-cabut",
+   "topic": "etika",
+   "g": "B",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "ukpB",
+    "ukpC"
+   ],
+   "src": "PMK 55/2026 Pasal 42-43",
+   "f": "Konsultan Pajak yang izinnya dicabut tidak dapat mengajukan izin kembali dan SKK-nya tidak berlaku. Tersangka/terdakwa tindak pidana perpajakan dibekukan izinnya selama penyidikan/penuntutan; bila dipidana, izin dicabut.",
+   "q": "Akibat pencabutan Izin Konsultan Pajak antara lain…",
+   "o": [
+    "tidak dapat mengajukan izin kembali dan SKK tidak berlaku",
+    "dapat mengajukan lagi setelah 2 tahun",
+    "cukup mengikuti PPL tambahan",
+    "izin hanya berlaku di KPP tertentu"
+   ],
+   "a": 0,
+   "subj": "izinkp"
+  },
+  {
+   "id": "f-k55-cuti",
+   "topic": "etika",
+   "g": "A",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "ukpB",
+    "ukpC"
+   ],
+   "src": "PMK 55/2026 Pasal 45-46",
+   "f": "Penghentian pemberian jasa untuk sementara waktu butuh persetujuan Menteri, paling lama 5 tahun. Selama itu Konsultan Pajak dilarang memberi jasa dan menjadi pemimpin KKP, serta bebas PPL kecuali pada 1 tahun terakhir.",
+   "q": "Penghentian pemberian jasa sementara oleh Konsultan Pajak diberikan paling lama…",
+   "o": [
+    "5 tahun",
+    "1 tahun",
+    "2 tahun",
+    "10 tahun"
+   ],
+   "a": 0,
+   "subj": "izinkp"
+  },
+  {
+   "id": "f-k55-mundur",
+   "topic": "etika",
+   "g": "A",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "ukpB",
+    "ukpC"
+   ],
+   "src": "PMK 55/2026 Pasal 48",
+   "f": "Konsultan Pajak yang mengundurkan diri harus menyatakan akan menyimpan dokumen jasa paling singkat 10 tahun dan telah menyelesaikan kewajiban kepada klien. Permohonan ditolak bila sedang diperiksa atau izinnya sedang dibekukan.",
+   "q": "Dokumen terkait jasa yang diberikan wajib disimpan Konsultan Pajak yang mengundurkan diri paling singkat…",
+   "o": [
+    "10 tahun sejak pemberian jasa",
+    "5 tahun",
+    "3 tahun",
+    "sampai klien membubarkan usaha"
+   ],
+   "a": 0,
+   "subj": "izinkp"
+  },
+  {
+   "id": "f-k55-kerabat",
+   "topic": "etika",
+   "g": "A",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "ukpB",
+    "ukpC"
+   ],
+   "src": "PMK 55/2026 Pasal 5 ayat (2) huruf k dan Pasal 24 ayat (3)-(4)",
+   "f": "Pemohon izin menyatakan seluruh hubungan kekerabatan sedarah dan semenda sampai derajat pertama dengan pegawai unit kebijakan pajak. Kekerabatan yang memengaruhi integritas dalam melayani klien termasuk benturan kepentingan.",
+   "q": "Hubungan kekerabatan yang wajib dinyatakan pemohon Izin Konsultan Pajak adalah dengan pegawai unit kebijakan pajak sampai…",
+   "o": [
+    "derajat pertama, sedarah dan semenda",
+    "derajat ketiga",
+    "derajat kedua sedarah saja",
+    "tidak wajib dinyatakan"
+   ],
+   "a": 0,
+   "subj": "izinkp"
+  },
+  {
+   "id": "f-k55-pihaklain",
+   "topic": "etika",
+   "g": "B",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "ukpB",
+    "ukpC"
+   ],
+   "src": "PMK 55/2026 Pasal 51-52 dan 55",
+   "f": "Surat Keterangan Terdaftar bagi Pihak Lain diterbitkan bersamaan dengan SKK, klasifikasinya mengikuti SKK, dan berlaku 3 tahun. Sanksinya pembekuan atau pencabutan SKT.",
+   "q": "Surat Keterangan Terdaftar bagi Pihak Lain berlaku selama…",
+   "o": [
+    "3 tahun sejak diterbitkan",
+    "1 tahun",
+    "5 tahun",
+    "seumur hidup"
+   ],
+   "a": 0,
+   "subj": "izinkp"
+  },
+  {
+   "id": "f-k55-transisi",
+   "topic": "etika",
+   "g": "B",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "ukpB",
+    "ukpC"
+   ],
+   "src": "PMK 55/2026 Pasal 60-61",
+   "f": "Izin praktik lama (PMK 111/2014 jo. PMK 175/2022) tetap berlaku sebagai Izin Konsultan Pajak. Sertifikat Konsultan Pajak lama berlaku sebagai SKK paling lama 2 tahun. Ujian profesi oleh Asosiasi diselenggarakan paling lambat 31 Desember 2026.",
+   "q": "Izin praktik Konsultan Pajak yang terbit berdasarkan PMK 111/2014 setelah PMK 55/2026 berlaku…",
+   "o": [
+    "tetap berlaku sebagai Izin Konsultan Pajak",
+    "wajib diurus ulang dari awal",
+    "otomatis menjadi SKT",
+    "gugur 31 Desember 2026"
+   ],
+   "a": 0,
+   "subj": "izinkp"
+  },
+  {
+   "id": "f-k55-panitia",
+   "topic": "etika",
+   "g": "S",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "ukpB",
+    "ukpC"
+   ],
+   "src": "PMK 55/2026 Pasal 56-57",
+   "f": "Panitia penguatan profesionalisme Konsultan Pajak punya tim pengarah 7 orang: 4 pejabat Kemenkeu, 2 wakil asosiasi, dan 1 akademisi. Tugasnya menyusun pedoman Kode Etik dan Standar Praktik, standar kompetensi, serta kebijakan uji kompetensi dan PPL.",
+   "q": "Komposisi tim pengarah panitia penguatan profesionalisme Konsultan Pajak adalah…",
+   "o": [
+    "7 orang: 4 pejabat Kemenkeu, 2 wakil asosiasi, 1 akademisi",
+    "5 orang dari DJP",
+    "9 orang dari asosiasi",
+    "3 orang hakim pajak"
+   ],
+   "a": 0,
+   "subj": "izinkp"
+  },
+  {
+   "id": "f-k55-asosiasi",
+   "topic": "etika",
+   "g": "A",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "ukpB",
+    "ukpC"
+   ],
+   "src": "PMK 55/2026 Pasal 31-33",
+   "f": "Asosiasi Konsultan Pajak wajib terdaftar di Kemenkeu, berbadan hukum, punya program PPL serta Kode Etik dan Standar Praktik, menyelenggarakan ujian profesi, dan menyampaikan laporan kegiatan tahunan paling lambat 31 Januari.",
+   "q": "Pihak yang menyelenggarakan ujian profesi Konsultan Pajak menurut PMK 55/2026 adalah…",
+   "o": [
+    "Asosiasi Konsultan Pajak yang terdaftar",
+    "Direktorat Jenderal Pajak",
+    "Pengadilan Pajak",
+    "Ikatan Akuntan Indonesia"
+   ],
+   "a": 0,
+   "subj": "izinkp"
+  },
+  {
+   "id": "f-k55-pembina",
+   "topic": "etika",
+   "g": "A",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "ukpB",
+    "ukpC"
+   ],
+   "src": "PMK 55/2026 Pasal 1 angka 15 dan Pasal 2",
+   "f": "Pembinaan dan pengawasan Konsultan Pajak dilakukan Menteri melalui Direktur Jenderal yang membidangi sektor keuangan, profesi keuangan, dan kerja sama internasional, bukan melalui DJP.",
+   "q": "Menurut PMK 55/2026, Izin Konsultan Pajak diproses oleh…",
+   "o": [
+    "Direktur Jenderal yang membidangi sektor & profesi keuangan",
+    "Direktur Jenderal Pajak",
+    "Ketua Pengadilan Pajak",
+    "Ketua asosiasi"
+   ],
+   "a": 0,
+   "subj": "izinkp"
+  },
+  {
+   "id": "f-k55-proses",
+   "topic": "etika",
+   "g": "B",
+   "tags": [
+    "asosiasi",
+    "ukpA",
+    "ukpB",
+    "ukpC"
+   ],
+   "src": "PMK 55/2026 Pasal 22-23",
+   "f": "Permohonan izin, peningkatan izin, dan izin KKP yang lengkap diputus paling lama 5 hari kerja. Bila belum lengkap, kelengkapan diminta paling lama 5 hari kerja dan dipenuhi pemohon paling lama 30 hari kerja.",
+   "q": "Permohonan Izin Konsultan Pajak yang sudah lengkap dan benar ditetapkan paling lama…",
+   "o": [
+    "5 hari kerja sejak diterima",
+    "30 hari kerja",
+    "1 bulan",
+    "14 hari kalender"
+   ],
+   "a": 0,
+   "subj": "izinkp"
+  },
+  {
+   "id": "f-ke-tolak",
+   "topic": "etika",
+   "g": "C",
+   "tags": [
+    "asosiasi"
+   ],
+   "src": "Kode Etik IKPI (Kongres 2019) Pasal 4 (kewajiban angka 1)",
+   "f": "Konsultan Pajak wajib menolak memberi jasa yang di luar keahliannya atau bertentangan dengan hati nuraninya. Penolakan tidak boleh didasarkan pada SARA, gender, pandangan politik, atau status sosial.",
+   "q": "Alasan yang TIDAK boleh dipakai Konsultan Pajak untuk menolak klien adalah…",
+   "o": [
+    "agama atau suku calon klien",
+    "perkara di luar keahliannya",
+    "perkara bertentangan dengan hati nurani",
+    "perkara tanpa dasar hukum"
+   ],
+   "a": 0,
+   "subj": "kodeetik"
+  },
+  {
+   "id": "f-ke-rahasia",
+   "topic": "etika",
+   "g": "C",
+   "tags": [
+    "asosiasi"
+   ],
+   "src": "Kode Etik IKPI (Kongres 2019) Pasal 4 (kewajiban angka 4-5)",
+   "f": "Konsultan Pajak wajib merahasiakan informasi klien. Informasi hanya boleh dibuka atas persetujuan klien, perintah undang-undang, atau perintah pengadilan. Staf dan pihak yang membantu juga wajib menjaga kerahasiaan.",
+   "q": "Informasi klien boleh diungkapkan Konsultan Pajak apabila…",
+   "o": [
+    "ada persetujuan klien, perintah undang-undang, atau perintah pengadilan",
+    "wartawan memintanya untuk berita",
+    "calon klien lain ingin referensi",
+    "sudah lewat satu tahun"
+   ],
+   "a": 0,
+   "subj": "kodeetik"
+  },
+  {
+   "id": "f-ke-konflik",
+   "topic": "etika",
+   "g": "B",
+   "tags": [
+    "asosiasi"
+   ],
+   "src": "Kode Etik IKPI (Kongres 2019) Pasal 4 (kewajiban angka 7) dan Pasal 6 ayat (4)",
+   "f": "Konsultan Pajak wajib mengundurkan diri bila terjadi benturan kepentingan dan dilarang menerima penugasan yang mengandung benturan kepentingan.",
+   "q": "Konsultan Pajak yang menyadari ada benturan kepentingan di tengah penugasan wajib…",
+   "o": [
+    "mengundurkan diri dari penugasan",
+    "melanjutkan diam-diam",
+    "menaikkan fee",
+    "menyerahkan ke staf junior"
+   ],
+   "a": 0,
+   "subj": "kodeetik"
+  },
+  {
+   "id": "f-ke-jamin",
+   "topic": "etika",
+   "g": "C",
+   "tags": [
+    "asosiasi"
+   ],
+   "src": "Kode Etik IKPI (Kongres 2019) Pasal 4 (larangan angka 6)",
+   "f": "Konsultan Pajak dilarang menjamin kepastian hasil penyelesaian pekerjaan, misalnya menjanjikan banding pasti menang.",
+   "q": "Calon klien meminta jaminan bandingnya pasti menang. Sikap yang sesuai Kode Etik adalah…",
+   "o": [
+    "menjelaskan bahwa hasil tidak dapat dijamin",
+    "menjamin menang agar klien setuju",
+    "menjamin dengan fee berlipat",
+    "menjamin asal klien membayar di muka"
+   ],
+   "a": 0,
+   "subj": "kodeetik"
+  },
+  {
+   "id": "f-ke-pindah",
+   "topic": "etika",
+   "g": "C",
+   "tags": [
+    "asosiasi"
+   ],
+   "src": "Kode Etik IKPI (Kongres 2019) Pasal 4 (larangan angka 7) dan Pasal 5 (kewajiban angka 2)",
+   "f": "Konsultan Pajak dilarang membatasi kebebasan klien untuk pindah atau memilih konsultan lain, dan wajib menyerahkan dokumen milik klien ketika klien berpindah konsultan.",
+   "q": "Klien memutuskan pindah ke konsultan lain dan meminta dokumennya. Konsultan lama wajib…",
+   "o": [
+    "menyerahkan dokumen milik klien",
+    "menahan dokumen sampai klien kembali",
+    "meminta denda pindah",
+    "melaporkan klien ke KPP"
+   ],
+   "a": 0,
+   "subj": "kodeetik"
+  },
+  {
+   "id": "f-ke-ambil",
+   "topic": "etika",
+   "g": "B",
+   "tags": [
+    "asosiasi"
+   ],
+   "src": "Kode Etik IKPI (Kongres 2019) Pasal 5",
+   "f": "Sebelum menerima klien pindahan, Konsultan Pajak memastikan kuasa dari konsultan sebelumnya sudah dicabut, memberi tahu konsultan sebelumnya, dan mengingatkan klien melunasi kewajibannya kepada konsultan lama.",
+   "q": "Sebelum menerima penugasan dari klien pindahan, konsultan baru wajib…",
+   "o": [
+    "memastikan kuasa konsultan sebelumnya sudah dicabut",
+    "langsung bekerja tanpa pemberitahuan",
+    "meminta konsultan lama membayar ganti rugi",
+    "menolak semua klien pindahan"
+   ],
+   "a": 0,
+   "subj": "kodeetik"
+  },
+  {
+   "id": "f-ke-rebut",
+   "topic": "etika",
+   "g": "C",
+   "tags": [
+    "asosiasi"
+   ],
+   "src": "Kode Etik IKPI (Kongres 2019) Pasal 5 (larangan) dan Pasal 6 ayat (5)-(6)",
+   "f": "Konsultan Pajak dilarang merebut klien yang diketahui klien rekan seprofesi dan dilarang membujuk karyawan rekan seprofesi untuk pindah.",
+   "q": "Tindakan berikut dilarang Kode Etik terhadap rekan seprofesi…",
+   "o": [
+    "membujuk karyawan rekan seprofesi agar pindah",
+    "menghadiri seminar rekan",
+    "mengutip artikel rekan dengan sumber",
+    "merekomendasikan rekan untuk perkara di luar keahlian sendiri"
+   ],
+   "a": 0,
+   "subj": "kodeetik"
+  },
+  {
+   "id": "f-ke-iklan",
+   "topic": "etika",
+   "g": "C",
+   "tags": [
+    "asosiasi"
+   ],
+   "src": "Kode Etik IKPI (Kongres 2019) Pasal 6 ayat (7)-(8)",
+   "f": "Konsultan Pajak dilarang memasang iklan yang semata-mata bertujuan mencari klien, serta dilarang memasang papan nama yang ukuran atau bentuknya berlebihan.",
+   "q": "Cara promosi yang dilarang Kode Etik Konsultan Pajak adalah…",
+   "o": [
+    "iklan yang semata-mata untuk mencari klien",
+    "menulis artikel edukasi pajak",
+    "mengisi seminar umum",
+    "menerima rujukan dari klien lama"
+   ],
+   "a": 0,
+   "subj": "kodeetik"
+  },
+  {
+   "id": "f-ke-pinjam",
+   "topic": "etika",
+   "g": "B",
+   "tags": [
+    "asosiasi"
+   ],
+   "src": "Kode Etik IKPI (Kongres 2019) Pasal 6 ayat (2)",
+   "f": "Konsultan Pajak dilarang meminjamkan izinnya kepada pihak lain atau membiarkan orang yang bukan konsultan mencantumkan namanya, memasang papan nama, atau mengaku sebagai Konsultan Pajak.",
+   "q": "Seorang teman meminta nomor izinmu untuk dicantumkan di kantornya. Menurut Kode Etik…",
+   "o": [
+    "dilarang meminjamkan izin praktik",
+    "boleh asal diberi imbalan",
+    "boleh bila teman lulusan perpajakan",
+    "boleh untuk sementara"
+   ],
+   "a": 0,
+   "subj": "kodeetik"
+  },
+  {
+   "id": "f-ke-staf",
+   "topic": "etika",
+   "g": "C",
+   "tags": [
+    "asosiasi"
+   ],
+   "src": "Kode Etik IKPI (Kongres 2019) Pasal 6 ayat (3)",
+   "f": "Konsultan Pajak dilarang menugaskan karyawan yang tidak menguasai perpajakan untuk memberi nasihat atau menangani urusan perpajakan klien.",
+   "q": "Kode Etik melarang Konsultan Pajak menugaskan…",
+   "o": [
+    "karyawan yang tidak menguasai perpajakan untuk memberi nasihat pajak",
+    "staf senior untuk mereview draf",
+    "tim TP untuk analisis kesebandingan",
+    "admin untuk mengarsip dokumen"
+   ],
+   "a": 0,
+   "subj": "kodeetik"
+  },
+  {
+   "id": "f-ke-lepas",
+   "topic": "etika",
+   "g": "B",
+   "tags": [
+    "asosiasi"
+   ],
+   "src": "Kode Etik IKPI (Kongres 2019) Pasal 4 (larangan angka 4)",
+   "f": "Konsultan Pajak dilarang melepaskan tugas pada saat yang dapat merugikan klien secara tidak dapat diperbaiki, misalnya mundur sehari sebelum tenggat banding.",
+   "q": "Mundur dari penugasan sehari sebelum tenggat banding tanpa pengganti termasuk…",
+   "o": [
+    "melepas tugas pada saat yang merugikan klien",
+    "hak mutlak konsultan",
+    "kewajiban bila fee belum dibayar",
+    "pelaksanaan kerahasiaan klien"
+   ],
+   "a": 0,
+   "subj": "kodeetik"
+  },
+  {
+   "id": "f-ke-sanksi",
+   "topic": "etika",
+   "g": "B",
+   "tags": [
+    "asosiasi"
+   ],
+   "src": "Kode Etik IKPI (Kongres 2019) Pasal 7",
+   "f": "Sanksi pelanggaran Kode Etik: teguran tertulis biasa, teguran tertulis keras, pemberhentian sementara, dan pemberhentian tetap. Teradu berhak membela diri dan didampingi paling banyak 3 konsultan.",
+   "q": "Sanksi Kode Etik yang paling berat adalah…",
+   "o": [
+    "pemberhentian tetap dari keanggotaan",
+    "teguran tertulis keras",
+    "pemberhentian sementara",
+    "denda Rp10 juta"
+   ],
+   "a": 0,
+   "subj": "kodeetik"
+  },
+  {
+   "id": "f-ke-media",
+   "topic": "etika",
+   "g": "C",
+   "tags": [
+    "asosiasi"
+   ],
+   "src": "Kode Etik IKPI (Kongres 2019) Pasal 5 (kewajiban angka 6 dan larangan angka 4)",
+   "f": "Keberatan atas tindakan rekan seprofesi disampaikan tertulis kepada pengurus pusat bidang kode etik; Konsultan Pajak dilarang menyiarkannya di media massa.",
+   "q": "Kamu keberatan atas tindakan rekan seprofesi. Langkah yang sesuai Kode Etik adalah…",
+   "o": [
+    "menyampaikan keberatan tertulis ke pengurus pusat asosiasi",
+    "mengunggahnya di media sosial",
+    "memberi tahu klien-klien rekan",
+    "melapor ke wartawan"
+   ],
+   "a": 0,
+   "subj": "kodeetik"
+  },
+  {
+   "id": "f-ke-sidang",
+   "topic": "etika",
+   "g": "A",
+   "tags": [
+    "asosiasi"
+   ],
+   "src": "Kode Etik IKPI (Kongres 2019) Pasal 11-13",
+   "f": "Teradu diberi tahu paling lambat 14 hari sejak pengaduan diterima dan menjawab tertulis dalam 21 hari. Putusan majelis bersifat final dan mengikat; salinan putusan pemberhentian juga disampaikan ke DJP dan KPP setempat.",
+   "q": "Dalam pemeriksaan pelanggaran Kode Etik, jawaban tertulis teradu wajib diberikan dalam…",
+   "o": [
+    "21 hari",
+    "7 hari",
+    "30 hari",
+    "3 bulan"
+   ],
+   "a": 0,
+   "subj": "kodeetik"
+  },
+  {
+   "id": "f-ke-dasar",
+   "topic": "etika",
+   "g": "C",
+   "tags": [
+    "asosiasi"
+   ],
+   "src": "Kode Etik IKPI (Kongres 2019) Pasal 4 (kewajiban angka 6)",
+   "f": "Konsultan Pajak wajib menolak menangani perkara yang menurut keyakinannya tidak memiliki dasar hukum.",
+   "q": "Klien ingin banding tanpa dasar hukum apa pun hanya untuk menunda pembayaran. Konsultan sebaiknya…",
+   "o": [
+    "menolak karena perkara tidak memiliki dasar hukum",
+    "menerima dan menjamin menang",
+    "menerima dengan fee dua kali",
+    "menyerahkan ke staf"
+   ],
+   "a": 0,
+   "subj": "kodeetik"
+  },
+  {
+   "id": "f-ke-asn",
+   "topic": "etika",
+   "g": "C",
+   "tags": [
+    "asosiasi"
+   ],
+   "src": "Kode Etik IKPI (Kongres 2019) Pasal 4 (larangan angka 1) dan Pasal 6 ayat (1)",
+   "f": "Konsultan Pajak dilarang merangkap jabatan sebagai ASN atau pegawai BUMN/BUMD, kecuali di bidang riset, pengkajian, atau pendidikan. PMK 55/2026 juga melarang rangkap jabatan dengan sanksi pencabutan izin.",
+   "q": "Rangkap jabatan yang masih dikecualikan Kode Etik bagi Konsultan Pajak adalah di bidang…",
+   "o": [
+    "riset, pengkajian, atau pendidikan",
+    "pemeriksaan pajak",
+    "direksi BUMN",
+    "pejabat pemda"
+   ],
+   "a": 0,
+   "subj": "kodeetik"
+  },
+  {
+   "id": "f-pp34-bruto",
+   "topic": "pph_potput",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PP 34/2017 Pasal 4 ayat (2)",
+   "f": "Jumlah bruto sewa tanah/bangunan meliputi semua yang dibayar penyewa terkait tanah/bangunan, termasuk biaya perawatan, pemeliharaan, keamanan, service charge, dan fasilitas lain, baik perjanjiannya terpisah maupun disatukan.",
+   "q": "Penyewa ruang kantor membayar sewa dan service charge dalam perjanjian terpisah. Dasar PPh final 10% adalah…",
+   "o": [
+    "sewa ditambah service charge",
+    "sewa saja",
+    "service charge saja",
+    "sewa dikurangi service charge"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-pp34-bgs",
+   "topic": "pph_potput",
+   "g": "A",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PP 34/2017 Pasal 2 ayat (2)",
+   "f": "Penghasilan pemegang hak atas tanah dari investor Bangun Guna Serah (pembayaran berkala, bangunan yang diserahkan sebelum atau saat perjanjian berakhir, bagi hasil, dan denda) dikenai PPh final sewa tanah/bangunan.",
+   "q": "Denda keterlambatan dari investor Bangun Guna Serah kepada pemilik tanah dikenai…",
+   "o": [
+    "PPh final sewa tanah/bangunan 10%",
+    "PPh 23 15% sebagai bunga",
+    "bukan objek pajak",
+    "PPh 21"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-pp34-nilai",
+   "topic": "pph_potput",
+   "g": "A",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PP 34/2017 Pasal 4 ayat (4)",
+   "f": "Nilai bangunan yang diserahkan investor Bangun Guna Serah ditentukan berdasarkan nilai tertinggi antara nilai pasar dan NJOP bangunan.",
+   "q": "Nilai bangunan BGS yang menjadi dasar PPh final adalah…",
+   "o": [
+    "yang tertinggi antara nilai pasar dan NJOP",
+    "yang terendah antara nilai pasar dan NJOP",
+    "NJOP saja",
+    "nilai buku investor"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-pp34-inap",
+   "topic": "pph_potput",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PP 34/2017 Pasal 2 ayat (3) dan penjelasannya",
+   "f": "PPh final sewa tanah/bangunan tidak mencakup penghasilan dari jasa penginapan beserta akomodasinya, misalnya kamar, asrama mahasiswa, pondok pekerja, dan rumah kos.",
+   "q": "Penghasilan pemilik rumah kos dari penghuni bulanan…",
+   "o": [
+    "bukan objek PPh final sewa tanah/bangunan",
+    "dikenai PPh final 10%",
+    "dikenai PPh 23 2%",
+    "dikenai PPh final 2,5%"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-pp34-sendiri",
+   "topic": "pph_potput",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PP 34/2017 Pasal 3 ayat (2)-(3)",
+   "f": "Pemotong PPh sewa tanah/bangunan meliputi badan pemerintah, subjek pajak badan dalam negeri, penyelenggara kegiatan, BUT, KSO, perwakilan perusahaan luar negeri, dan orang pribadi yang ditunjuk. Bila penyewa bukan pemotong, pemilik membayar sendiri PPh-nya.",
+   "q": "Ruko disewakan kepada orang pribadi karyawan (bukan pemotong). PPh final sewa…",
+   "o": [
+    "disetor sendiri oleh pemilik ruko",
+    "dipotong oleh penyewa",
+    "tidak terutang",
+    "dipungut bank"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-pp34-sebagian",
+   "topic": "pph_potput",
+   "g": "C",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PP 34/2017 penjelasan Pasal 2 ayat (1)",
+   "f": "Persewaan sebagian bangunan, seperti teras, kamar dalam rumah, paviliun, atau kolam renang, juga termasuk objek PPh final sewa tanah/bangunan.",
+   "q": "Menyewakan paviliun rumah untuk kantor kecil dikenai…",
+   "o": [
+    "PPh final sewa tanah/bangunan 10%",
+    "PPh 23 2%",
+    "bukan objek pajak",
+    "PPh final 0,5%"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-pp34-mgmt",
+   "topic": "pph_potput",
+   "g": "A",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PP 34/2017 penjelasan Pasal 4 ayat (2)",
+   "f": "Fee yang dibayar pemilik gedung kepada pengelola gedung adalah imbalan jasa manajemen (PPh 23), bukan PPh final sewa. Namun service charge yang dibayar penyewa tetap termasuk bruto sewa milik pemilik gedung.",
+   "q": "Fee pengelolaan gedung dari pemilik kepada perusahaan pengelola dikenai…",
+   "o": [
+    "PPh 23 atas jasa manajemen",
+    "PPh final sewa 10%",
+    "bukan objek pajak",
+    "PPh final konstruksi"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-pp34-ganti",
+   "topic": "pph_potput",
+   "g": "C",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PP 34/2017 Pasal 6-7",
+   "f": "PP 34/2017 berlaku 2 Januari 2018 dan mencabut PP 29/1996 jo. PP 5/2002 tentang pembayaran PPh atas sewa tanah dan/atau bangunan.",
+   "q": "PP 34/2017 tentang PPh sewa tanah/bangunan mulai berlaku pada…",
+   "o": [
+    "2 Januari 2018",
+    "1 Januari 2017",
+    "6 September 2017",
+    "1 Juli 2018"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-pp9-integ",
+   "topic": "pph_potput",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PP 9/2022 Pasal 3 ayat (1) huruf d-e",
+   "f": "Pekerjaan konstruksi terintegrasi (gabungan perencanaan dan pembangunan, mis. EPC) dikenai PPh final 2,65% bila penyedia memiliki sertifikat badan usaha, dan 4% bila tidak.",
+   "q": "PPh final pekerjaan konstruksi terintegrasi oleh penyedia bersertifikat badan usaha adalah…",
+   "o": [
+    "2,65%",
+    "1,75%",
+    "3,5%",
+    "4%"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-pp9-konsul",
+   "topic": "pph_potput",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PP 9/2022 Pasal 3 ayat (1) huruf f-g",
+   "f": "Jasa konsultansi konstruksi dikenai PPh final 3,5% bila penyedia memiliki sertifikat badan usaha atau sertifikat kompetensi kerja perseorangan, dan 6% bila tidak.",
+   "q": "PPh final jasa konsultansi konstruksi oleh penyedia tanpa sertifikat adalah…",
+   "o": [
+    "6%",
+    "3,5%",
+    "4%",
+    "2,65%"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-pp9-kurs",
+   "topic": "pph_potput",
+   "g": "A",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PP 9/2022 Pasal 7 ayat (2)-(3)",
+   "f": "Keuntungan atau kerugian selisih kurs dari usaha jasa konstruksi termasuk nilai kontrak yang dikenai PPh final. Penghasilan di luar usaha jasa konstruksi dikenai tarif umum.",
+   "q": "Keuntungan selisih kurs atas termin proyek konstruksi diperlakukan sebagai…",
+   "o": [
+    "bagian nilai kontrak yang dikenai PPh final",
+    "penghasilan lain tarif Pasal 17",
+    "bukan objek pajak",
+    "penghasilan PPh 23"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-pp9-transisi",
+   "topic": "pph_potput",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PP 9/2022 Pasal II",
+   "f": "Untuk kontrak yang ditandatangani sebelum PP 9/2022 berlaku, pembayaran sebelum PP berlaku memakai tarif lama, sedangkan pembayaran sejak PP berlaku memakai tarif PP 9/2022.",
+   "q": "Termin kontrak lama yang dibayar setelah PP 9/2022 berlaku dikenai tarif…",
+   "o": [
+    "PP 9/2022",
+    "PP 51/2008 jo. PP 40/2009",
+    "pilihan kontraktor",
+    "rata-rata tarif lama dan baru"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-pp9-but",
+   "topic": "pph_badan_intl",
+   "g": "A",
+   "tags": [
+    "ukpC",
+    "brevetC"
+   ],
+   "src": "PP 9/2022 Pasal 3 ayat (2)",
+   "f": "Bila penyedia jasa konstruksi berbentuk BUT, tarif PPh final tidak termasuk PPh atas sisa laba BUT setelah PPh final (branch profit tax).",
+   "q": "BUT kontraktor yang sudah membayar PPh final konstruksi masih dikenai…",
+   "o": [
+    "PPh atas sisa laba BUT (branch profit tax)",
+    "tidak ada pajak lagi",
+    "PPh 21 atas laba",
+    "PPN atas laba"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-pp9-sertif",
+   "topic": "pph_potput",
+   "g": "C",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PP 9/2022 Pasal 3 ayat (1a)",
+   "f": "Tarif lebih tinggi bagi penyedia tanpa sertifikat tidak menghapus kewajiban memiliki sertifikat sesuai peraturan jasa konstruksi.",
+   "q": "Kontraktor tanpa sertifikat badan usaha yang membayar PPh final 4%…",
+   "o": [
+    "tetap wajib memiliki sertifikat sesuai aturan jasa konstruksi",
+    "bebas dari kewajiban sertifikat",
+    "boleh mengganti sertifikat dengan NPWP",
+    "mendapat sertifikat otomatis"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-pp9-eval",
+   "topic": "pph_potput",
+   "g": "B",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PP 9/2022 Pasal 10D",
+   "f": "PPh final jasa konstruksi dievaluasi setelah 3 tahun pajak sejak PP 9/2022 diundangkan, dan dapat diganti dengan tarif umum Pasal 17 UU PPh.",
+   "q": "PP 9/2022 mengatur bahwa PPh final jasa konstruksi akan…",
+   "o": [
+    "dievaluasi setelah 3 tahun pajak",
+    "berlaku permanen tanpa evaluasi",
+    "dihapus pada 2023",
+    "diganti PPN final"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-pp9-menengah",
+   "topic": "pph_potput",
+   "g": "C",
+   "tags": [
+    "ukpA",
+    "brevetAB"
+   ],
+   "src": "PP 9/2022 penjelasan Pasal 3 ayat (1) huruf c",
+   "f": "Tarif 2,65% untuk pekerjaan konstruksi berlaku bagi penyedia selain kualifikasi kecil/perseorangan bersertifikat dan selain penyedia tanpa sertifikat, antara lain kualifikasi menengah, besar, atau spesialis.",
+   "q": "Kontraktor bersertifikat kualifikasi besar mengerjakan gedung. PPh final pekerjaan konstruksinya…",
+   "o": [
+    "2,65%",
+    "1,75%",
+    "4%",
+    "3,5%"
+   ],
+   "a": 0
+  },
+  {
+   "id": "f-hk-hierarki",
+   "topic": "bisnis",
+   "g": "B",
+   "tags": [
+    "sh",
+    "kuasa"
+   ],
+   "src": "UU 12/2011 s.t.d.t.d. UU 13/2022 Pasal 7",
+   "f": "Hierarki peraturan: UUD 1945, Tap MPR, UU/Perppu, PP, Perpres, Perda Provinsi, Perda Kabupaten/Kota.",
+   "q": "Peraturan yang kedudukannya tepat di bawah Undang-Undang/Perppu adalah…",
+   "o": [
+    "Peraturan Pemerintah",
+    "Peraturan Presiden",
+    "Peraturan Menteri",
+    "Peraturan Daerah Provinsi"
+   ],
+   "a": 0,
+   "subj": "hukum"
+  },
+  {
+   "id": "f-hk-asas",
+   "topic": "bisnis",
+   "g": "C",
+   "tags": [
+    "sh",
+    "kuasa"
+   ],
+   "src": "Asas preferensi hukum",
+   "f": "Lex specialis derogat legi generali: aturan khusus mengesampingkan aturan umum. Lex posterior: aturan baru mengesampingkan yang lama. Lex superior: aturan lebih tinggi mengesampingkan yang lebih rendah.",
+   "q": "Asas yang menyatakan aturan khusus mengesampingkan aturan umum adalah…",
+   "o": [
+    "lex specialis derogat legi generali",
+    "lex posterior derogat legi priori",
+    "lex superior derogat legi inferiori",
+    "nullum crimen sine lege"
+   ],
+   "a": 0,
+   "subj": "hukum"
+  },
+  {
+   "id": "f-hk-batal",
+   "topic": "bisnis",
+   "g": "B",
+   "tags": [
+    "sh"
+   ],
+   "src": "KUH Perdata Pasal 1320 dan doktrin",
+   "f": "Bila syarat subjektif perjanjian (kesepakatan, kecakapan) tidak dipenuhi, perjanjian dapat dibatalkan; bila syarat objektif (hal tertentu, sebab yang halal) tidak dipenuhi, perjanjian batal demi hukum.",
+   "q": "Perjanjian yang objeknya tidak tertentu (syarat objektif tidak dipenuhi) berakibat…",
+   "o": [
+    "batal demi hukum",
+    "dapat dibatalkan atas permintaan pihak",
+    "tetap sah",
+    "berlaku setelah disahkan notaris"
+   ],
+   "a": 0,
+   "subj": "hukum"
+  },
+  {
+   "id": "f-hk-wanpres",
+   "topic": "bisnis",
+   "g": "B",
+   "tags": [
+    "sh"
+   ],
+   "src": "KUH Perdata Pasal 1238 dan 1243",
+   "f": "Ganti rugi karena wanprestasi (biaya, rugi, bunga) dapat dituntut setelah debitur dinyatakan lalai, umumnya melalui somasi, tetapi tetap tidak memenuhi perikatan.",
+   "q": "Sebelum menuntut ganti rugi wanprestasi, kreditur umumnya harus…",
+   "o": [
+    "menyatakan debitur lalai melalui somasi",
+    "melapor ke polisi",
+    "menggugat ke PTUN",
+    "meminta penetapan Pengadilan Pajak"
+   ],
+   "a": 0,
+   "subj": "hukum"
+  },
+  {
+   "id": "f-hk-pmh",
+   "topic": "bisnis",
+   "g": "B",
+   "tags": [
+    "sh"
+   ],
+   "src": "KUH Perdata Pasal 1365",
+   "f": "Perbuatan melawan hukum membutuhkan unsur: perbuatan melawan hukum, kesalahan, kerugian, dan hubungan kausal antara perbuatan dan kerugian.",
+   "q": "Unsur perbuatan melawan hukum menurut Pasal 1365 KUH Perdata antara lain…",
+   "o": [
+    "kesalahan dan hubungan kausal dengan kerugian",
+    "adanya perjanjian tertulis",
+    "putusan pidana lebih dulu",
+    "somasi tiga kali"
+   ],
+   "a": 0,
+   "subj": "hukum"
+  },
+  {
+   "id": "f-hk-gugatan",
+   "topic": "kup_pp",
+   "g": "A",
+   "tags": [
+    "sh",
+    "kuasa"
+   ],
+   "src": "UU 14/2002 Pasal 40 ayat (2)-(3)",
+   "f": "Gugatan ke Pengadilan Pajak atas pelaksanaan penagihan diajukan dalam 14 hari sejak penagihan dilaksanakan; gugatan atas keputusan lainnya dalam 30 hari sejak keputusan diterima.",
+   "q": "Gugatan atas pelaksanaan Surat Paksa diajukan ke Pengadilan Pajak paling lambat…",
+   "o": [
+    "14 hari sejak tanggal pelaksanaan penagihan",
+    "30 hari sejak tanggal pelaksanaan penagihan",
+    "3 bulan sejak Surat Paksa",
+    "90 hari sejak Surat Paksa"
+   ],
+   "a": 0,
+   "subj": "hukum"
+  },
+  {
+   "id": "f-hk-putusan",
+   "topic": "kup_pp",
+   "g": "B",
+   "tags": [
+    "sh",
+    "kuasa"
+   ],
+   "src": "UU 14/2002 Pasal 77",
+   "f": "Putusan Pengadilan Pajak adalah putusan akhir yang berkekuatan hukum tetap. Pihak yang bersengketa dapat mengajukan peninjauan kembali ke Mahkamah Agung.",
+   "q": "Upaya hukum atas putusan Pengadilan Pajak adalah…",
+   "o": [
+    "peninjauan kembali ke Mahkamah Agung",
+    "kasasi ke Mahkamah Agung",
+    "banding ke Pengadilan Tinggi",
+    "gugatan ke PTUN"
+   ],
+   "a": 0,
+   "subj": "hukum"
+  },
+  {
+   "id": "f-hk-kuasapp",
+   "topic": "kup_pp",
+   "g": "B",
+   "tags": [
+    "sh",
+    "kuasa"
+   ],
+   "src": "UU 14/2002 Pasal 34",
+   "f": "Kuasa hukum di Pengadilan Pajak harus WNI, berpengetahuan luas dan ahli di bidang perpajakan, serta memenuhi persyaratan lain yang ditetapkan Menteri Keuangan.",
+   "q": "Syarat kuasa hukum di Pengadilan Pajak menurut UU 14/2002 adalah…",
+   "o": [
+    "WNI dan berpengetahuan luas serta ahli perpajakan",
+    "advokat yang terdaftar di organisasi advokat",
+    "pegawai DJP aktif",
+    "bergelar magister hukum"
+   ],
+   "a": 0,
+   "subj": "hukum"
+  },
+  {
+   "id": "f-hk-p39",
+   "topic": "kup_pp",
+   "g": "A",
+   "tags": [
+    "sh",
+    "kuasa"
+   ],
+   "src": "UU KUP Pasal 39 ayat (1) s.t.d.d. UU 1/2026",
+   "f": "Sejak UU 1/2026 tentang Penyesuaian Pidana (berlaku 2 Januari 2026), WP yang dengan sengaja tidak menyampaikan SPT atau menyampaikan SPT tidak benar sehingga merugikan negara dipidana penjara paling lama 6 tahun dan/atau denda paling banyak 4 kali pajak terutang yang tidak atau kurang dibayar; ancaman minimum khusus dihapus.",
+   "q": "Setelah UU 1/2026, ancaman pidana denda dalam Pasal 39 ayat (1) UU KUP adalah…",
+   "o": [
+    "paling banyak 4 kali pajak yang tidak/kurang dibayar, tanpa minimum",
+    "2–4 kali pajak yang tidak/kurang dibayar",
+    "paling sedikit 1 kali dan paling banyak 2 kali",
+    "denda tetap Rp1 miliar"
+   ],
+   "a": 0,
+   "subj": "hukum"
+  },
+  {
+   "id": "f-hk-8-3a",
+   "topic": "kup_pp",
+   "g": "A",
+   "tags": [
+    "sh",
+    "kuasa",
+    "ukpB"
+   ],
+   "src": "UU KUP Pasal 8 ayat (3)-(3a) (s.t.d.d. UU 11/2020)",
+   "f": "Walaupun pemeriksaan bukti permulaan sudah dilakukan, sepanjang mulainya penyidikan belum diberitahukan kepada Penuntut Umum, WP dapat mengungkapkan ketidakbenaran perbuatannya dengan melunasi kekurangan pajak ditambah sanksi denda 100%.",
+   "q": "Menurut UU KUP yang berlaku saat ini, sanksi denda atas pengungkapan ketidakbenaran perbuatan saat pemeriksaan bukti permulaan adalah…",
+   "o": [
+    "100% dari pajak kurang dibayar",
+    "150% dari pajak kurang dibayar",
+    "200% dari pajak kurang dibayar",
+    "50% dari pajak kurang dibayar"
+   ],
+   "a": 0,
+   "subj": "hukum"
+  },
+  {
+   "id": "f-hk-kuhp",
+   "topic": "bisnis",
+   "g": "C",
+   "tags": [
+    "sh"
+   ],
+   "src": "UU 1/2023 tentang KUHP Pasal 624",
+   "f": "KUHP nasional (UU 1/2023) mulai berlaku tiga tahun sejak diundangkan, yaitu 2 Januari 2026.",
+   "q": "KUHP nasional (UU 1/2023) mulai berlaku pada…",
+   "o": [
+    "2 Januari 2026",
+    "1 Januari 2024",
+    "17 Agustus 2025",
+    "2 Januari 2023"
+   ],
+   "a": 0,
+   "subj": "hukum"
+  },
+  {
+   "id": "f-hk-organpt",
+   "topic": "bisnis",
+   "g": "C",
+   "tags": [
+    "sh",
+    "cafb"
+   ],
+   "src": "UU 40/2007 Pasal 1 angka 2",
+   "f": "Organ Perseroan Terbatas terdiri atas RUPS, Direksi, dan Dewan Komisaris.",
+   "q": "Organ Perseroan Terbatas menurut UU 40/2007 terdiri atas…",
+   "o": [
+    "RUPS, Direksi, dan Dewan Komisaris",
+    "Direksi, Komisaris, dan Komite Audit",
+    "RUPS dan Direksi saja",
+    "pemegang saham, karyawan, dan kreditur"
+   ],
+   "a": 0,
+   "subj": "hukum"
+  },
+  {
+   "id": "f-hk-forum",
+   "topic": "kup_pp",
+   "g": "B",
+   "tags": [
+    "sh",
+    "kuasa"
+   ],
+   "src": "UU 14/2002 Pasal 31",
+   "f": "Sengketa pajak, termasuk gugatan atas pelaksanaan penagihan seperti Surat Paksa, diperiksa dan diputus Pengadilan Pajak, bukan PTUN atau pengadilan negeri.",
+   "q": "Gugatan WP atas pelaksanaan Surat Paksa diajukan ke…",
+   "o": [
+    "Pengadilan Pajak",
+    "Pengadilan Tata Usaha Negara",
+    "Pengadilan Negeri",
+    "Mahkamah Konstitusi"
+   ],
+   "a": 0,
+   "subj": "hukum"
+  },
+  {
+   "id": "f-hk-uji",
+   "topic": "bisnis",
+   "g": "B",
+   "tags": [
+    "sh"
+   ],
+   "src": "UUD 1945 Pasal 24A dan 24C",
+   "f": "Mahkamah Agung menguji peraturan di bawah undang-undang terhadap undang-undang; Mahkamah Konstitusi menguji undang-undang terhadap UUD 1945.",
+   "q": "Uji materiil PMK terhadap undang-undang diajukan ke…",
+   "o": [
+    "Mahkamah Agung",
+    "Mahkamah Konstitusi",
+    "Pengadilan Pajak",
+    "DPR"
+   ],
+   "a": 0,
+   "subj": "hukum"
+  },
+  {
+   "id": "f-hk-keberatan",
+   "topic": "kup_pp",
+   "g": "B",
+   "tags": [
+    "sh",
+    "kuasa",
+    "ukpA"
+   ],
+   "src": "UU KUP Pasal 25 ayat (3) dan 26 ayat (1)",
+   "f": "Keberatan diajukan paling lambat 3 bulan sejak surat ketetapan dikirim, dan DJP wajib memberi keputusan paling lama 12 bulan sejak surat keberatan diterima.",
+   "q": "DJP wajib memberi keputusan atas keberatan paling lama…",
+   "o": [
+    "12 bulan sejak surat keberatan diterima",
+    "6 bulan sejak surat keberatan diterima",
+    "3 bulan sejak surat keberatan diterima",
+    "24 bulan sejak surat keberatan diterima"
+   ],
+   "a": 0,
+   "subj": "hukum"
+  },
+  {
+   "id": "f-jd-consid",
+   "topic": "bisnis",
+   "g": "A",
+   "tags": [
+    "jd"
+   ],
+   "src": "U.S. common law of contracts (Restatement (Second) of Contracts §71)",
+   "f": "Kontrak menurut common law AS umumnya butuh offer, acceptance, dan consideration (bargained-for exchange).",
+   "q": "Selain offer dan acceptance, kontrak common law AS umumnya membutuhkan…",
+   "o": [
+    "consideration",
+    "notarization",
+    "registrasi ke negara bagian",
+    "klausul pajak tertulis"
+   ],
+   "a": 0,
+   "subj": "uslaw"
+  },
+  {
+   "id": "f-jd-sof",
+   "topic": "bisnis",
+   "g": "A",
+   "tags": [
+    "jd"
+   ],
+   "src": "Statute of Frauds (common law; UCC §2-201)",
+   "f": "Statute of Frauds mewajibkan bukti tertulis untuk kontrak tertentu, antara lain jual beli tanah, kontrak yang tidak dapat selesai dalam satu tahun, dan jual beli barang senilai $500 atau lebih (UCC).",
+   "q": "Statute of Frauds mewajibkan bukti tertulis untuk…",
+   "o": [
+    "kontrak jual beli tanah",
+    "perjanjian kerja at-will",
+    "janji membayar makan siang",
+    "hibah barang kecil"
+   ],
+   "a": 0,
+   "subj": "uslaw"
+  },
+  {
+   "id": "f-jd-negl",
+   "topic": "bisnis",
+   "g": "A",
+   "tags": [
+    "jd"
+   ],
+   "src": "Torts — negligence",
+   "f": "Gugatan negligence membutuhkan duty, breach, causation (actual dan proximate), dan damages.",
+   "q": "Unsur gugatan negligence dalam tort law AS adalah…",
+   "o": [
+    "duty, breach, causation, damages",
+    "offer, acceptance, consideration",
+    "intent, malice, publication",
+    "mens rea dan actus reus"
+   ],
+   "a": 0,
+   "subj": "uslaw"
+  },
+  {
+   "id": "f-jd-marbury",
+   "topic": "bisnis",
+   "g": "A",
+   "tags": [
+    "jd"
+   ],
+   "src": "Marbury v. Madison, 5 U.S. 137 (1803)",
+   "f": "Marbury v. Madison (1803) menegaskan kewenangan judicial review: pengadilan dapat menyatakan undang-undang inkonstitusional.",
+   "q": "Putusan yang menegaskan judicial review di Amerika Serikat adalah…",
+   "o": [
+    "Marbury v. Madison",
+    "Brown v. Board of Education",
+    "Erie v. Tompkins",
+    "Miranda v. Arizona"
+   ],
+   "a": 0,
+   "subj": "uslaw"
+  },
+  {
+   "id": "f-jd-pj",
+   "topic": "bisnis",
+   "g": "S",
+   "tags": [
+    "jd"
+   ],
+   "src": "International Shoe Co. v. Washington, 326 U.S. 310 (1945)",
+   "f": "Personal jurisdiction atas tergugat dari luar negara bagian membutuhkan minimum contacts sehingga tidak melanggar fair play and substantial justice.",
+   "q": "Standar personal jurisdiction dari International Shoe adalah…",
+   "o": [
+    "minimum contacts",
+    "domisili pengacara",
+    "kewarganegaraan penggugat",
+    "lokasi server email"
+   ],
+   "a": 0,
+   "subj": "uslaw"
+  },
+  {
+   "id": "f-jd-erie",
+   "topic": "bisnis",
+   "g": "S",
+   "tags": [
+    "jd"
+   ],
+   "src": "Erie Railroad Co. v. Tompkins, 304 U.S. 64 (1938)",
+   "f": "Dalam perkara diversity jurisdiction, pengadilan federal menerapkan hukum substantif negara bagian dan hukum acara federal.",
+   "q": "Doktrin Erie mengatur bahwa pengadilan federal dalam perkara diversity menerapkan…",
+   "o": [
+    "hukum substantif negara bagian",
+    "hukum substantif federal umum",
+    "hukum negara asal tergugat asing",
+    "hukum acara negara bagian saja"
+   ],
+   "a": 0,
+   "subj": "uslaw"
+  },
+  {
+   "id": "f-jd-61",
+   "topic": "bisnis",
+   "g": "A",
+   "tags": [
+    "jd"
+   ],
+   "src": "IRC §61; Commissioner v. Glenshaw Glass, 348 U.S. 426 (1955)",
+   "f": "Gross income menurut IRC §61 adalah semua penghasilan dari sumber apa pun. Glenshaw Glass: tambahan kekayaan yang nyata, telah direalisasi, dan dikuasai penuh oleh wajib pajak.",
+   "q": "Definisi gross income dalam Glenshaw Glass menekankan…",
+   "o": [
+    "undeniable accessions to wealth, clearly realized, under complete dominion",
+    "hanya gaji dan upah",
+    "semua aset yang dimiliki",
+    "penghasilan yang dilaporkan sukarela"
+   ],
+   "a": 0,
+   "subj": "uslaw"
+  },
+  {
+   "id": "f-jd-162",
+   "topic": "bisnis",
+   "g": "A",
+   "tags": [
+    "jd"
+   ],
+   "src": "IRC §162(a)",
+   "f": "Biaya usaha yang ordinary and necessary dan dibayar atau terutang pada tahun pajak dapat dikurangkan.",
+   "q": "Biaya usaha dapat dikurangkan berdasarkan IRC §162 bila…",
+   "o": [
+    "ordinary and necessary dalam menjalankan usaha",
+    "dibayar tunai di atas $10.000",
+    "disetujui IRS lebih dulu",
+    "bersifat pribadi"
+   ],
+   "a": 0,
+   "subj": "uslaw"
+  },
+  {
+   "id": "f-jd-1031",
+   "topic": "bisnis",
+   "g": "S",
+   "tags": [
+    "jd"
+   ],
+   "src": "IRC §1031 (setelah Tax Cuts and Jobs Act 2017)",
+   "f": "Like-kind exchange §1031 sejak 2018 terbatas pada real property yang dipakai untuk usaha atau investasi; boot yang diterima diakui sebagai gain sampai sebesar realized gain.",
+   "q": "Sejak 2018, like-kind exchange IRC §1031 hanya berlaku untuk…",
+   "o": [
+    "real property untuk usaha atau investasi",
+    "semua aset termasuk mesin",
+    "saham dan obligasi",
+    "rumah tinggal pribadi"
+   ],
+   "a": 0,
+   "subj": "uslaw"
+  },
+  {
+   "id": "f-jd-ltcg",
+   "topic": "bisnis",
+   "g": "A",
+   "tags": [
+    "jd"
+   ],
+   "src": "IRC §1222",
+   "f": "Capital gain jangka panjang berasal dari aset modal yang dimiliki lebih dari satu tahun; satu tahun atau kurang adalah jangka pendek.",
+   "q": "Aset modal yang dimiliki tepat 12 bulan lalu dijual menghasilkan…",
+   "o": [
+    "short-term capital gain (harus lebih dari satu tahun)",
+    "long-term capital gain",
+    "ordinary income otomatis",
+    "bukan objek pajak"
+   ],
+   "a": 0,
+   "subj": "uslaw"
+  },
+  {
+   "id": "f-jd-bjr",
+   "topic": "bisnis",
+   "g": "S",
+   "tags": [
+    "jd"
+   ],
+   "src": "Business judgment rule (Delaware)",
+   "f": "Business judgment rule: pengadilan menghormati keputusan direksi yang diambil secara informed, beriktikad baik, dan tanpa konflik kepentingan.",
+   "q": "Business judgment rule melindungi direksi yang keputusannya…",
+   "o": [
+    "informed, beriktikad baik, dan tanpa konflik kepentingan",
+    "selalu menghasilkan laba",
+    "disetujui regulator",
+    "dibuat secara tertulis"
+   ],
+   "a": 0,
+   "subj": "uslaw"
+  },
+  {
+   "id": "f-jd-veil",
+   "topic": "bisnis",
+   "g": "A",
+   "tags": [
+    "jd"
+   ],
+   "src": "Corporate law — piercing the corporate veil",
+   "f": "Pengadilan dapat menembus tabir perseroan (piercing the corporate veil) bila perseroan hanya alter ego pemegang saham, sangat kurang modal, atau dipakai untuk penipuan.",
+   "q": "Alasan pengadilan menembus tabir perseroan (piercing the corporate veil) adalah…",
+   "o": [
+    "perseroan dipakai sebagai alter ego untuk penipuan",
+    "perseroan merugi satu tahun",
+    "direksi berganti",
+    "saham dicatatkan di bursa"
+   ],
+   "a": 0,
+   "subj": "uslaw"
+  },
+  {
+   "id": "f-jd-16",
+   "topic": "bisnis",
+   "g": "A",
+   "tags": [
+    "jd"
+   ],
+   "src": "ABA Model Rules of Professional Conduct 1.6 dan 1.7",
+   "f": "ABA Model Rule 1.6 mewajibkan pengacara menjaga kerahasiaan informasi klien; Rule 1.7 mengatur konflik kepentingan dengan klien saat ini.",
+   "q": "ABA Model Rule yang mengatur kerahasiaan informasi klien adalah…",
+   "o": [
+    "Rule 1.6",
+    "Rule 1.1",
+    "Rule 3.3",
+    "Rule 5.5"
+   ],
+   "a": 0,
+   "subj": "uslaw"
+  },
+  {
+   "id": "f-jd-taxcourt",
+   "topic": "bisnis",
+   "g": "S",
+   "tags": [
+    "jd"
+   ],
+   "src": "IRC §6213(a)",
+   "f": "Wajib pajak dapat menggugat deficiency ke U.S. Tax Court tanpa membayar pajak lebih dulu dengan petisi dalam 90 hari sejak notice of deficiency (150 hari bila dialamatkan ke luar AS).",
+   "q": "Batas waktu petisi ke U.S. Tax Court setelah notice of deficiency (alamat di AS) adalah…",
+   "o": [
+    "90 hari",
+    "30 hari",
+    "180 hari",
+    "1 tahun"
+   ],
+   "a": 0,
+   "subj": "uslaw"
+  },
+  {
+   "id": "f-jd-c230",
+   "topic": "bisnis",
+   "g": "A",
+   "tags": [
+    "jd"
+   ],
+   "src": "31 C.F.R. Part 10 (Circular 230)",
+   "f": "Circular 230 mengatur praktik di hadapan IRS oleh attorney, CPA, dan enrolled agent, termasuk standar due diligence dan larangan fee tertentu.",
+   "q": "Aturan yang mengatur praktik profesional di hadapan IRS adalah…",
+   "o": [
+    "Circular 230",
+    "Sarbanes-Oxley Act",
+    "Uniform Commercial Code",
+    "Federal Rules of Evidence"
+   ],
+   "a": 0,
+   "subj": "uslaw"
+  },
+  {
+   "id": "f-rs-pval",
+   "topic": "bisnis",
+   "g": "A",
+   "tags": [
+    "phd",
+    "s3"
+   ],
+   "src": "Statistika inferensial",
+   "f": "p-value adalah peluang memperoleh data seekstrem yang diamati bila H0 benar, bukan peluang H0 benar.",
+   "q": "p-value 0,03 berarti…",
+   "o": [
+    "bila H0 benar, peluang hasil seekstrem ini sekitar 3%",
+    "peluang H0 benar 3%",
+    "peluang H1 benar 97%",
+    "efeknya pasti besar"
+   ],
+   "a": 0,
+   "subj": "riset"
+  },
+  {
+   "id": "f-rs-galat",
+   "topic": "bisnis",
+   "g": "A",
+   "tags": [
+    "phd",
+    "s3"
+   ],
+   "src": "Statistika inferensial",
+   "f": "Galat tipe I: menolak H0 yang benar (α). Galat tipe II: gagal menolak H0 yang salah (β). Power uji = 1 − β.",
+   "q": "Menolak H0 padahal H0 benar disebut…",
+   "o": [
+    "galat tipe I",
+    "galat tipe II",
+    "power uji",
+    "bias seleksi"
+   ],
+   "a": 0,
+   "subj": "riset"
+  },
+  {
+   "id": "f-rs-endog",
+   "topic": "bisnis",
+   "g": "S",
+   "tags": [
+    "phd"
+   ],
+   "src": "Ekonometrika",
+   "f": "Endogenitas (variabel tertinggal, simultanitas, galat pengukuran) membuat estimator OLS bias. Solusinya antara lain variabel instrumen, difference-in-differences, regression discontinuity, atau fixed effects panel.",
+   "q": "Masalah yang membuat estimator OLS bias karena regresor berkorelasi dengan galat disebut…",
+   "o": [
+    "endogenitas",
+    "heteroskedastisitas",
+    "multikolinearitas sempurna",
+    "normalitas"
+   ],
+   "a": 0,
+   "subj": "riset"
+  },
+  {
+   "id": "f-rs-did",
+   "topic": "bisnis",
+   "g": "S",
+   "tags": [
+    "phd"
+   ],
+   "src": "Ekonometrika — difference-in-differences",
+   "f": "Asumsi kunci difference-in-differences adalah parallel trends: tanpa perlakuan, tren kelompok perlakuan dan kontrol akan sejajar.",
+   "q": "Asumsi kunci metode difference-in-differences adalah…",
+   "o": [
+    "parallel trends",
+    "homoskedastisitas",
+    "instrumen relevan",
+    "sampel acak sempurna"
+   ],
+   "a": 0,
+   "subj": "riset"
+  },
+  {
+   "id": "f-rs-iv",
+   "topic": "bisnis",
+   "g": "S",
+   "tags": [
+    "phd"
+   ],
+   "src": "Ekonometrika — variabel instrumen",
+   "f": "Instrumen yang valid harus relevan (berkorelasi dengan regresor endogen) dan memenuhi exclusion restriction (tidak berkorelasi dengan galat).",
+   "q": "Dua syarat variabel instrumen yang valid adalah…",
+   "o": [
+    "relevan dan memenuhi exclusion restriction",
+    "normal dan stasioner",
+    "bebas multikolinearitas dan autokorelasi",
+    "berskala rasio dan positif"
+   ],
+   "a": 0,
+   "subj": "riset"
+  },
+  {
+   "id": "f-rs-insiden",
+   "topic": "bisnis",
+   "g": "A",
+   "tags": [
+    "phd",
+    "s3",
+    "cafb"
+   ],
+   "src": "Teori insidensi pajak",
+   "f": "Beban pajak lebih banyak ditanggung pihak pasar yang kurang elastis, siapa pun yang secara hukum menyetorkannya.",
+   "q": "Bila permintaan sangat inelastis dan penawaran elastis, beban pajak terutama ditanggung…",
+   "o": [
+    "konsumen",
+    "produsen",
+    "pemerintah",
+    "distributor"
+   ],
+   "a": 0,
+   "subj": "riset"
+  },
+  {
+   "id": "f-rs-dwl",
+   "topic": "bisnis",
+   "g": "S",
+   "tags": [
+    "phd"
+   ],
+   "src": "Harberger (1964)",
+   "f": "Deadweight loss pajak kira-kira sebanding dengan kuadrat tarif: menggandakan tarif melipatempatkan beban lebih (excess burden).",
+   "q": "Bila tarif pajak digandakan, deadweight loss kira-kira menjadi…",
+   "o": [
+    "empat kali",
+    "dua kali",
+    "tetap",
+    "setengah"
+   ],
+   "a": 0,
+   "subj": "riset"
+  },
+  {
+   "id": "f-rs-ramsey",
+   "topic": "bisnis",
+   "g": "S",
+   "tags": [
+    "phd"
+   ],
+   "src": "Ramsey (1927)",
+   "f": "Aturan Ramsey: untuk meminimalkan excess burden, tarif pajak komoditas berbanding terbalik dengan elastisitas permintaannya.",
+   "q": "Menurut aturan Ramsey, tarif lebih tinggi sebaiknya dikenakan pada barang yang permintaannya…",
+   "o": [
+    "inelastis",
+    "sangat elastis",
+    "bersifat mewah saja",
+    "diimpor"
+   ],
+   "a": 0,
+   "subj": "riset"
+  },
+  {
+   "id": "f-rs-laffer",
+   "topic": "bisnis",
+   "g": "B",
+   "tags": [
+    "phd",
+    "s3"
+   ],
+   "src": "Kurva Laffer",
+   "f": "Kurva Laffer: penerimaan pajak nol pada tarif 0% dan 100%, sehingga ada tarif di antaranya yang memaksimalkan penerimaan.",
+   "q": "Pada kurva Laffer, penerimaan pajak bernilai nol ketika tarif…",
+   "o": [
+    "0% dan 100%",
+    "50%",
+    "sama dengan tarif optimal",
+    "di atas 30%"
+   ],
+   "a": 0,
+   "subj": "riset"
+  },
+  {
+   "id": "f-rs-belanja",
+   "topic": "bisnis",
+   "g": "B",
+   "tags": [
+    "phd",
+    "s3",
+    "s2"
+   ],
+   "src": "Laporan Belanja Perpajakan (BKF Kemenkeu)",
+   "f": "Belanja perpajakan (tax expenditure) adalah penerimaan yang hilang akibat fasilitas atau perlakuan khusus. Di Indonesia, Kemenkeu menerbitkan Laporan Belanja Perpajakan setiap tahun.",
+   "q": "Penerimaan pajak yang hilang akibat fasilitas atau perlakuan khusus disebut…",
+   "o": [
+    "belanja perpajakan (tax expenditure)",
+    "tax gap kepatuhan",
+    "shortfall",
+    "restitusi"
+   ],
+   "a": 0,
+   "subj": "riset"
+  },
+  {
+   "id": "f-rs-smith",
+   "topic": "bisnis",
+   "g": "C",
+   "tags": [
+    "phd",
+    "s3",
+    "s2"
+   ],
+   "src": "Adam Smith, The Wealth of Nations (1776)",
+   "f": "Empat asas pemungutan pajak Adam Smith: equality, certainty, convenience of payment, dan economy of collection.",
+   "q": "Asas pemungutan pajak Adam Smith yang menuntut kejelasan waktu, cara, dan jumlah pajak adalah…",
+   "o": [
+    "certainty",
+    "equality",
+    "economy",
+    "convenience"
+   ],
+   "a": 0,
+   "subj": "riset"
+  },
+  {
+   "id": "f-rs-musgrave",
+   "topic": "bisnis",
+   "g": "B",
+   "tags": [
+    "phd",
+    "s3"
+   ],
+   "src": "Musgrave (1959)",
+   "f": "Musgrave membagi fungsi fiskal pemerintah menjadi alokasi, distribusi, dan stabilisasi.",
+   "q": "Tiga fungsi fiskal pemerintah menurut Musgrave adalah…",
+   "o": [
+    "alokasi, distribusi, stabilisasi",
+    "produksi, konsumsi, investasi",
+    "perencanaan, pelaksanaan, pengawasan",
+    "penerimaan, belanja, pembiayaan"
+   ],
+   "a": 0,
+   "subj": "riset"
+  },
+  {
+   "id": "f-rs-validitas",
+   "topic": "bisnis",
+   "g": "A",
+   "tags": [
+    "phd"
+   ],
+   "src": "Metodologi riset",
+   "f": "Validitas internal: hubungan sebab-akibat dalam studi dapat dipercaya. Validitas eksternal: temuan dapat digeneralisasi ke populasi atau setting lain.",
+   "q": "Kemampuan menggeneralisasi temuan studi ke populasi lain disebut…",
+   "o": [
+    "validitas eksternal",
+    "validitas internal",
+    "reliabilitas",
+    "validitas isi"
+   ],
+   "a": 0,
+   "subj": "riset"
+  },
+  {
+   "id": "f-rs-r2",
+   "topic": "bisnis",
+   "g": "B",
+   "tags": [
+    "phd"
+   ],
+   "src": "Ekonometrika — R²",
+   "f": "R² adalah proporsi variasi variabel dependen yang dijelaskan model. Menambah regresor tidak pernah menurunkan R², sehingga perbandingan model memakai adjusted R².",
+   "q": "Menambah variabel penjelas yang tidak relevan ke model OLS akan membuat R²…",
+   "o": [
+    "tidak turun (tetap atau naik)",
+    "pasti turun",
+    "menjadi negatif",
+    "tidak berubah sama sekali"
+   ],
+   "a": 0,
+   "subj": "riset"
+  },
+  {
+   "id": "f-rs-etik",
+   "topic": "bisnis",
+   "g": "B",
+   "tags": [
+    "phd",
+    "s3"
+   ],
+   "src": "Etika penelitian",
+   "f": "Riset dengan subjek manusia membutuhkan informed consent dan persetujuan komite etik; plagiarisme dan fabrikasi data adalah pelanggaran berat integritas akademik.",
+   "q": "Persetujuan sukarela peserta riset setelah memahami tujuan dan risikonya disebut…",
+   "o": [
+    "informed consent",
+    "peer review",
+    "abstrak",
+    "hipotesis nol"
+   ],
+   "a": 0,
+   "subj": "riset"
+  },
+  {
+   "id": "f-cfa-std",
+   "topic": "bisnis",
+   "g": "A",
+   "tags": [
+    "cfa",
+    "cfa1"
+   ],
+   "src": "CFA Institute Code of Ethics and Standards of Professional Conduct",
+   "f": "Standards of Professional Conduct CFA Institute terdiri atas tujuh bagian: Professionalism, Integrity of Capital Markets, Duties to Clients, Duties to Employers, Investment Analysis, Conflicts of Interest, dan Responsibilities as a CFA Member or Candidate.",
+   "q": "Larangan memanfaatkan informasi material nonpublik termasuk dalam Standard…",
+   "o": [
+    "II — Integrity of Capital Markets",
+    "III — Duties to Clients",
+    "IV — Duties to Employers",
+    "VI — Conflicts of Interest"
+   ],
+   "a": 0,
+   "subj": "invest"
+  },
+  {
+   "id": "f-cfa-emh",
+   "topic": "bisnis",
+   "g": "A",
+   "tags": [
+    "cfa",
+    "cfa1"
+   ],
+   "src": "Efficient Market Hypothesis (Fama, 1970)",
+   "f": "Bentuk efisiensi pasar: lemah (harga mencerminkan data harga masa lalu), semi-kuat (semua informasi publik), dan kuat (semua informasi, termasuk privat).",
+   "q": "Bila analisis teknikal tidak menghasilkan abnormal return, pasar setidaknya efisien dalam bentuk…",
+   "o": [
+    "lemah",
+    "semi-kuat",
+    "kuat",
+    "tidak efisien"
+   ],
+   "a": 0,
+   "subj": "invest"
+  },
+  {
+   "id": "f-cfa-charter",
+   "topic": "bisnis",
+   "g": "B",
+   "tags": [
+    "cfa",
+    "cfa1"
+   ],
+   "src": "CFA Institute — persyaratan charter",
+   "f": "Program CFA terdiri atas Level I, II, dan III yang ditempuh berurutan. Charter diberikan setelah lulus ketiganya dan memiliki 4.000 jam pengalaman kerja relevan dalam minimal 36 bulan.",
+   "q": "Syarat pengalaman kerja untuk memperoleh CFA charter adalah…",
+   "o": [
+    "4.000 jam dalam minimal 36 bulan",
+    "1.000 jam dalam 12 bulan",
+    "10 tahun di bank",
+    "tidak ada syarat pengalaman"
+   ],
+   "a": 0,
+   "subj": "invest"
+  },
+  {
+   "id": "f-cfa-mm",
+   "topic": "bisnis",
+   "g": "S",
+   "tags": [
+    "cfa",
+    "cfa2"
+   ],
+   "src": "Modigliani-Miller (1963)",
+   "f": "Proposisi MM dengan pajak: nilai perusahaan berutang = nilai tanpa utang + t × D, karena bunga mengurangi pajak (interest tax shield).",
+   "q": "Menurut MM dengan pajak, nilai perusahaan berutang sama dengan…",
+   "o": [
+    "V tanpa utang + tarif pajak × utang",
+    "V tanpa utang − utang",
+    "V tanpa utang saja",
+    "V tanpa utang × (1 − tarif pajak)"
+   ],
+   "a": 0,
+   "subj": "invest"
+  },
+  {
+   "id": "f-cfa-fcff",
+   "topic": "bisnis",
+   "g": "S",
+   "tags": [
+    "cfa",
+    "cfa2"
+   ],
+   "src": "Equity valuation — free cash flow",
+   "f": "FCFF = CFO + bunga × (1 − t) − investasi aset tetap. FCFE = FCFF − bunga × (1 − t) + pinjaman neto.",
+   "q": "FCFE dihitung dari FCFF dengan cara…",
+   "o": [
+    "dikurangi bunga setelah pajak, ditambah pinjaman neto",
+    "ditambah dividen",
+    "dikurangi pajak penghasilan",
+    "ditambah depresiasi"
+   ],
+   "a": 0,
+   "subj": "invest"
+  },
+  {
+   "id": "f-cfa-pcp",
+   "topic": "bisnis",
+   "g": "S",
+   "tags": [
+    "cfa",
+    "cfa2"
+   ],
+   "src": "Put-call parity",
+   "f": "Put-call parity opsi Eropa: c + PV(X) = p + S0.",
+   "q": "Menurut put-call parity, call ditambah nilai kini harga pelaksanaan sama dengan…",
+   "o": [
+    "put ditambah harga saham",
+    "put dikurangi harga saham",
+    "dua kali harga call",
+    "harga forward"
+   ],
+   "a": 0,
+   "subj": "invest"
+  },
+  {
+   "id": "f-cfa-ips",
+   "topic": "bisnis",
+   "g": "S",
+   "tags": [
+    "cfa",
+    "cfa3"
+   ],
+   "src": "Investment Policy Statement",
+   "f": "Investment Policy Statement memuat tujuan (return dan risiko) serta batasan: horizon waktu, pajak, likuiditas, hukum/regulasi, dan kondisi khusus.",
+   "q": "Dalam IPS, horizon waktu, pajak, likuiditas, hukum, dan kondisi khusus termasuk…",
+   "o": [
+    "batasan (constraints)",
+    "tujuan return",
+    "tujuan risiko",
+    "benchmark"
+   ],
+   "a": 0,
+   "subj": "invest"
+  },
+  {
+   "id": "f-cfa-gips",
+   "topic": "bisnis",
+   "g": "S",
+   "tags": [
+    "cfa",
+    "cfa3"
+   ],
+   "src": "Global Investment Performance Standards (GIPS)",
+   "f": "GIPS berlaku untuk seluruh firma. Firma tidak boleh mengklaim kepatuhan sebagian, dan kinerja disajikan per komposit portofolio dengan strategi serupa.",
+   "q": "Menurut GIPS, firma yang hanya mematuhi sebagian standar…",
+   "o": [
+    "tidak boleh mengklaim patuh GIPS",
+    "boleh mengklaim patuh sebagian",
+    "cukup mencantumkan catatan kaki",
+    "otomatis patuh bila diaudit"
+   ],
+   "a": 0,
+   "subj": "invest"
+  },
+  {
+   "id": "f-cfa-sharpe",
+   "topic": "bisnis",
+   "g": "S",
+   "tags": [
+    "cfa",
+    "cfa3"
+   ],
+   "src": "Performance evaluation",
+   "f": "Sharpe ratio = (Rp − Rf)/σp. Treynor = (Rp − Rf)/β. Jensen alpha = Rp − [Rf + β(Rm − Rf)].",
+   "q": "Rasio kinerja yang membagi excess return dengan beta adalah…",
+   "o": [
+    "Treynor ratio",
+    "Sharpe ratio",
+    "Information ratio",
+    "Sortino ratio"
+   ],
+   "a": 0,
+   "subj": "invest"
+  },
+  {
+   "id": "f-cfa-saa",
+   "topic": "bisnis",
+   "g": "S",
+   "tags": [
+    "cfa",
+    "cfa3"
+   ],
+   "src": "Brinson, Hood & Beebower (1986)",
+   "f": "Alokasi aset strategis menjelaskan sebagian besar variasi return portofolio dari waktu ke waktu, lebih besar daripada pemilihan sekuritas atau market timing.",
+   "q": "Penentu utama variasi return portofolio menurut studi Brinson adalah…",
+   "o": [
+    "alokasi aset strategis",
+    "pemilihan saham",
+    "market timing",
+    "biaya transaksi"
+   ],
+   "a": 0,
+   "subj": "invest"
+  },
+  {
+   "id": "f-cfa-loss",
+   "topic": "bisnis",
+   "g": "A",
+   "tags": [
+    "cfa",
+    "cfa3"
+   ],
+   "src": "Prospect theory (Kahneman & Tversky, 1979)",
+   "f": "Loss aversion: kerugian terasa lebih menyakitkan daripada keuntungan senilai, sehingga investor cenderung menahan saham rugi terlalu lama (disposition effect).",
+   "q": "Kecenderungan menahan saham rugi terlalu lama dan cepat menjual saham untung disebut…",
+   "o": [
+    "disposition effect",
+    "home bias",
+    "herding",
+    "anchoring"
+   ],
+   "a": 0,
+   "subj": "invest"
+  }
+ ],
+ "compliance": [
+  {
+   "template": "unifikasi",
+   "t": "Service charge gedung kantor yang ditagih pengelola gedung milik PT {V}",
+   "c": "p42",
+   "why": "Service charge yang dibayar penyewa termasuk bruto sewa bangunan: PPh 4(2) final 10% (PP 34/2017 Pasal 4 ayat (2)).",
+   "min": 2000000,
+   "max": 90000000,
+   "r": 0.1
+  },
+  {
+   "template": "unifikasi",
+   "t": "Denda keterlambatan dari investor Bangun Guna Serah kepada PT {V} (pemilik tanah)",
+   "c": "p42",
+   "why": "Denda perjanjian BGS adalah penghasilan sewa tanah/bangunan: PPh 4(2) final 10% (PP 34/2017 Pasal 2 ayat (2)).",
+   "min": 10000000,
+   "max": 500000000,
+   "r": 0.1
+  },
+  {
+   "template": "unifikasi",
+   "t": "Sewa kamar hotel untuk tamu perusahaan di hotel PT {V}",
+   "c": "no",
+   "why": "Jasa penginapan dikecualikan dari PPh final sewa (PP 34/2017 Pasal 2 ayat (3)) dan bukan objek PPh 23.",
+   "min": 2000000,
+   "max": 40000000
+  },
+  {
+   "template": "unifikasi",
+   "t": "Pekerjaan konstruksi terintegrasi (rancang-bangun) oleh PT {V} bersertifikat badan usaha",
+   "c": "p42",
+   "why": "Konstruksi terintegrasi oleh penyedia ber-SBU: PPh 4(2) final 2,65% (PP 9/2022 Pasal 3 ayat (1) huruf d).",
+   "min": 200000000,
+   "max": 5000000000,
+   "r": 0.0265
+  },
+  {
+   "template": "unifikasi",
+   "t": "Jasa konsultansi pengawasan konstruksi oleh CV {V} tanpa sertifikat",
+   "c": "p42",
+   "why": "Konsultansi konstruksi tanpa sertifikat: PPh 4(2) final 6% (PP 9/2022 Pasal 3 ayat (1) huruf g).",
+   "min": 20000000,
+   "max": 300000000,
+   "r": 0.06
+  },
+  {
+   "template": "unifikasi",
+   "t": "Fee pengelolaan gedung yang dibayar pemilik gedung kepada PT {V}",
+   "c": "p23",
+   "why": "Imbalan pengelolaan gedung dari pemilik adalah jasa manajemen: PPh 23 2% (penjelasan PP 34/2017 Pasal 4 ayat (2)).",
+   "min": 20000000,
+   "max": 400000000
+  },
+  {
+   "template": "unifikasi",
+   "t": "Sewa lahan untuk menara telekomunikasi milik PT {V}",
+   "c": "p42",
+   "why": "Sewa tanah dikenai PPh 4(2) final 10% (PP 34/2017).",
+   "min": 20000000,
+   "max": 300000000,
+   "r": 0.1
+  },
+  {
+   "template": "unifikasi",
+   "t": "Sewa forklift dari PT {V}",
+   "c": "p23",
+   "why": "Sewa harta selain tanah/bangunan: PPh 23 2% dari bruto.",
+   "min": 5000000,
+   "max": 80000000
+  },
+  {
+   "template": "unifikasi",
+   "t": "Sewa paviliun rumah {P} untuk mes karyawan",
+   "c": "p42",
+   "why": "Sewa sebagian bangunan seperti paviliun termasuk objek PPh final 10% (penjelasan PP 34/2017 Pasal 2 ayat (1)).",
+   "min": 12000000,
+   "max": 120000000,
+   "r": 0.1
+  },
+  {
+   "template": "unifikasi",
+   "t": "Keuntungan selisih kurs atas termin proyek konstruksi kontraktor menengah PT {V}",
+   "c": "p42",
+   "why": "Selisih kurs dari usaha jasa konstruksi termasuk nilai kontrak berPPh final (PP 9/2022 Pasal 7 ayat (3)); tarif mengikuti kualifikasi penyedia, di sini 2,65%.",
+   "min": 10000000,
+   "max": 300000000,
+   "r": 0.0265
+  }
+ ],
+ "trivia": [
+  {
+   "program": "write",
+   "subj": "soft",
+   "f": "Piramida terbalik (BLUF): tulis kesimpulan/rekomendasi di awal memo, baru alasan dan detail.",
+   "q": "Dalam memo pajak untuk direksi, kesimpulan sebaiknya diletakkan…",
+   "o": [
+    "di bagian awal",
+    "di akhir setelah semua dasar hukum",
+    "di lampiran",
+    "tidak perlu ditulis"
+   ],
+   "a": 0
+  },
+  {
+   "program": "write",
+   "subj": "soft",
+   "f": "IRAC: Issue, Rule, Application, Conclusion. Struktur standar opini hukum dan opini pajak.",
+   "q": "Huruf R dalam struktur IRAC berarti…",
+   "o": [
+    "Rule (aturan/dasar hukum)",
+    "Result",
+    "Risk",
+    "Review"
+   ],
+   "a": 0
+  },
+  {
+   "program": "write",
+   "subj": "soft",
+   "f": "Satu surat keberatan hanya untuk satu surat ketetapan pajak (UU KUP Pasal 25).",
+   "q": "Satu surat keberatan diajukan untuk…",
+   "o": [
+    "satu surat ketetapan pajak",
+    "seluruh ketetapan dalam satu tahun",
+    "satu jenis pajak semua masa",
+    "semua perusahaan dalam satu grup"
+   ],
+   "a": 0
+  },
+  {
+   "program": "write",
+   "subj": "soft",
+   "f": "Bahasa awam: kalimat aktif, satu gagasan per kalimat, angka dan tenggat jelas.",
+   "q": "Kalimat mana yang paling jelas untuk klien awam?",
+   "o": [
+    "\"Anda perlu membayar Rp5 juta paling lambat 15 Mei.\"",
+    "\"Atas kewajiban dimaksud agar dilakukan penyetoran.\"",
+    "\"Sehubungan dengan hal tersebut di atas maka…\"",
+    "\"Dengan ini diberitahukan bahwa terdapat…\""
+   ],
+   "a": 0
+  },
+  {
+   "program": "write",
+   "subj": "soft",
+   "f": "Opini pajak memuat fakta dan asumsi yang diandalkan serta batasan lingkup, untuk melindungi konsultan bila fakta ternyata berbeda.",
+   "q": "Bagian opini pajak yang melindungi konsultan bila fakta klien berbeda adalah…",
+   "o": [
+    "pernyataan fakta, asumsi, dan batasan lingkup",
+    "salam pembuka",
+    "riwayat hidup konsultan",
+    "logo kantor"
+   ],
+   "a": 0
+  },
+  {
+   "program": "write",
+   "subj": "soft",
+   "f": "Subjek email efektif menyebut topik, tindakan yang diminta, dan tenggat.",
+   "q": "Subjek email yang paling efektif adalah…",
+   "o": [
+    "\"Mohon persetujuan draf SPT PPh Badan 2025 — tenggat 25 April\"",
+    "\"Penting!!!\"",
+    "\"Info\"",
+    "\"Re: Re: Fwd:\""
+   ],
+   "a": 0
+  },
+  {
+   "program": "write",
+   "subj": "soft",
+   "f": "Sebelum surat ke KPP dikirim, periksa NPWP, nomor ketetapan, angka, tanggal, dan dasar hukum terbaru.",
+   "q": "Kesalahan paling berisiko dalam surat ke KPP adalah…",
+   "o": [
+    "salah NPWP atau nomor ketetapan",
+    "spasi ganda",
+    "jenis huruf berbeda",
+    "paragraf panjang"
+   ],
+   "a": 0
+  },
+  {
+   "program": "write",
+   "subj": "soft",
+   "f": "Ringkasan eksekutif idealnya sekitar satu halaman: rekomendasi, dampak angka, dan langkah berikutnya.",
+   "q": "Ringkasan eksekutif untuk direksi idealnya…",
+   "o": [
+    "singkat (±1 halaman) dengan rekomendasi dan dampak angka",
+    "memuat seluruh pasal terkait",
+    "ditaruh di lampiran",
+    "berupa tabel tanpa narasi"
+   ],
+   "a": 0
+  },
+  {
+   "program": "client",
+   "subj": "soft",
+   "f": "Engagement letter menetapkan lingkup jasa, fee, tanggung jawab, jangka waktu, dan batasan sebelum pekerjaan dimulai.",
+   "q": "Dokumen yang menetapkan lingkup jasa dan fee sebelum pekerjaan dimulai adalah…",
+   "o": [
+    "engagement letter (surat perikatan)",
+    "invoice",
+    "faktur pajak",
+    "memo internal"
+   ],
+   "a": 0
+  },
+  {
+   "program": "client",
+   "subj": "soft",
+   "f": "Scope creep: permintaan tambahan di luar lingkup ditangani dengan addendum atau perikatan baru.",
+   "q": "Klien terus menambah pekerjaan di luar lingkup awal. Itu disebut…",
+   "o": [
+    "scope creep",
+    "cross-selling",
+    "upselling",
+    "retainer"
+   ],
+   "a": 0
+  },
+  {
+   "program": "client",
+   "subj": "soft",
+   "f": "Active listening: parafrasekan dan konfirmasi kebutuhan klien sebelum menawarkan solusi.",
+   "q": "Teknik mengulang kebutuhan klien dengan kata-kata sendiri untuk memastikan pemahaman disebut…",
+   "o": [
+    "parafrase (active listening)",
+    "anchoring",
+    "cold calling",
+    "framing"
+   ],
+   "a": 0
+  },
+  {
+   "program": "client",
+   "subj": "soft",
+   "f": "Prinsip Pareto: sebagian kecil klien (sekitar 20%) sering menyumbang sebagian besar pendapatan (sekitar 80%).",
+   "q": "Prinsip Pareto dalam portofolio klien menyatakan…",
+   "o": [
+    "sebagian kecil klien menyumbang sebagian besar pendapatan",
+    "semua klien menyumbang sama",
+    "klien baru selalu paling menguntungkan",
+    "pendapatan naik bila klien dikurangi"
+   ],
+   "a": 0
+  },
+  {
+   "program": "client",
+   "subj": "soft",
+   "f": "Kode Etik melarang iklan yang semata-mata mencari klien dan melarang merebut klien rekan; klien didapat lewat edukasi, reputasi, dan rujukan.",
+   "q": "Cara mendapatkan klien yang sejalan dengan Kode Etik adalah…",
+   "o": [
+    "menulis artikel dan mengisi seminar edukasi",
+    "iklan diskon besar-besaran",
+    "menawari klien rekan fee lebih murah",
+    "membujuk staf kantor lain pindah membawa klien"
+   ],
+   "a": 0
+  },
+  {
+   "program": "client",
+   "subj": "soft",
+   "f": "Net Promoter Score = % promotor − % detraktor.",
+   "q": "Jika 60% promotor, 25% pasif, dan 15% detraktor, NPS adalah…",
+   "o": [
+    "45",
+    "60",
+    "35",
+    "75"
+   ],
+   "a": 0
+  },
+  {
+   "program": "client",
+   "subj": "soft",
+   "f": "Kelola ekspektasi: konsultan tidak boleh menjamin hasil sengketa, tetapi bisa menjelaskan peluang dan risikonya.",
+   "q": "Saat klien bertanya peluang banding, jawaban terbaik adalah…",
+   "o": [
+    "menjelaskan peluang dan risiko tanpa menjamin hasil",
+    "menjamin menang",
+    "menolak menjawab",
+    "menyebut pasti kalah agar klien pasrah"
+   ],
+   "a": 0
+  },
+  {
+   "program": "client",
+   "subj": "soft",
+   "f": "Sebelum menerima klien baru: identifikasi klien dan periksa benturan kepentingan.",
+   "q": "Langkah wajib sebelum menerima klien baru adalah…",
+   "o": [
+    "memeriksa identitas klien dan benturan kepentingan",
+    "langsung menandatangani SKK",
+    "menagih fee penuh di muka",
+    "meminta password e-Faktur klien"
+   ],
+   "a": 0
+  },
+  {
+   "program": "lead",
+   "subj": "soft",
+   "f": "Kepemimpinan situasional (Hersey–Blanchard): directing, coaching, supporting, delegating sesuai kesiapan staf.",
+   "q": "Staf terampil dan percaya diri paling cocok dipimpin dengan gaya…",
+   "o": [
+    "delegating",
+    "directing",
+    "coaching",
+    "micromanaging"
+   ],
+   "a": 0
+  },
+  {
+   "program": "lead",
+   "subj": "soft",
+   "f": "Tujuan SMART: Specific, Measurable, Achievable, Relevant, Time-bound.",
+   "q": "Huruf T dalam tujuan SMART berarti…",
+   "o": [
+    "Time-bound",
+    "Target",
+    "Teamwork",
+    "Tangible"
+   ],
+   "a": 0
+  },
+  {
+   "program": "lead",
+   "subj": "soft",
+   "f": "Umpan balik SBI: Situation, Behavior, Impact. Jelaskan situasi, perilaku yang diamati, dan dampaknya.",
+   "q": "Model umpan balik yang menjelaskan situasi, perilaku, dan dampak adalah…",
+   "o": [
+    "SBI",
+    "SWOT",
+    "RACI",
+    "BATNA"
+   ],
+   "a": 0
+  },
+  {
+   "program": "lead",
+   "subj": "soft",
+   "f": "Tahap perkembangan tim Tuckman: forming, storming, norming, performing (dan adjourning).",
+   "q": "Tahap tim penuh konflik peran sebelum menemukan norma bersama menurut Tuckman adalah…",
+   "o": [
+    "storming",
+    "forming",
+    "norming",
+    "performing"
+   ],
+   "a": 0
+  },
+  {
+   "program": "lead",
+   "subj": "soft",
+   "f": "Psychological safety (Edmondson): anggota tim merasa aman mengakui kesalahan dan menyampaikan ide tanpa takut dipermalukan.",
+   "q": "Tim yang anggotanya berani mengakui kesalahan tanpa takut dihukum memiliki…",
+   "o": [
+    "psychological safety",
+    "groupthink",
+    "social loafing",
+    "micromanagement"
+   ],
+   "a": 0
+  },
+  {
+   "program": "lead",
+   "subj": "soft",
+   "f": "Matriks Eisenhower membagi tugas menurut penting dan mendesak.",
+   "q": "Tugas penting tetapi tidak mendesak sebaiknya…",
+   "o": [
+    "dijadwalkan",
+    "didelegasikan",
+    "dihapus",
+    "dikerjakan saat itu juga"
+   ],
+   "a": 0
+  },
+  {
+   "program": "lead",
+   "subj": "soft",
+   "f": "RACI: Responsible, Accountable, Consulted, Informed. Setiap tugas hanya punya satu Accountable.",
+   "q": "Dalam RACI, peran yang hanya boleh dipegang satu orang per tugas adalah…",
+   "o": [
+    "Accountable",
+    "Responsible",
+    "Consulted",
+    "Informed"
+   ],
+   "a": 0
+  },
+  {
+   "program": "lead",
+   "subj": "soft",
+   "f": "Delegasi efektif: sesuaikan dengan kompetensi, beri wewenang dan sumber daya, tetapkan titik pemeriksaan.",
+   "q": "Delegasi yang efektif dilakukan dengan…",
+   "o": [
+    "memberi wewenang dan menetapkan titik pemeriksaan",
+    "menyerahkan lalu tidak memantau sama sekali",
+    "mengerjakan ulang semua hasil staf",
+    "memilih staf secara acak"
+   ],
+   "a": 0
+  },
+  {
+   "program": "critical",
+   "subj": "soft",
+   "f": "MECE: mutually exclusive, collectively exhaustive. Kategori tidak tumpang tindih dan mencakup semuanya.",
+   "q": "Prinsip MECE berarti kategori analisis harus…",
+   "o": [
+    "tidak tumpang tindih dan mencakup semua kemungkinan",
+    "sebanyak mungkin",
+    "berurutan menurut abjad",
+    "dibuat oleh klien"
+   ],
+   "a": 0
+  },
+  {
+   "program": "critical",
+   "subj": "soft",
+   "f": "5 Whys: bertanya \"mengapa\" berulang (sekitar lima kali) untuk menemukan akar masalah.",
+   "q": "Teknik bertanya \"mengapa\" berulang kali untuk menemukan akar masalah disebut…",
+   "o": [
+    "5 Whys",
+    "SWOT",
+    "PESTEL",
+    "Pomodoro"
+   ],
+   "a": 0
+  },
+  {
+   "program": "critical",
+   "subj": "soft",
+   "f": "Confirmation bias: kecenderungan mencari dan mempercayai informasi yang mendukung keyakinan awal.",
+   "q": "Hanya membaca putusan yang mendukung posisi klien adalah contoh…",
+   "o": [
+    "confirmation bias",
+    "anchoring",
+    "halo effect",
+    "availability heuristic"
+   ],
+   "a": 0
+  },
+  {
+   "program": "critical",
+   "subj": "soft",
+   "f": "Korelasi tidak sama dengan kausalitas; perlu desain riset untuk menyimpulkan sebab-akibat.",
+   "q": "Dua variabel yang bergerak bersama belum tentu…",
+   "o": [
+    "memiliki hubungan sebab-akibat",
+    "berkorelasi",
+    "terukur",
+    "signifikan"
+   ],
+   "a": 0
+  },
+  {
+   "program": "critical",
+   "subj": "soft",
+   "f": "Pendekatan berbasis hipotesis: rumuskan dugaan jawaban, lalu uji dengan data seperlunya.",
+   "q": "Pendekatan pemecahan masalah yang dimulai dari dugaan jawaban lalu diuji dengan data disebut…",
+   "o": [
+    "hypothesis-driven",
+    "trial and error",
+    "brainstorming bebas",
+    "benchmarking"
+   ],
+   "a": 0
+  },
+  {
+   "program": "critical",
+   "subj": "soft",
+   "f": "Sunk cost fallacy: meneruskan keputusan karena biaya yang sudah keluar, padahal biaya itu tidak bisa kembali.",
+   "q": "Meneruskan banding yang lemah karena \"sudah keluar banyak biaya\" adalah…",
+   "o": [
+    "sunk cost fallacy",
+    "opportunity cost",
+    "break-even",
+    "risk aversion"
+   ],
+   "a": 0
+  },
+  {
+   "program": "critical",
+   "subj": "soft",
+   "f": "Base rate fallacy: mengabaikan frekuensi dasar suatu kejadian saat menilai probabilitas.",
+   "q": "Mengabaikan statistik dasar saat menilai peluang suatu kasus disebut…",
+   "o": [
+    "base rate fallacy",
+    "straw man",
+    "slippery slope",
+    "red herring"
+   ],
+   "a": 0
+  },
+  {
+   "program": "critical",
+   "subj": "soft",
+   "f": "Straw man: memelintir argumen lawan menjadi versi lemah lalu menyerangnya.",
+   "q": "Memelintir argumen pemeriksa menjadi versi yang lebih lemah lalu membantahnya disebut…",
+   "o": [
+    "straw man",
+    "ad hominem",
+    "bandwagon",
+    "tu quoque"
+   ],
+   "a": 0
+  },
+  {
+   "program": "eq",
+   "subj": "soft",
+   "f": "Kecerdasan emosional menurut Goleman: self-awareness, self-regulation, motivasi, empati, social skills.",
+   "q": "Komponen kecerdasan emosional menurut Goleman yang berarti memahami perasaan orang lain adalah…",
+   "o": [
+    "empati",
+    "self-regulation",
+    "motivasi",
+    "self-awareness"
+   ],
+   "a": 0
+  },
+  {
+   "program": "eq",
+   "subj": "soft",
+   "f": "Amygdala hijack: emosi kuat mengambil alih respons; jeda dan atur napas sebelum menjawab.",
+   "q": "Saat pemeriksa memancing emosi, langkah pertama yang tepat adalah…",
+   "o": [
+    "jeda sejenak dan atur napas",
+    "langsung membalas keras",
+    "meninggalkan ruangan tanpa izin",
+    "mengancam banding"
+   ],
+   "a": 0
+  },
+  {
+   "program": "eq",
+   "subj": "soft",
+   "f": "Box breathing: tarik, tahan, embuskan, tahan, masing-masing sekitar 4 detik.",
+   "q": "Teknik napas 4-4-4-4 disebut…",
+   "o": [
+    "box breathing",
+    "power nap",
+    "Pomodoro",
+    "journaling"
+   ],
+   "a": 0
+  },
+  {
+   "program": "eq",
+   "subj": "soft",
+   "f": "WHO (ICD-11) menggolongkan burnout sebagai fenomena pekerjaan: kelelahan, jarak mental/sinisme terhadap pekerjaan, dan efikasi yang menurun.",
+   "q": "Menurut WHO, burnout dikategorikan sebagai…",
+   "o": [
+    "fenomena pekerjaan (occupational phenomenon)",
+    "penyakit menular",
+    "gangguan genetik",
+    "kondisi fisik akut"
+   ],
+   "a": 0
+  },
+  {
+   "program": "eq",
+   "subj": "soft",
+   "f": "Empati merasakan bersama (\"aku mengerti kamu cemas\"); simpati sebatas iba (\"kasihan kamu\").",
+   "q": "Kalimat yang menunjukkan empati kepada klien yang cemas adalah…",
+   "o": [
+    "\"Saya mengerti ini membuat Bapak cemas. Mari kita lihat opsinya.\"",
+    "\"Kasihan sekali.\"",
+    "\"Tenang saja, itu bukan masalah.\"",
+    "\"Seharusnya Bapak lebih hati-hati.\""
+   ],
+   "a": 0
+  },
+  {
+   "program": "eq",
+   "subj": "soft",
+   "f": "Growth mindset (Dweck): kemampuan bisa berkembang lewat usaha dan strategi belajar.",
+   "q": "Keyakinan bahwa kemampuan dapat berkembang lewat usaha disebut…",
+   "o": [
+    "growth mindset",
+    "fixed mindset",
+    "impostor syndrome",
+    "learned helplessness"
+   ],
+   "a": 0
+  },
+  {
+   "program": "eq",
+   "subj": "soft",
+   "f": "Teknik Pomodoro: fokus 25 menit lalu istirahat 5 menit; setelah 4 siklus istirahat lebih panjang.",
+   "q": "Satu sesi Pomodoro standar terdiri dari…",
+   "o": [
+    "25 menit fokus dan 5 menit istirahat",
+    "50 menit fokus tanpa istirahat",
+    "10 menit fokus dan 10 menit istirahat",
+    "2 jam fokus"
+   ],
+   "a": 0
+  },
+  {
+   "program": "eq",
+   "subj": "soft",
+   "f": "Menghadapi klien marah: dengarkan, akui perasaannya, fokus pada fakta, lalu tawarkan opsi.",
+   "q": "Urutan terbaik menghadapi klien yang marah adalah…",
+   "o": [
+    "dengarkan, akui perasaan, fokus fakta, tawarkan opsi",
+    "bantah dulu, lalu jelaskan",
+    "diam sampai klien pergi",
+    "alihkan ke staf junior"
+   ],
+   "a": 0
+  },
+  {
+   "program": "sh",
+   "subj": "hukum",
+   "f": "Hierarki peraturan (UU 12/2011): UUD 1945, Tap MPR, UU/Perppu, PP, Perpres, Perda Provinsi, Perda Kabupaten/Kota.",
+   "q": "Peraturan Menteri Keuangan disebut dalam UU 12/2011 sebagai peraturan yang…",
+   "o": [
+    "diakui sepanjang diperintahkan peraturan lebih tinggi atau berdasarkan kewenangan",
+    "termasuk hierarki di atas PP",
+    "setara dengan undang-undang",
+    "tidak mengikat"
+   ],
+   "a": 0
+  },
+  {
+   "program": "sh",
+   "subj": "hukum",
+   "f": "Asas legalitas: tiada perbuatan dapat dipidana tanpa ketentuan pidana yang sudah ada sebelumnya.",
+   "q": "Asas \"nullum delictum nulla poena sine praevia lege poenali\" disebut asas…",
+   "o": [
+    "legalitas",
+    "praduga tak bersalah",
+    "lex specialis",
+    "ne bis in idem"
+   ],
+   "a": 0
+  },
+  {
+   "program": "sh",
+   "subj": "hukum",
+   "f": "Ne bis in idem: seseorang tidak dapat dituntut dua kali atas perbuatan yang sama yang sudah diputus berkekuatan hukum tetap.",
+   "q": "Larangan menuntut dua kali atas perkara yang sama disebut…",
+   "o": [
+    "ne bis in idem",
+    "res judicata pro veritate habetur",
+    "pacta sunt servanda",
+    "audi et alteram partem"
+   ],
+   "a": 0
+  },
+  {
+   "program": "sh",
+   "subj": "hukum",
+   "f": "Pacta sunt servanda: perjanjian yang dibuat secara sah berlaku sebagai undang-undang bagi para pihak (KUH Perdata Pasal 1338).",
+   "q": "Asas bahwa perjanjian sah mengikat seperti undang-undang bagi para pihak adalah…",
+   "o": [
+    "pacta sunt servanda",
+    "lex posterior",
+    "ultimum remedium",
+    "in dubio pro reo"
+   ],
+   "a": 0
+  },
+  {
+   "program": "sh",
+   "subj": "hukum",
+   "f": "Ultimum remedium: pidana sebagai upaya terakhir. Di bidang pajak, pemulihan kerugian negara didahulukan (mis. KUP Pasal 8 ayat (3) dan Pasal 44B).",
+   "q": "Prinsip bahwa sanksi pidana dipakai sebagai upaya terakhir disebut…",
+   "o": [
+    "ultimum remedium",
+    "primum remedium",
+    "lex certa",
+    "nebis in idem"
+   ],
+   "a": 0
+  },
+  {
+   "program": "sh",
+   "subj": "hukum",
+   "f": "Audi et alteram partem: hakim wajib mendengar kedua belah pihak.",
+   "q": "Asas peradilan \"dengarkan juga pihak lain\" adalah…",
+   "o": [
+    "audi et alteram partem",
+    "pacta sunt servanda",
+    "lex superior",
+    "actori incumbit probatio"
+   ],
+   "a": 0
+  },
+  {
+   "program": "sh",
+   "subj": "hukum",
+   "f": "Beban pembuktian: siapa yang mendalilkan wajib membuktikan (actori incumbit probatio), dengan pengecualian dalam hukum acara pajak.",
+   "q": "Asas \"siapa yang mendalilkan wajib membuktikan\" disebut…",
+   "o": [
+    "actori incumbit probatio",
+    "in dubio pro reo",
+    "lex specialis",
+    "res judicata"
+   ],
+   "a": 0
+  },
+  {
+   "program": "sh",
+   "subj": "hukum",
+   "f": "Hakim Pengadilan Pajak menentukan apa yang harus dibuktikan, beban pembuktian, dan penilaian pembuktian (UU 14/2002 Pasal 76) — sistem pembuktian bebas.",
+   "q": "Dalam UU Pengadilan Pajak, pihak yang menentukan apa yang harus dibuktikan dan beban pembuktiannya adalah…",
+   "o": [
+    "hakim",
+    "pemohon banding",
+    "terbanding",
+    "panitera"
+   ],
+   "a": 0
+  },
+  {
+   "program": "jd",
+   "subj": "uslaw",
+   "f": "Marbury v. Madison (1803) menegaskan judicial review di Amerika Serikat.",
+   "q": "Putusan yang menegaskan judicial review di AS adalah…",
+   "o": [
+    "Marbury v. Madison",
+    "Roe v. Wade",
+    "Gideon v. Wainwright",
+    "Plessy v. Ferguson"
+   ],
+   "a": 0
+  },
+  {
+   "program": "jd",
+   "subj": "uslaw",
+   "f": "Mailbox rule: acceptance umumnya efektif saat dikirim, bukan saat diterima (common law).",
+   "q": "Menurut mailbox rule, acceptance kontrak umumnya efektif saat…",
+   "o": [
+    "dikirim",
+    "diterima",
+    "dibaca",
+    "ditandatangani notaris"
+   ],
+   "a": 0
+  },
+  {
+   "program": "jd",
+   "subj": "uslaw",
+   "f": "Res judicata (claim preclusion) mencegah gugatan ulang atas klaim yang sudah diputus final.",
+   "q": "Doktrin yang mencegah klaim yang sama digugat ulang setelah putusan final adalah…",
+   "o": [
+    "res judicata",
+    "stare decisis",
+    "habeas corpus",
+    "voir dire"
+   ],
+   "a": 0
+  },
+  {
+   "program": "jd",
+   "subj": "uslaw",
+   "f": "Stare decisis: pengadilan mengikuti preseden dari putusan sebelumnya.",
+   "q": "Doktrin mengikuti preseden disebut…",
+   "o": [
+    "stare decisis",
+    "res ipsa loquitur",
+    "respondeat superior",
+    "forum non conveniens"
+   ],
+   "a": 0
+  },
+  {
+   "program": "jd",
+   "subj": "uslaw",
+   "f": "Respondeat superior: majikan bertanggung jawab atas tort karyawan dalam lingkup pekerjaan.",
+   "q": "Tanggung jawab majikan atas kelalaian karyawan dalam lingkup kerja disebut…",
+   "o": [
+    "respondeat superior",
+    "strict liability",
+    "contributory negligence",
+    "assumption of risk"
+   ],
+   "a": 0
+  },
+  {
+   "program": "jd",
+   "subj": "uslaw",
+   "f": "Notice of deficiency IRS (\"90-day letter\") membuka hak petisi ke U.S. Tax Court tanpa membayar pajak lebih dulu.",
+   "q": "Surat IRS yang membuka hak ke U.S. Tax Court disebut…",
+   "o": [
+    "notice of deficiency (90-day letter)",
+    "Form W-2",
+    "Form 1099",
+    "audit reconsideration"
+   ],
+   "a": 0
+  },
+  {
+   "program": "phd",
+   "subj": "riset",
+   "f": "Pre-registrasi rencana analisis mengurangi p-hacking dan HARKing.",
+   "q": "Mendaftarkan hipotesis dan rencana analisis sebelum data dianalisis disebut…",
+   "o": [
+    "pre-registrasi",
+    "peer review",
+    "replikasi",
+    "meta-analisis"
+   ],
+   "a": 0
+  },
+  {
+   "program": "phd",
+   "subj": "riset",
+   "f": "Randomized controlled trial dianggap standar emas inferensi kausal karena penugasan acak menyeimbangkan pengganggu.",
+   "q": "Desain riset yang dianggap standar emas inferensi kausal adalah…",
+   "o": [
+    "randomized controlled trial",
+    "studi kasus tunggal",
+    "survei potong lintang",
+    "analisis isi"
+   ],
+   "a": 0
+  },
+  {
+   "program": "phd",
+   "subj": "riset",
+   "f": "Meta-analisis menggabungkan hasil banyak studi secara statistik.",
+   "q": "Teknik menggabungkan hasil banyak studi secara statistik disebut…",
+   "o": [
+    "meta-analisis",
+    "studi longitudinal",
+    "analisis faktor",
+    "regresi logistik"
+   ],
+   "a": 0
+  },
+  {
+   "program": "phd",
+   "subj": "riset",
+   "f": "Elastisitas penerimaan pajak terhadap tarif mengukur respons basis pajak; elastisitas tinggi menurunkan tarif optimal.",
+   "q": "Bila basis pajak sangat responsif terhadap tarif, tarif optimalnya cenderung…",
+   "o": [
+    "lebih rendah",
+    "lebih tinggi",
+    "tidak terpengaruh",
+    "100%"
+   ],
+   "a": 0
+  },
+  {
+   "program": "phd",
+   "subj": "riset",
+   "f": "Tax gap: selisih pajak yang seharusnya terutang dengan yang dibayar tepat waktu.",
+   "q": "Selisih antara pajak yang seharusnya terutang dan yang dibayar disebut…",
+   "o": [
+    "tax gap",
+    "tax ratio",
+    "tax buoyancy",
+    "tax expenditure"
+   ],
+   "a": 0
+  },
+  {
+   "program": "phd",
+   "subj": "riset",
+   "f": "Bunching di sekitar ambang batas (mis. omzet PKP) dipakai untuk mengestimasi respons perilaku terhadap pajak.",
+   "q": "Metode yang mengamati penumpukan WP di sekitar ambang batas pajak disebut…",
+   "o": [
+    "bunching estimation",
+    "difference-in-differences",
+    "instrumental variables",
+    "propensity score matching"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cfa1",
+   "subj": "invest",
+   "f": "Standard III(B) Fair Dealing: perlakukan semua klien secara adil saat menyebarkan rekomendasi dan mengambil tindakan investasi.",
+   "q": "Standard yang mewajibkan perlakuan adil kepada semua klien saat menyebarkan rekomendasi adalah…",
+   "o": [
+    "III(B) Fair Dealing",
+    "I(B) Independence and Objectivity",
+    "IV(A) Loyalty",
+    "VI(B) Priority of Transactions"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cfa1",
+   "subj": "invest",
+   "f": "Time value of money: PV = FV ÷ (1 + r)^n.",
+   "q": "Nilai kini Rp1,1 juta yang diterima setahun lagi dengan bunga 10% adalah…",
+   "o": [
+    "Rp1 juta",
+    "Rp1,1 juta",
+    "Rp1,21 juta",
+    "Rp990 ribu"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cfa1",
+   "subj": "invest",
+   "f": "Harga obligasi bergerak berlawanan arah dengan yield.",
+   "q": "Bila yield pasar naik, harga obligasi berkupon tetap…",
+   "o": [
+    "turun",
+    "naik",
+    "tetap",
+    "menjadi nol"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cfa1",
+   "subj": "invest",
+   "f": "Kurva permintaan miring ke bawah; elastisitas harga > 1 berarti permintaan elastis.",
+   "q": "Elastisitas harga permintaan sebesar 1,8 menunjukkan permintaan yang…",
+   "o": [
+    "elastis",
+    "inelastis",
+    "inelastis sempurna",
+    "elastis uniter"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cfa2",
+   "subj": "invest",
+   "f": "Model dividen dua tahap: diskontokan dividen periode pertumbuhan tinggi, lalu nilai terminal Gordon pada akhir periode tersebut.",
+   "q": "Pada model DDM dua tahap, nilai terminal biasanya dihitung dengan…",
+   "o": [
+    "Gordon growth model",
+    "metode payback",
+    "rasio lancar",
+    "EOQ"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cfa2",
+   "subj": "invest",
+   "f": "Residual income = laba bersih − (biaya ekuitas × nilai buku ekuitas awal).",
+   "q": "Residual income adalah laba bersih dikurangi…",
+   "o": [
+    "biaya modal ekuitas atas nilai buku awal",
+    "dividen tunai",
+    "pajak penghasilan",
+    "depresiasi"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cfa2",
+   "subj": "invest",
+   "f": "Convexity positif membuat kenaikan harga saat yield turun lebih besar daripada penurunan harga saat yield naik dengan besaran sama.",
+   "q": "Obligasi dengan convexity positif, bila yield turun 1%, harganya naik…",
+   "o": [
+    "lebih besar daripada turunnya harga bila yield naik 1%",
+    "lebih kecil daripada turunnya harga bila yield naik 1%",
+    "persis sama",
+    "tidak berubah"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cfa2",
+   "subj": "invest",
+   "f": "Metode ekuitas (PSAK 215/IAS 28) dipakai untuk investasi pada entitas asosiasi dengan pengaruh signifikan (umumnya 20–50% hak suara).",
+   "q": "Investasi 30% dengan pengaruh signifikan dicatat dengan metode…",
+   "o": [
+    "ekuitas",
+    "biaya",
+    "konsolidasi penuh",
+    "nilai wajar melalui laba rugi"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cfa3",
+   "subj": "invest",
+   "f": "IPS memuat tujuan return dan risiko serta batasan: horizon waktu, pajak, likuiditas, hukum/regulasi, dan kondisi khusus.",
+   "q": "Dalam IPS, kebutuhan dana darurat klien termasuk batasan…",
+   "o": [
+    "likuiditas",
+    "pajak",
+    "horizon waktu",
+    "hukum"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cfa3",
+   "subj": "invest",
+   "f": "Rebalancing mengembalikan bobot portofolio ke alokasi aset strategis.",
+   "q": "Mengembalikan bobot aset ke target alokasi strategis disebut…",
+   "o": [
+    "rebalancing",
+    "market timing",
+    "tax-loss harvesting",
+    "window dressing"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cfa3",
+   "subj": "invest",
+   "f": "Tax-loss harvesting: merealisasikan kerugian untuk mengimbangi keuntungan kena pajak.",
+   "q": "Menjual efek yang rugi untuk mengimbangi keuntungan kena pajak disebut…",
+   "o": [
+    "tax-loss harvesting",
+    "dollar-cost averaging",
+    "rebalancing",
+    "indexing"
+   ],
+   "a": 0
+  },
+  {
+   "program": "cfa3",
+   "subj": "invest",
+   "f": "Liability-driven investing menyelaraskan aset dengan karakteristik kewajiban, misalnya dana pensiun manfaat pasti.",
+   "q": "Strategi investasi yang menyelaraskan aset dengan kewajiban dana pensiun disebut…",
+   "o": [
+    "liability-driven investing",
+    "momentum investing",
+    "growth investing",
+    "pairs trading"
+   ],
+   "a": 0
+  }
+ ]
+}
